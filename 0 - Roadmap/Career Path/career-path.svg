@@ -1,0 +1,90 @@
+<svg viewBox="0 0 1000 720" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8" />
+    </marker>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="720" fill="url(#bgGrad)" rx="16"/>
+
+  <!-- Title -->
+  <text x="500" y="50" text-anchor="middle" fill="#ffffff" font-size="30" font-weight="700">Career Path Roadmap</text>
+  <text x="500" y="78" text-anchor="middle" fill="#94a3b8" font-size="14">Jalur karier setelah menyelesaikan bootcamp</text>
+
+  <!-- STAGE LABELS -->
+  <text x="120" y="130" fill="#38bdf8" font-size="15" font-weight="700">JUNIOR</text>
+  <text x="120" y="148" fill="#64748b" font-size="11">0 - 1.5 tahun</text>
+
+  <text x="480" y="130" fill="#facc15" font-size="15" font-weight="700">MID-LEVEL</text>
+  <text x="480" y="148" fill="#64748b" font-size="11">1.5 - 3 tahun</text>
+
+  <text x="820" y="130" fill="#4ade80" font-size="15" font-weight="700">SENIOR / SPESIALISASI</text>
+  <text x="820" y="148" fill="#64748b" font-size="11">3+ tahun</text>
+
+  <!-- JUNIOR BOXES -->
+  <g>
+    <rect x="30" y="170" width="180" height="70" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="120" y="198" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">Junior Frontend</text>
+    <text x="120" y="216" text-anchor="middle" fill="#bae6fd" font-size="11">Developer</text>
+
+    <rect x="30" y="255" width="180" height="70" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="120" y="283" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">Junior Backend</text>
+    <text x="120" y="301" text-anchor="middle" fill="#bae6fd" font-size="11">Developer</text>
+
+    <rect x="30" y="340" width="180" height="70" rx="12" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="120" y="368" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">Junior Fullstack</text>
+    <text x="120" y="386" text-anchor="middle" fill="#bae6fd" font-size="11">Developer</text>
+  </g>
+
+  <!-- Arrows Junior -> Mid -->
+  <path d="M210,205 C300,205 320,270 380,270" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M210,290 C300,290 320,290 380,290" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M210,375 C300,375 320,310 380,310" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- MID BOX -->
+  <rect x="380" y="240" width="200" height="100" rx="14" fill="#78350f" stroke="#facc15" stroke-width="1.5"/>
+  <text x="480" y="275" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600">Mid-Level Developer</text>
+  <text x="480" y="296" text-anchor="middle" fill="#fef3c7" font-size="10.5">Testing, arsitektur dasar,</text>
+  <text x="480" y="311" text-anchor="middle" fill="#fef3c7" font-size="10.5">code review, mentoring junior</text>
+
+  <!-- Arrows Mid -> Senior branches -->
+  <path d="M580,270 C660,270 680,175 740,175" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M580,280 C660,280 680,260 740,260" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M580,290 C660,290 680,345 740,345" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M580,300 C660,300 680,430 740,430" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M580,310 C660,310 680,515 740,515" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- SENIOR / SPECIALIZATION BRANCHES -->
+  <g>
+    <rect x="740" y="145" width="220" height="60" rx="12" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="850" y="170" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="600">Senior Frontend Developer</text>
+    <text x="850" y="187" text-anchor="middle" fill="#bbf7d0" font-size="10">React ecosystem, UI architecture</text>
+
+    <rect x="740" y="230" width="220" height="60" rx="12" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="850" y="255" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="600">Senior Backend Developer</text>
+    <text x="850" y="272" text-anchor="middle" fill="#bbf7d0" font-size="10">API design, database, scalability</text>
+
+    <rect x="740" y="315" width="220" height="60" rx="12" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="850" y="340" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="600">Senior Fullstack / Tech Lead</text>
+    <text x="850" y="357" text-anchor="middle" fill="#bbf7d0" font-size="10">System design, leadership</text>
+
+    <rect x="740" y="400" width="220" height="60" rx="12" fill="#312e81" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="850" y="425" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="600">DevOps / Cloud Engineer</text>
+    <text x="850" y="442" text-anchor="middle" fill="#c7d2fe" font-size="10">CI/CD, infrastruktur, deployment</text>
+
+    <rect x="740" y="485" width="220" height="60" rx="12" fill="#312e81" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="850" y="510" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="600">Mobile Developer</text>
+    <text x="850" y="527" text-anchor="middle" fill="#c7d2fe" font-size="10">React Native / cross-platform</text>
+  </g>
+
+  <!-- Bottom info panel -->
+  <rect x="30" y="590" width="930" height="105" rx="14" fill="#111827" stroke="#334155" stroke-width="1"/>
+  <text x="55" y="618" fill="#ffffff" font-size="14" font-weight="700">Yang perlu disiapkan di tiap jenjang:</text>
+  <text x="55" y="642" fill="#94a3b8" font-size="12">• Junior → portofolio 2-3 project (CRUD app, autentikasi, deploy), fasih fundamental bahasa &amp; framework.</text>
+  <text x="55" y="662" fill="#94a3b8" font-size="12">• Mid-Level → project dengan studi kasus nyata, terbiasa code review, mulai memahami trade-off arsitektur.</text>
+  <text x="55" y="682" fill="#94a3b8" font-size="12">• Senior/Spesialisasi → kepemimpinan teknis, mentoring, keputusan arsitektur, kontribusi open-source (nilai plus).</text>
+</svg>
