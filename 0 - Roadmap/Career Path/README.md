@@ -72,3 +72,7 @@ Bercabang sesuai minat:
 - [ ] Terbiasa membaca & menulis code review
 - [ ] Memahami dasar arsitektur & trade-off performa
 - [ ] Punya minimal 1 kontribusi open-source atau project lanjutan pribadi
+
+---
+
+[← Kembali ke 0 - Roadmap](../README.md)
