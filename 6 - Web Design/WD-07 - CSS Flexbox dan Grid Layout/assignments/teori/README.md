@@ -10,3 +10,7 @@
 8. **Apa fungsi properti `flex-wrap` dalam Flexbox?**
 9. **Apa fungsi properti `gap` yang bisa dipakai baik di Flexbox maupun Grid?**
 10. **Bagaimana Flexbox dan Grid bisa dipakai bersamaan dalam satu halaman?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

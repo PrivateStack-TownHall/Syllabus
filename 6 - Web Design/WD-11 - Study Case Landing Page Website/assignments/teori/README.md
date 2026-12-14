@@ -10,3 +10,7 @@
 8. **Apa manfaat menambahkan elemen visual seperti gambar/ilustrasi pada hero section landing page?**
 9. **Kenapa penting memastikan waktu loading landing page tetap cepat, misalnya dengan mengoptimalkan ukuran gambar?**
 10. **Apa yang perlu dievaluasi setelah landing page selesai dibangun, sebelum dianggap final?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

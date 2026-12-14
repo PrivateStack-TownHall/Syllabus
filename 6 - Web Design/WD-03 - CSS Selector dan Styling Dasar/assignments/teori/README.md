@@ -10,3 +10,7 @@
 8. **Apa perbedaan antara menulis banyak inline style dibanding menggunakan class yang reusable?**
 9. **Apa fungsi selector universal (`*`) dalam CSS?**
 10. **Kenapa penting menyusun CSS dengan selector yang jelas dan tidak terlalu spesifik secara berlebihan?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

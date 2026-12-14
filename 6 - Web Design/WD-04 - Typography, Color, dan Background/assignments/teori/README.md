@@ -10,3 +10,7 @@
 8. **Apa itu color contrast, dan kenapa penting diperhatikan dalam desain web?**
 9. **Apa fungsi properti `font-weight` dan `text-align`?**
 10. **Kenapa konsistensi tipografi (ukuran, jenis font, warna) penting dalam sebuah desain website?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

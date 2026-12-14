@@ -10,3 +10,7 @@
 8. **Apa perbedaan pendekatan layout menggunakan `display: inline-block` dibanding `float` untuk menyusun kolom?**
 9. **Apa manfaat memberi `gap` pada layout Flexbox/Grid dibanding mengatur margin manual di tiap elemen?**
 10. **Kenapa penting merencanakan jumlah kolom berdasarkan konten yang akan ditampilkan, bukan sekadar mengikuti tren desain?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)
