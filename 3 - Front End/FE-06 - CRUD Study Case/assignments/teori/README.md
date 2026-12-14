@@ -10,3 +10,7 @@
 8. **Kenapa penting menampilkan pesan konfirmasi sebelum melakukan Delete data?**
 9. **Apa itu optimistic update dalam konteks CRUD di frontend?**
 10. **Kenapa penting menangani error (misalnya validasi gagal) saat proses Create/Update di frontend?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

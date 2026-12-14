@@ -10,3 +10,7 @@
 8. **Apa risiko penggunaan `useMemo`/`useCallback` secara berlebihan?**
 9. **Apa itu dependency array pada `useMemo` dan `useCallback`?**
 10. **Apa perbedaan antara state global (misalnya Context/Redux) dan state lokal (`useState` di dalam satu component)?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)
