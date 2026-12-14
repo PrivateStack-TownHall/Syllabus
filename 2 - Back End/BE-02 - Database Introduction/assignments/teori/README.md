@@ -10,3 +10,7 @@
 8. **Apa itu index dalam database dan fungsinya?**
 9. **Apa perbedaan DDL dan DML?**
 10. **Kenapa sebuah aplikasi sebaiknya tidak menyimpan seluruh data di dalam satu tabel besar?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

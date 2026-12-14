@@ -10,3 +10,7 @@
 8. **Kenapa penting menguji setiap endpoint lewat Postman sebelum diintegrasikan ke frontend?**
 9. **Apa manfaat konsisten dalam format response API (misalnya selalu `{ message, data }`) di seluruh endpoint studi kasus?**
 10. **Kenapa penting memisahkan konfigurasi database development dan testing sejak awal studi kasus dibangun?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

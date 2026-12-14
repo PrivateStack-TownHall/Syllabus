@@ -10,3 +10,7 @@
 8. **Kenapa operasi Read (GET) tidak boleh mengubah data di server?**
 9. **Apa itu idempotent dalam konteks HTTP method?**
 10. **Kenapa penting untuk mengembalikan status code yang sesuai pada setiap response API?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)
