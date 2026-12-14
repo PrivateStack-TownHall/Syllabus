@@ -33,3 +33,7 @@ isEven(7);
 true
 false
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

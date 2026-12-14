@@ -28,3 +28,7 @@ Gunakan statement **`continue`** untuk **melewati setiap bilangan yang merupakan
 8
 10
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

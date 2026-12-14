@@ -56,3 +56,7 @@ Netral
 ```text
 Basa
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

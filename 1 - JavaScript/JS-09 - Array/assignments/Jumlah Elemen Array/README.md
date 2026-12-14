@@ -32,3 +32,7 @@ const numbers = [4, 7, 2, 9, 1];
 ```text
 23
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

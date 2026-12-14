@@ -27,3 +27,7 @@ Sisi = 5
 ```
 Luas Permukaan Kubus = 150
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

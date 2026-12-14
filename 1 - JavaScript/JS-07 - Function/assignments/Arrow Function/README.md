@@ -28,3 +28,7 @@ jumlahkan(5, 7);
 ```text
 12
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

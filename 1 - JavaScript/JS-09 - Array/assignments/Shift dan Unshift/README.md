@@ -37,3 +37,7 @@ numbers.shift();
 [1, 2, 3, 4]
 [2, 3, 4]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

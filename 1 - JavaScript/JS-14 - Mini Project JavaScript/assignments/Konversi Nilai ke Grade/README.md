@@ -69,3 +69,7 @@ getGrade("85");
 // Output
 ("Nilai harus berupa number.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -72,3 +72,7 @@ showBook("Hello");
 // Output
 ("Book harus berupa object");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

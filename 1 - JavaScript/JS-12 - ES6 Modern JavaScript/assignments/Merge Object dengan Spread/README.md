@@ -93,3 +93,7 @@ mergeObjects({ warna: "Merah" }, 123);
 // Output
 "Parameter kedua harus berupa object."
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

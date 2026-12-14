@@ -28,3 +28,7 @@ sapa("Vincent");
 ```text
 Halo, Vincent!
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

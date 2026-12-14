@@ -28,3 +28,7 @@ Assignment ini memiliki tingkat kesulitan yang lebih tinggi dibandingkan soal-so
 ```text
 [1, 2, 5, 5, 9]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

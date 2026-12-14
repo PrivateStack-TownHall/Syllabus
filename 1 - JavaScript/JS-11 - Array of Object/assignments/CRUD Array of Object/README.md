@@ -27,3 +27,7 @@ let buku = [
 ```text
 { id: 1, judul: "Laskar Pelangi (Edisi Revisi)", penulis: "Andrea Hirata" }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

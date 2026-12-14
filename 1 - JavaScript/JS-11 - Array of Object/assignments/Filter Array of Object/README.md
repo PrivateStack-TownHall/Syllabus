@@ -28,3 +28,7 @@ const siswa = [
   { nama: "Citra", nilai: 90 }
 ]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

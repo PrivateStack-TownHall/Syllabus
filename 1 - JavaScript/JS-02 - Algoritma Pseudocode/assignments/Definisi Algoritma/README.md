@@ -21,3 +21,7 @@ Selanjutnya, berikan **satu contoh algoritma dalam kehidupan sehari-hari** dalam
 
 - Penjelasan singkat mengenai pengertian algoritma menggunakan bahasa sendiri.
 - Satu contoh algoritma dalam kehidupan sehari-hari yang dituliskan dalam bentuk langkah-langkah atau pseudocode sederhana.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

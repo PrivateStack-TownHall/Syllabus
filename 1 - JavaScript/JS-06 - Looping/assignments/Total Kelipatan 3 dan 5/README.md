@@ -50,3 +50,7 @@ Gunakan ketentuan berikut:
 14
 15 adalah kelipatan 3 dan 5
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -28,3 +28,7 @@ Keyboard Mechanical
 750000
 true
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

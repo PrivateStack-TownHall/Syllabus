@@ -24,3 +24,7 @@ const karyawan = [
 ```text
 ["Budi", "Sari", "Andi"]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

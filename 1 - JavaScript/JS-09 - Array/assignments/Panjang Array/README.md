@@ -28,3 +28,7 @@ const fruits = ["Apel", "Jeruk", "Mangga"];
 ```text
 3
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

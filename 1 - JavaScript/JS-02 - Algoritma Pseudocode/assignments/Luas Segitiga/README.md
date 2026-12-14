@@ -28,3 +28,7 @@ Tinggi = 8
 ```
 Luas Segitiga = 40
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -32,3 +32,7 @@ console.log(10 > 5 || 8 < 3);
 true
 true
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

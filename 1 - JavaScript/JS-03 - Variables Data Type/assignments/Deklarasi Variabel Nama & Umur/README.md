@@ -25,3 +25,7 @@ Kemudian tampilkan kedua variabel tersebut ke dalam satu kalimat menggunakan `co
 ```text
 Nama saya Vincent, umur 25 tahun.
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

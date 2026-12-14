@@ -28,3 +28,7 @@ const transaksi = [
   transportasi: 50000
 }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

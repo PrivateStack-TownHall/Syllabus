@@ -38,3 +38,7 @@ true
 ```
 
 > Nilai di atas hanyalah contoh. Kamu dapat menggunakan kombinasi perbandingan lain selama tetap menunjukkan perbedaan perilaku antara operator `==` dan `===`, serta memberikan penjelasan yang benar.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

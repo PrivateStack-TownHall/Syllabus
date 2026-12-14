@@ -36,3 +36,7 @@ const items = [2, 4, 4, 7, 2, 9, 9, 1];
 ```text
 [2, 4, 7, 9, 1]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

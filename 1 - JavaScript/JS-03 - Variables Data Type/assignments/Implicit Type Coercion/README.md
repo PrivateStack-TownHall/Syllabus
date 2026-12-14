@@ -30,3 +30,7 @@ Untuk setiap contoh yang dibuat:
 ```
 
 > Nilai di atas hanya merupakan contoh hasil yang mungkin diperoleh. Kamu dapat menggunakan contoh operasi lain selama tetap menunjukkan konsep **implicit type coercion** dan memberikan penjelasan yang benar.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

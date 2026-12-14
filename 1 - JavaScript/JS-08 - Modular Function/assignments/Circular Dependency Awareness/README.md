@@ -25,3 +25,7 @@ Hasil yang benar sesuai logic
 ```
 
 Sertakan penjelasan tertulis (di dalam komentar kode) mengenai penyebab dan solusinya.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

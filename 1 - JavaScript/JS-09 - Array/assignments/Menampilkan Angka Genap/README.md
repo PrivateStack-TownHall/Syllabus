@@ -35,3 +35,7 @@ const data = [10, 13, 8, 7, 6, 20];
 6
 20
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

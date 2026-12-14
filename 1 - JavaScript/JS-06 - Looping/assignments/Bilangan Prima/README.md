@@ -28,3 +28,7 @@ Bilangan prima adalah bilangan yang hanya memiliki **dua faktor**, yaitu **1** d
 ```text
 7 adalah Bilangan Prima
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

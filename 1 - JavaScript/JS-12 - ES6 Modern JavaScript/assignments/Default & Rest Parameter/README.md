@@ -72,3 +72,7 @@ createAnnouncement("Reminder", "Bawa Laptop");
 // Output
 ("Reminder: Bawa Laptop");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -64,3 +64,7 @@ mergeArrays("Hello", ["Mangga"]);
 // Output
 ("Parameter pertama harus berupa array.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

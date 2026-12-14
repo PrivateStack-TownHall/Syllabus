@@ -82,3 +82,7 @@ removeAge("Hello");
 // Output
 "Person harus berupa object."
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

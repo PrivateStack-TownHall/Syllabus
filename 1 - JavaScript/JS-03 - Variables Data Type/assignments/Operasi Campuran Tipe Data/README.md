@@ -35,3 +35,7 @@ console.log("5" - 3);
 53
 2
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

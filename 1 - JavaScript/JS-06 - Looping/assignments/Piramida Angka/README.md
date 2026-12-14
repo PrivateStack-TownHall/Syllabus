@@ -32,3 +32,7 @@ Pada setiap baris, tampilkan angka secara berurutan mulai dari **1** hingga nomo
 1 2 3 4
 1 2 3 4 5
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

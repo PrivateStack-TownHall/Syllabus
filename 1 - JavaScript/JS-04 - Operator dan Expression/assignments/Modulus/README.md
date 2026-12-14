@@ -32,3 +32,7 @@ Kemudian jelaskan apa yang dimaksud dengan **operator modulus** dan sebutkan sal
 ```text
 1
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

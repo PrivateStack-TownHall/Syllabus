@@ -43,3 +43,7 @@ Lulus
 ```text
 Tidak Lulus
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 Initialized empty Git repository in .../latihan-git/.git/
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

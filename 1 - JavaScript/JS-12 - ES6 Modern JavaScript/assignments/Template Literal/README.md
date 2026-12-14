@@ -62,3 +62,7 @@ createCompanyInfo("Admin", 123);
 // Output
 ("Semua parameter harus berupa string.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

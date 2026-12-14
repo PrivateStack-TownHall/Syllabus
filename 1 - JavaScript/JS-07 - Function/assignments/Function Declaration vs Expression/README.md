@@ -35,3 +35,7 @@ expressionFunction();
 Ini function declaration
 Ini function expression
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

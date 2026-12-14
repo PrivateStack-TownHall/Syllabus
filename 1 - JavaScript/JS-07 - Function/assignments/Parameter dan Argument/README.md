@@ -30,3 +30,7 @@ sapa("Andi", "Budi");
 ```text
 Andi & Budi
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

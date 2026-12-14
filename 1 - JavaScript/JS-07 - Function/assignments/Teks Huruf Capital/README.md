@@ -26,3 +26,7 @@ toUpper("hello");
 ```text
 HELLO
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

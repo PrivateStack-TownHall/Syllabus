@@ -115,3 +115,7 @@ findStudent(
 // Output
 "Nama harus berupa string."
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

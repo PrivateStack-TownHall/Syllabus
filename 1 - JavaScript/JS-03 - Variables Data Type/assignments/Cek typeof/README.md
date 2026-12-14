@@ -32,3 +32,7 @@ typeof "Sekolah Stack";
 ```text
 string
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -32,3 +32,7 @@ Gunakan nilai input sebagai panjang dan lebar kotak.
 #   #
 #####
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)
