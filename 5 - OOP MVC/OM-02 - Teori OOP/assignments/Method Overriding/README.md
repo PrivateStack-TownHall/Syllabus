@@ -36,3 +36,7 @@ Output: Hewan mengeluarkan suara
 ## Tips dan Trik
 
 - Method dengan nama yang sama di class turunan akan menggantikan (override) method milik parent saat dipanggil dari object turunan.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -36,3 +36,7 @@ Output: 50000
 ## Tips dan Trik
 
 - Default parameter dituliskan langsung di deklarasi constructor, misalnya `constructor(nama, saldo = 0)`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

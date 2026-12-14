@@ -10,3 +10,7 @@
 8. **Apa keuntungan MVC saat sebuah Controller perlu berkomunikasi dengan lebih dari satu Model?**
 9. **Apa perbedaan mendasar antara MVC dan menulis semua logika (data, tampilan, alur) dalam satu function besar?**
 10. **Apa manfaat validasi input dilakukan di Controller sebelum data diteruskan ke Model?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

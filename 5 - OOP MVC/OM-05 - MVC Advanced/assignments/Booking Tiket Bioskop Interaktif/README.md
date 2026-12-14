@@ -75,3 +75,7 @@ Output: Kursi tidak cukup
 
 - Ingat bahwa nomor yang ditampilkan ke pengguna dimulai dari 1, sedangkan index array dimulai dari 0 — kurangi 1 saat mengubah input menjadi index.
 - Kurangi `kursiTersedia` hanya setelah validasi jumlah tiket berhasil, bukan sebelumnya.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

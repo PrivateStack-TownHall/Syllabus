@@ -10,3 +10,7 @@
 8. **Apa manfaat menyimpan seluruh data sementara dalam sebuah array di Model selama program CLI berjalan?**
 9. **Kenapa penting menampilkan ringkasan/laporan di akhir program setelah menerima banyak input, bukan hanya menampilkan tiap input satu per satu?**
 10. **Apa tantangan utama saat menggabungkan OOP (class, inheritance) dengan pola MVC dalam sebuah aplikasi CLI yang kompleks?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

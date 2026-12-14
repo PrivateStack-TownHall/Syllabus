@@ -38,3 +38,7 @@ Output:
 ## Tips dan Trik
 
 - Inti polimorfisme adalah memanggil method yang sama (`luas()`) pada object berbeda, dan tiap object menjalankan versinya masing-masing secara otomatis.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

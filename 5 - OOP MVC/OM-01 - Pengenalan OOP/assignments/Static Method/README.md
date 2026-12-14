@@ -39,3 +39,7 @@ Output: 81
 ## Tips dan Trik
 
 - Static method melekat pada class itu sendiri, bukan pada object hasil `new`, sehingga dipanggil dengan `NamaClass.namaMethod()`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

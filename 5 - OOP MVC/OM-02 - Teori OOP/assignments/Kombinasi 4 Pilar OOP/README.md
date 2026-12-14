@@ -43,3 +43,7 @@ Output: 1500000
 
 - Karena `#gaji` bersifat private, class turunan tidak bisa mengaksesnya langsung — gunakan method publik seperti `getGaji()` sebagai jembatan.
 - Soal ini menggabungkan seluruh pilar OOP sekaligus: coba selesaikan satu pilar dulu (misalnya enkapsulasi), baru lanjut ke pilar berikutnya.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

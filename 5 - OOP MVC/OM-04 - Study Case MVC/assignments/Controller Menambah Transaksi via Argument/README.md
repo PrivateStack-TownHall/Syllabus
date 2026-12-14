@@ -33,3 +33,7 @@ Output: [Pemasukan] Gaji: Rp500000
 ## Tips dan Trik
 
 - Sama seperti soal MVC sebelumnya, Controller adalah satu-satunya bagian yang perlu tahu tentang `process.argv`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -63,3 +63,7 @@ Output:
 
 - Gunakan `Array.prototype.sort()` dengan fungsi pembanding `(a, b) => a.getPrioritas() - b.getPrioritas()` untuk mengurutkan dari prioritas tertinggi (angka terkecil) ke terendah.
 - Polimorfisme di soal ini terlihat dari cara kamu memanggil `getPrioritas()` yang sama persis untuk semua jenis pasien, tapi hasilnya berbeda tergantung class-nya.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

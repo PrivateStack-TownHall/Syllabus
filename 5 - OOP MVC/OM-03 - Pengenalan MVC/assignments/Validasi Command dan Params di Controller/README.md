@@ -58,3 +58,7 @@ Output: Nama: Mouse, Harga: Rp150000
 
 - Gunakan destructuring array `const [nama, hargaRaw] = params;` untuk mengambil elemen params dengan nama variabel yang jelas.
 - Gunakan `isNaN()` untuk memeriksa apakah hasil konversi angka valid atau tidak.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

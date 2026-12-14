@@ -60,3 +60,7 @@ Output: Jumlah harus berupa angka positif
 
 - Susun urutan validasi dari yang paling penting: cek `command` dulu, baru cek `jenis`, baru cek `jumlah`.
 - Pisahkan bagian "menghitung" dan "menampilkan" agar kode lebih mudah ditelusuri jika terjadi kesalahan.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

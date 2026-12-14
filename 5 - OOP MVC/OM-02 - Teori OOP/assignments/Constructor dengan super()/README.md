@@ -33,3 +33,7 @@ Output: Karyawan { nama: 'Vincent', jabatan: 'Developer' }
 ## Tips dan Trik
 
 - `super(...)` wajib dipanggil sebelum menggunakan `this` di dalam constructor class turunan.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

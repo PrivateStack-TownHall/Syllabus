@@ -71,3 +71,7 @@ Level: Pemula
 
 - Bagi 100 poin secara merata ke seluruh soal (misalnya `Math.round(100 / jumlahSoal)`) supaya skor akhir tetap masuk akal berapapun jumlah soalnya.
 - Gunakan `.toUpperCase()` pada jawaban pengguna sebelum dibandingkan, supaya jawaban huruf kecil maupun besar tetap dianggap sama.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

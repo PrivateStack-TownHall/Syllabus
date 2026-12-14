@@ -10,3 +10,7 @@
 8. **Kenapa penting menguji Controller dengan berbagai skenario input (valid dan tidak valid) dalam studi kasus?**
 9. **Apa yang dimaksud dengan "single responsibility" dalam konteks studi kasus MVC, dan kenapa penting?**
 10. **Kenapa penting merancang format output/laporan (misalnya struk atau ringkasan) sejak awal dalam studi kasus yang berorientasi pada hasil akhir?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -37,3 +37,7 @@ Output: Honda Hitam
 
 - Gunakan `this.namaProperty = value` di dalam constructor untuk menyimpan data ke object.
 - Property yang disimpan lewat `this` di constructor otomatis bisa diakses lewat `namaObject.namaProperty`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

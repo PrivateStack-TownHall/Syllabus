@@ -10,3 +10,7 @@
 8. **Apa fungsi static method pada sebuah class?**
 9. **Apa fungsi getter dan setter dalam sebuah class?**
 10. **Kenapa OOP dianggap memudahkan pengelolaan kode pada aplikasi berskala besar?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

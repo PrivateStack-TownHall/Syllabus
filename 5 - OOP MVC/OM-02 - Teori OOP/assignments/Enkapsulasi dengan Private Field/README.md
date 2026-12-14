@@ -40,3 +40,7 @@ Output: 0
 ## Tips dan Trik
 
 - Private field (diawali `#`) hanya bisa diakses dari dalam class itu sendiri, tidak bisa diakses langsung dari luar seperti `akun1.#saldo`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)
