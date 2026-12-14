@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 { id: 1, nama: 'Mouse' }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

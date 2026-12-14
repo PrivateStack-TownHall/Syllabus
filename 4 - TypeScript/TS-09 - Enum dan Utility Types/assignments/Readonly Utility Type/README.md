@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 { nama: 'Vincent', email: 'vincent@email.com' }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

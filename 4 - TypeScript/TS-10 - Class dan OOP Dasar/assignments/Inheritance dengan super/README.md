@@ -18,3 +18,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 ```
 Karyawan { nama: 'Vincent', umur: 25, jabatan: 'Frontend Developer' }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

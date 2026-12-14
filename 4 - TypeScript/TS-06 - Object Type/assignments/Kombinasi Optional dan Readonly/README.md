@@ -18,3 +18,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 ```
 { id: 1, nama: 'Laptop' }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

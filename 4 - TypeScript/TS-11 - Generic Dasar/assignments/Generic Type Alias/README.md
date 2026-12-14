@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 { success: true, data: 'Berhasil disimpan' }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

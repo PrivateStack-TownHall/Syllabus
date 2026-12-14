@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 { isi: 100 } { isi: 'Sekolah Stack' }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

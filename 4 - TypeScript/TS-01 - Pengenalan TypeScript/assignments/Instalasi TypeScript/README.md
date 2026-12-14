@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 Version 5.x.x
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

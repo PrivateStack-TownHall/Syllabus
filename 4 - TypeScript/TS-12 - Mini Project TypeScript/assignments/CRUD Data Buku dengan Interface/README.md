@@ -18,3 +18,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 ```
 [ { judul: 'Laskar Pelangi', penulis: 'Andrea Hirata', tahun: 2006 } ]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

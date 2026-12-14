@@ -19,3 +19,7 @@ Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi b
 { success: true, data: 'OK' }
 { success: true, data: [ 1, 2, 3 ] }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

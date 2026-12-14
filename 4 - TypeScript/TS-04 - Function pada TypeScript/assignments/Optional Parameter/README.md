@@ -19,3 +19,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 Halo, Vincent!
 Selamat pagi, Vincent!
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

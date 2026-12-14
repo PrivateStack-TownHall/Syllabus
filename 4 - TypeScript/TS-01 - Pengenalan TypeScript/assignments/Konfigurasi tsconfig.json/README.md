@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 message TS6071: Successfully created a tsconfig.json file.
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

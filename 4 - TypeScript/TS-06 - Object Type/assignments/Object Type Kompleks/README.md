@@ -24,3 +24,7 @@ Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi b
   ]
 }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

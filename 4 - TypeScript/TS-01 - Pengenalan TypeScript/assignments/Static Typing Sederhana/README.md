@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 error TS2322: Type 'string' is not assignable to type 'number'.
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

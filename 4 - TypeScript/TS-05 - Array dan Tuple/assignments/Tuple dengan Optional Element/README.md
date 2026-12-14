@@ -19,3 +19,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 [ 'Vincent', 25 ]
 [ 'Budi', 22, 'budi@email.com' ]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

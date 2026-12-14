@@ -18,3 +18,7 @@ Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi b
 ```
 { status: 'SELESAI' }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)
