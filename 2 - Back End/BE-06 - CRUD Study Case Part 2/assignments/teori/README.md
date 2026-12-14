@@ -10,3 +10,7 @@
 8. **Bagaimana cara mengirim response error yang informatif ke client?**
 9. **Apa itu soft delete dan kapan biasanya dipakai?**
 10. **Kenapa penting memisahkan logic bisnis dari controller (misalnya ke dalam service/helper)?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

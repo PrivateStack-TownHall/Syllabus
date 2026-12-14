@@ -89,3 +89,7 @@ createStudent("Vincent", 17, "");
 // Output
 ("Class harus berupa string.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

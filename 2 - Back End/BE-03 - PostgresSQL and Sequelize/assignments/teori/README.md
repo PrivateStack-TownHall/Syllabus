@@ -10,3 +10,7 @@
 8. **Sebutkan beberapa tipe data umum di PostgreSQL.**
 9. **Apa perbedaan antara `sync()` dan migration di Sequelize?**
 10. **Apa itu environment configuration (config.json/.env) dalam project Sequelize?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

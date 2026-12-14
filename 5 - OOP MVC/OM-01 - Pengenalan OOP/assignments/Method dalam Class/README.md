@@ -39,3 +39,7 @@ Output: Halo, nama saya Ani
 ## Tips dan Trik
 
 - Di dalam method, gunakan `this.nama` untuk mengakses property milik object yang sedang memanggil method tersebut.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

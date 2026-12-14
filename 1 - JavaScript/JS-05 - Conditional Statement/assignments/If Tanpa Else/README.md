@@ -40,3 +40,7 @@ Stok = 20
 ```text
 (Tidak ada output)
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -39,3 +39,7 @@ Output: Nama: Webcam, Harga: Rp600000
 ## Tips dan Trik
 
 - Controller sebaiknya menjadi satu-satunya bagian program yang berurusan langsung dengan `process.argv`; Model dan View tidak perlu tahu argument datang dari mana.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

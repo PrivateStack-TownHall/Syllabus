@@ -30,3 +30,7 @@ Bekasi
 Jawa Barat
 Indonesia
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

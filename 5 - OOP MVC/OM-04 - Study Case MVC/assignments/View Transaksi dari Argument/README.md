@@ -33,3 +33,7 @@ Output: [Pengeluaran] Makan siang: Rp20000
 ## Tips dan Trik
 
 - Ingat gunakan tanda kutip di terminal untuk elemen `params` yang mengandung spasi.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

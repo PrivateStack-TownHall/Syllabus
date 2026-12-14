@@ -26,3 +26,7 @@ Namun, kata **"Admin"** tidak boleh ditulis secara langsung. Simpan terlebih dah
 ```text
 Selamat pagi, Admin
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

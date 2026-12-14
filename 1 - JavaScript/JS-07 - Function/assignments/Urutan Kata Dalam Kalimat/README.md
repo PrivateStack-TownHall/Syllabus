@@ -40,3 +40,7 @@ reverseSentence("saya belajar javascript");
 ```text
 javascript belajar saya
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

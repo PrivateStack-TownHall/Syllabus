@@ -1,4 +1,6 @@
-# Tujuan Pembelajaran
+# Assignments - JS-11 - Array of Object
+
+## Tujuan Pembelajaran
 - Memahami struktur array of object
 - Mampu menyaring data dengan filter() berdasarkan kondisi tertentu
 - Mampu mengurutkan array of object dengan sort()
@@ -8,25 +10,14 @@
 
 ---
 
-# Assignment 1 - Filter Array of Object (Easy)
-Lihat detail lengkap di folder [Filter Array of Object](./Filter%20Array%20of%20Object/README.md)
+## Daftar Assignment
+
+- [Assignment 1 - Filter Array of Object (Easy)](./Filter%20Array%20of%20Object/README.md)
+- [Assignment 2 - Sort Array of Object (Easy)](./Sort%20Array%20of%20Object/README.md)
+- [Assignment 3 - Map ke Property Tertentu (Medium)](./Map%20ke%20Property%20Tertentu/README.md)
+- [Assignment 4 - CRUD Array of Object (Medium)](./CRUD%20Array%20of%20Object/README.md)
+- [Assignment 5 - Grouping Array of Object (Hard)](./Grouping%20Array%20of%20Object/README.md)
 
 ---
 
-# Assignment 2 - Sort Array of Object (Easy)
-Lihat detail lengkap di folder [Sort Array of Object](./Sort%20Array%20of%20Object/README.md)
-
----
-
-# Assignment 3 - Map ke Property Tertentu (Medium)
-Lihat detail lengkap di folder [Map ke Property Tertentu](./Map%20ke%20Property%20Tertentu/README.md)
-
----
-
-# Assignment 4 - CRUD Array of Object (Medium)
-Lihat detail lengkap di folder [CRUD Array of Object](./CRUD%20Array%20of%20Object/README.md)
-
----
-
-# Assignment 5 - Grouping Array of Object (Hard)
-Lihat detail lengkap di folder [Grouping Array of Object](./Grouping%20Array%20of%20Object/README.md)
+[← Kembali ke JS-11 - Array of Object](../README.md)

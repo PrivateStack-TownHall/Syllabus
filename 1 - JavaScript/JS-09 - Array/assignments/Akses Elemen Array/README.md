@@ -32,3 +32,7 @@ const fruits = ["Apel", "Jeruk", "Mangga", "Anggur"];
 Apel
 Anggur
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

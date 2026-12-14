@@ -30,3 +30,7 @@ const produk = [
   { nama: "Monitor", harga: 1200000 }
 ]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

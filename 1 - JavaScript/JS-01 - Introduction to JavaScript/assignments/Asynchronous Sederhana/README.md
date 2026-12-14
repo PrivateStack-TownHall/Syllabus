@@ -20,3 +20,7 @@ Mulai
 Selesai
 Proses async selesai
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

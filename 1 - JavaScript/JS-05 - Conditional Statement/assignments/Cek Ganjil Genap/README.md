@@ -40,3 +40,7 @@ Ganjil
 ```text
 Genap
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

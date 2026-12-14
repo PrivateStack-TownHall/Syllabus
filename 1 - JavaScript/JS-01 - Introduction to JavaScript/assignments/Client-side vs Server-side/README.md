@@ -18,3 +18,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 ```
 (muncul alert "Diklik dari browser!" saat tombol diklik di browser)
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

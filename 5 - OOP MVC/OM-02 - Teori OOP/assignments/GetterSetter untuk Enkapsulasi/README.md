@@ -36,3 +36,7 @@ Output: 32
 ## Tips dan Trik
 
 - Rumus konversi Celsius ke Fahrenheit: `F = C * 9/5 + 32`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

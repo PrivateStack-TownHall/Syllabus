@@ -32,3 +32,7 @@ number
 string
 boolean
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

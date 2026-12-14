@@ -38,3 +38,7 @@ Sebagai contoh, faktor dari **10** adalah:
 5
 10
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

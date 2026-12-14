@@ -25,3 +25,7 @@ Jalankan program tersebut, kemudian amati hasil yang ditampilkan. Setelah itu, j
 6
 6
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -21,3 +21,7 @@ Selanjutnya, ubahlah pseudocode yang telah kamu buat pada **Assignment 2 - Cek G
 
 - Penjelasan mengenai perbedaan flowchart dan pseudocode menggunakan bahasa sendiri.
 - Alur flowchart dari Assignment 2 yang dituliskan dalam bentuk langkah-langkah secara berurutan.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

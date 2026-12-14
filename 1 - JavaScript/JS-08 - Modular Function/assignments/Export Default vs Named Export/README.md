@@ -28,3 +28,7 @@ export function bagi(a, b) {
 20
 5
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

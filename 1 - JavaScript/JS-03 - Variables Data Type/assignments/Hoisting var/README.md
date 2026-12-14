@@ -25,3 +25,7 @@ Selanjutnya, jelaskan mengapa hasil yang ditampilkan sebelum dan sesudah deklara
 undefined
 Halo Sekolah Stack
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

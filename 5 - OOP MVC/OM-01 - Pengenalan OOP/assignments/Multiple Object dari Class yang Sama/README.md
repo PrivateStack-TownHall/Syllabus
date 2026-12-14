@@ -30,3 +30,7 @@ Output: Produk { nama: 'Mouse', harga: 150000 } Produk { nama: 'Keyboard', harga
 ## Tips dan Trik
 
 - Setiap object yang dibuat dari `new` memiliki property masing-masing yang independen satu sama lain, meskipun berasal dari class yang sama.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

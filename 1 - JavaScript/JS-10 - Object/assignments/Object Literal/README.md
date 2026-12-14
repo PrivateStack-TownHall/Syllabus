@@ -88,3 +88,7 @@ createPerson("Vincent", 25, "");
 // Output
 "Pekerjaan harus berupa string."
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

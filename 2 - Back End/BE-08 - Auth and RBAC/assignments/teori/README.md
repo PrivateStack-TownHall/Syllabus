@@ -10,3 +10,7 @@
 8. **Apa itu refresh token dan kenapa dipakai bersama access token?**
 9. **Kenapa sebaiknya token tidak disimpan di localStorage untuk aplikasi yang sangat sensitif?**
 10. **Apa risiko jika sistem tidak menerapkan otorisasi dengan benar?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

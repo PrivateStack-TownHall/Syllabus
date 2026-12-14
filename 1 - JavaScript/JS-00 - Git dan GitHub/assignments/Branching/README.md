@@ -19,3 +19,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 Switched to a new branch 'feature-login'
 [feature-login d4e5f6g] add login feature
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

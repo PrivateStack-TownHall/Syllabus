@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 10 sepuluh false
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

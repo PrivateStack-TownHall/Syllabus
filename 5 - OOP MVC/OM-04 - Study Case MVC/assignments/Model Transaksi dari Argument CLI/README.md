@@ -33,3 +33,7 @@ Output: TransaksiModel { jenis: 'Pemasukan', jumlah: '500000', keterangan: 'Gaji
 ## Tips dan Trik
 
 - Jika keterangan terdiri dari beberapa kata (misalnya "Gaji Bulanan"), gunakan tanda kutip saat menjalankan perintah, contoh: `node index.js tambah Pemasukan 500000 "Gaji Bulanan"`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

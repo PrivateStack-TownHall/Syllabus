@@ -10,3 +10,7 @@
 8. **Kenapa validasi role di frontend saja tidak cukup untuk keamanan aplikasi?**
 9. **Apa itu logout dari sisi frontend, dan apa yang perlu dilakukan saat proses ini?**
 10. **Bagaimana cara mengirim token ke backend saat melakukan request ke endpoint yang terproteksi?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

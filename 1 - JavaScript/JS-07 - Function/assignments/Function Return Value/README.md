@@ -30,3 +30,7 @@ console.log(hitungLuasPersegiPanjang(10, 5));
 ```text
 50
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -18,3 +18,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 ```
 string number boolean undefined
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -30,3 +30,7 @@ const counterModule = (function () {
 ```
 
 Kedua versi (IIFE dan ES6 Module) harus menghasilkan output yang sama, namun variabel `counter` tidak bisa diakses langsung dari luar function/module.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

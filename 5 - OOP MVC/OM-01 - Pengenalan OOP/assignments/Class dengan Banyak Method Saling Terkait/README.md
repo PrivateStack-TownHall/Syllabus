@@ -59,3 +59,7 @@ Output: 50000
 
 - Gunakan `Array.prototype.reduce()` untuk menjumlahkan total dari seluruh item di dalam array secara ringkas.
 - Pisahkan tanggung jawab tiap method: satu method fokus untuk satu tugas saja (menambah, menghitung, atau menampilkan).
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

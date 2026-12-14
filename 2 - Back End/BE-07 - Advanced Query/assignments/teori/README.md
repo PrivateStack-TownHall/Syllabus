@@ -10,3 +10,7 @@
 8. **Apa fungsi `WHERE` dan `HAVING` dalam SQL, dan apa bedanya?**
 9. **Apa itu transaction dalam database?**
 10. **Kenapa index bisa mempercepat query tapi juga punya trade-off?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 Vincent 25 true
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -10,3 +10,7 @@
 8. **Bagaimana cara menangani error saat fetch data gagal?**
 9. **Apa yang dimaksud dengan loading state saat fetch data?**
 10. **Kenapa penting membersihkan (cleanup) efek tertentu di dalam `useEffect`, misalnya saat component unmount?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

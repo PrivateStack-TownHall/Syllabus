@@ -33,3 +33,7 @@ Output: Kendaraan menyala
 ## Tips dan Trik
 
 - Awalan underscore (`_namaMethod`) adalah konvensi umum untuk menandai method yang sifatnya "internal" dan tidak dimaksudkan dipanggil langsung dari luar.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

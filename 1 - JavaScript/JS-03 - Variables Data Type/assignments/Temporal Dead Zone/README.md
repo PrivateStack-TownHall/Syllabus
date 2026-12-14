@@ -22,3 +22,7 @@ Jalankan program tersebut, amati error yang muncul, kemudian jelaskan mengapa er
 ```text
 ReferenceError: Cannot access 'skor' before initialization
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

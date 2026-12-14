@@ -90,3 +90,7 @@ showStudent("Hello");
 // Output
 "Student harus berupa object."
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

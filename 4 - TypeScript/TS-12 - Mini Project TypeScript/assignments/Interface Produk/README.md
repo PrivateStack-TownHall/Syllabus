@@ -19,3 +19,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 Mouse: Rp150000
 Keyboard: Rp300000
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

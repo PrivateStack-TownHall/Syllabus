@@ -20,3 +20,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
  1 file changed, 0 insertions(+), 0 deletions(-)
  create mode 100644 index.html
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

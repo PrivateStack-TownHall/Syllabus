@@ -26,3 +26,7 @@ Setelah itu, tampilkan kedua array tersebut menggunakan `console.log()`.
 []
 [10, 20, 30, 40, 50]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

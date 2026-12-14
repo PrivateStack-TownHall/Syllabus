@@ -50,3 +50,7 @@ Plat : Ganjil
 ```text
 Layak Jual Bersyarat
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

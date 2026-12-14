@@ -45,3 +45,7 @@ Output: Penarikan berhasil, sisa saldo: 50000
 ## Tips dan Trik
 
 - Validasi sebaiknya dilakukan di awal method (early return / early check) sebelum mengubah nilai property, agar logikanya lebih mudah dibaca.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

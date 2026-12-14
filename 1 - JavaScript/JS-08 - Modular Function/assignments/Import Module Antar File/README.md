@@ -21,3 +21,7 @@ export const buah = ["Apel", "Jeruk", "Mangga", "Pisang", "Anggur"];
 ```text
 5
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

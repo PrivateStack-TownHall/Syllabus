@@ -77,3 +77,7 @@ getObjectInfo("Hello");
 // Output
 ("Input harus berupa object.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

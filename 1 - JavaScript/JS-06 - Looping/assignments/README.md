@@ -1,4 +1,6 @@
-# Tujuan Pembelajaran
+# Assignments - JS-06 - Looping
+
+## Tujuan Pembelajaran
 - Mampu menggunakan for, while, dan do-while
 - Memahami penggunaan break dan continue
 - Mampu membuat nested loop
@@ -6,178 +8,24 @@
 
 ---
 
-# Assignment 1 - Cetak Angka 1-10 (Easy)
-Cetak angka 1 sampai 10 menggunakan loop `for`.
+## Daftar Assignment
 
-```js
-for (let i = 1; i <= 10; i++) {
-  console.log(i);
-}
-```
-
-**Hasil yang diharapkan:**
-```
-1
-2
-3
-...
-10
-```
-
----
-
-# Assignment 2 - While vs Do-While (Easy)
-Buat contoh loop `while` dan `do-while` yang mencetak angka 1 sampai 5.
-
-```js
-let i = 1;
-while (i <= 5) {
-  console.log(i);
-  i++;
-}
-
-let j = 1;
-do {
-  console.log(j);
-  j++;
-} while (j <= 5);
-```
-
-**Hasil yang diharapkan:**
-```
-1
-2
-3
-4
-5
-```
+- [Assignment 6 - Nilai Terbesar dari 3 Angka (Medium)](./Nilai%20Terbesar%20Dari%203%20Angka/README.md)
+- [Assignment 6 - Pola Segitiga Bintang (Medium)](./Pola%20Segitiga%20Bintang/README.md)
+- [Assignment 7 - Total dari 1 hingga N (Medium)](./Total%20Dari%201%20Hingga%20N/README.md)
+- [Assignment - Menampilkan Angka Genap 1–20 (Easy)](./Angka%20Genap%201-20/README.md)
+- [Assignment - Bilangan Prima (Medium)](./Bilangan%20Prima/README.md)
+- [Assignment - Block Scope dalam Perulangan (Hard)](./Block%20Scope%20dalam%20Loop/README.md)
+- [Assignment - Menggunakan `break` pada Perulangan (Easy)](./Break%20Loop/README.md)
+- [Assignment - Mencetak Angka Ganjil Dari 1–10 Menggunakan `for` (Easy)](./Cetak%20Angka%20Ganjil%20Dari%201-10/README.md)
+- [Assignment - Menggunakan `continue` pada Perulangan (Easy)](./Continue%20Loop/README.md)
+- [Assignment - Menampilkan Pola Kotak (Hard)](./Kotak/README.md)
+- [Assignment - Menentukan Faktor Bilangan (Medium)](./Menentukan%20Faktor%20Bilangan/README.md)
+- [Assignment - Piramida Angka (Hard)](./Piramida%20Angka/README.md)
+- [Assignment - Menampilkan Pola Segitiga (Medium)](./Segitiga%20Siku%20Siku/README.md)
+- [Assignment - Kelipatan 3 dan 5 (Easy)](./Total%20Kelipatan%203%20dan%205/README.md)
+- [Assignment - Perulangan `while` dan `do...while` (Easy)](./While%20vs%20Do-While/README.md)
 
 ---
 
-# Assignment 3 - Break Loop (Easy)
-Hentikan loop ketika menemukan angka 5 menggunakan `break`.
-
-```js
-for (let i = 1; i <= 10; i++) {
-  if (i === 5) break;
-  console.log(i);
-}
-```
-
-**Hasil yang diharapkan:**
-```
-1
-2
-3
-4
-```
-
----
-
-# Assignment 4 - Continue Loop (Easy)
-Lewati angka kelipatan 3 menggunakan `continue`.
-
-```js
-for (let i = 1; i <= 10; i++) {
-  if (i % 3 === 0) continue;
-  console.log(i);
-}
-```
-
-**Hasil yang diharapkan:**
-```
-1
-2
-4
-5
-7
-8
-10
-```
-
----
-
-# Assignment 5 - Angka Genap 1-20 (Easy)
-Cetak semua angka genap dari 1 sampai 20.
-
-```js
-for (let i = 1; i <= 20; i++) {
-  if (i % 2 === 0) console.log(i);
-}
-```
-
-**Hasil yang diharapkan:**
-```
-2
-4
-6
-...
-20
-```
-
----
-
-# Assignment 6 - Pola Segitiga Bintang (Medium)
-Cetak pola segitiga bintang (*) sebanyak 5 baris menggunakan nested loop.
-
-```js
-for (let i = 1; i <= 5; i++) {
-  let baris = "";
-  for (let j = 1; j <= i; j++) {
-    baris += "*";
-  }
-  console.log(baris);
-}
-```
-
-**Hasil yang diharapkan:**
-```
-*
-**
-***
-****
-*****
-```
-
----
-
-# Assignment 7 - Total Kelipatan 3 (Medium)
-Hitung total penjumlahan semua angka kelipatan 3 antara 1 sampai 100.
-
-```js
-let total = 0;
-for (let i = 1; i <= 100; i++) {
-  if (i % 3 === 0) total += i;
-}
-
-console.log(total);
-```
-
-**Hasil yang diharapkan:**
-```
-1683
-```
-
----
-
-# Assignment 8 - Piramida Angka (Hard)
-Cetak pola piramida angka sampai baris ke-5 menggunakan nested loop.
-
-```js
-for (let i = 1; i <= 5; i++) {
-  let baris = "";
-  for (let j = 1; j <= i; j++) {
-    baris += j + " ";
-  }
-  console.log(baris.trim());
-}
-```
-
-**Hasil yang diharapkan:**
-```
-1
-1 2
-1 2 3
-1 2 3 4
-1 2 3 4 5
-```
+[← Kembali ke JS-06 - Looping](../README.md)

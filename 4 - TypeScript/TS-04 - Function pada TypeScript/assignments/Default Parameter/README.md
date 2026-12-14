@@ -19,3 +19,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 90000
 80000
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

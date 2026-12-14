@@ -35,3 +35,7 @@ Nilai Terbesar : 67
 Nilai Terkecil : 3
 Selisih : 64
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -10,3 +10,7 @@
 8. **Apa manfaat menentukan struktur folder (misalnya components, pages, hooks, services) sejak awal studi kasus frontend?**
 9. **Kenapa penting mempertimbangkan responsive design sejak awal membangun tampilan studi kasus, bukan di akhir?**
 10. **Kenapa penting melakukan testing manual di browser secara berkala selama pengerjaan studi kasus, bukan hanya di akhir?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

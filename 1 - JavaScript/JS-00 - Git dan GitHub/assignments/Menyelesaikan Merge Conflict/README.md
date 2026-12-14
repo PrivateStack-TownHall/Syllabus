@@ -20,3 +20,7 @@ Auto-merging index.html
 CONFLICT (content): Merge conflict in index.html
 Automatic merge failed; fix conflicts and then commit the result.
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

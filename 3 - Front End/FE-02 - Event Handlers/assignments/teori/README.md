@@ -10,3 +10,7 @@
 8. **Apa itu event delegation dan kenapa berguna dalam aplikasi besar?**
 9. **Kenapa function handler sebaiknya tidak dibuat ulang setiap render jika tidak diperlukan?**
 10. **Bagaimana cara menangani event keyboard, misalnya menekan tombol Enter pada input?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

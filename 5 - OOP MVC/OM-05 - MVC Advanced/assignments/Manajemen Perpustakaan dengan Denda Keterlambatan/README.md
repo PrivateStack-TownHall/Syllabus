@@ -63,3 +63,7 @@ Total Denda: Rp6000
 
 - Gunakan `Math.max(0, jumlahHari - batasHari)` untuk memastikan hari keterlambatan tidak pernah bernilai negatif.
 - Hitung dan simpan denda langsung saat data ditambahkan ke Model, supaya `totalDenda()` tinggal menjumlahkan nilai yang sudah ada.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -10,3 +10,7 @@
 8. **Bagaimana cara menerapkan style saat hover atau focus di Tailwind?**
 9. **Apa itu purge/content configuration di Tailwind dan kenapa penting untuk production?**
 10. **Kapan sebaiknya membuat custom CSS terpisah meski sudah memakai Tailwind?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

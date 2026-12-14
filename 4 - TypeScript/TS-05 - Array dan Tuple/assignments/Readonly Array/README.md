@@ -18,3 +18,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 ```
 [ 'merah', 'hijau', 'biru' ]
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

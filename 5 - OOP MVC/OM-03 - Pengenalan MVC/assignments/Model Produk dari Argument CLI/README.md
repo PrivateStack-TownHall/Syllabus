@@ -40,3 +40,7 @@ Output: ProdukModel { nama: 'Keyboard', harga: '300000' }
 
 - Pola `command` + `params` sering dipakai di CLI tools sungguhan: `command` adalah kata pertama setelah nama file (biasanya sebuah aksi), sedangkan `params` adalah sisa argument setelahnya dalam bentuk array.
 - `process.argv.slice(3)` akan selalu mengembalikan array, meskipun argumentnya cuma satu atau bahkan kosong.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

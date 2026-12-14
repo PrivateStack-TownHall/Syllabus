@@ -61,3 +61,7 @@ greet(123);
 // Output
 ("Name harus berupa string.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

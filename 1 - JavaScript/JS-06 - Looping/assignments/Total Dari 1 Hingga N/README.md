@@ -34,3 +34,7 @@ Program harus menggunakan **struktur perulangan** untuk menjumlahkan setiap angk
 ```text
 1 + 2 + 3 + 4 + 5 = 15
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

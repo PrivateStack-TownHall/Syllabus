@@ -18,3 +18,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 ```
 error TS2322: Type 'number' is not assignable to type 'string'.
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

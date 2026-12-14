@@ -28,3 +28,7 @@ Selamat pagi
 ```text
 12
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

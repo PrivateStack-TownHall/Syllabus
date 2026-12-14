@@ -66,3 +66,7 @@ convertToFahrenheit("30");
 // Output
 ("Suhu harus berupa number.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

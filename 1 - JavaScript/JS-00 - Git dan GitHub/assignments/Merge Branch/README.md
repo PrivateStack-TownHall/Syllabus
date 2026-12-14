@@ -21,3 +21,7 @@ Fast-forward
  index.html | 2 ++
  1 file changed, 2 insertions(+)
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -10,3 +10,7 @@
 8. **Apa perbedaan entity dan atribut dalam ERD?**
 9. **Kenapa penting menentukan foreign key dengan benar saat membuat ERD?**
 10. **Apa yang terjadi jika desain ERD sebuah aplikasi salah sejak awal?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -10,3 +10,7 @@
 8. **Apa yang terjadi jika environment variable penting (misalnya kredensial database) belum diatur di platform hosting?**
 9. **Apa itu continuous deployment (CD) secara garis besar?**
 10. **Kenapa penting melakukan testing sebelum melakukan deployment ke production?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

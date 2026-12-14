@@ -10,3 +10,7 @@
 8. **Apa perbedaan antara enkapsulasi dan abstraksi?**
 9. **Apa manfaat menggunakan inheritance dibanding menulis ulang kode yang sama di banyak class?**
 10. **Apa risiko yang bisa muncul jika inheritance dipakai terlalu dalam/bertingkat-tingkat?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

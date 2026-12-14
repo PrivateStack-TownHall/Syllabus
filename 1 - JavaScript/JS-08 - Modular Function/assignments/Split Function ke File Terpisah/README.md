@@ -18,3 +18,7 @@ Luas: 16
 Keliling: 16
 Volume: 64
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

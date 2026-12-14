@@ -10,3 +10,7 @@
 8. **Apa yang perlu diperhatikan terkait routing saat men-deploy aplikasi SPA (React) ke platform hosting statis?**
 9. **Apa itu custom domain dalam konteks deployment di Vercel?**
 10. **Kenapa penting mengecek log deployment jika proses deploy gagal di Vercel?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

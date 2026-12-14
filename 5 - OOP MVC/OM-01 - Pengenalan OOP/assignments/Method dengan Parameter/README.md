@@ -36,3 +36,7 @@ Output: 5
 ## Tips dan Trik
 
 - Method tidak selalu harus menggunakan `this` jika tidak butuh mengakses property object.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

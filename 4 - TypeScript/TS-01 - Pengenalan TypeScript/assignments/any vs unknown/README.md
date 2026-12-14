@@ -18,3 +18,7 @@ Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi b
 ```
 TEKS
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -39,3 +39,7 @@ Output: Nama: Monitor, Harga: Rp2500000
 ## Tips dan Trik
 
 - Selalu konversi elemen `params` yang seharusnya berupa angka menggunakan `Number()`, karena semua elemen `params` masih berupa string.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

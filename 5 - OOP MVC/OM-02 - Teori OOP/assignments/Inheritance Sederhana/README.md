@@ -33,3 +33,7 @@ Output: Hewan mengeluarkan suara
 ## Tips dan Trik
 
 - Class turunan (`extends`) otomatis mewarisi seluruh method dari parent class-nya, meskipun tidak dituliskan ulang.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

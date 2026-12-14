@@ -19,3 +19,7 @@ Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi b
 Ini string: HELLO
 Ini number: 3.14
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

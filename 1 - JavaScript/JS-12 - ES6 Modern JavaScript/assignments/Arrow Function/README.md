@@ -52,3 +52,7 @@ square("6");
 // Output
 ("Input harus berupa number.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

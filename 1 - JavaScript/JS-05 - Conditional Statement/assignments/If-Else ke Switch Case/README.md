@@ -30,3 +30,7 @@ Nilai = 85
 ```text
 B
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -92,3 +92,7 @@ checkPrime("10");
 // Output
 ("Input harus berupa number.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

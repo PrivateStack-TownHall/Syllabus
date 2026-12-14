@@ -36,3 +36,7 @@ Output: Siswa { nama: 'Budi', umur: 22 }
 ## Tips dan Trik
 
 - Saat sebuah object di-`console.log`, JavaScript otomatis menampilkan nama class beserta seluruh property-nya.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

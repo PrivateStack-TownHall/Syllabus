@@ -19,3 +19,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 101
 A101
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

@@ -30,3 +30,7 @@ atau
 ```
 
 atau angka lain antara **1 sampai 10**.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

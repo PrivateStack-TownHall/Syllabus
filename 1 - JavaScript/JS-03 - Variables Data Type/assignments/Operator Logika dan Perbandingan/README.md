@@ -40,3 +40,7 @@ Kemudian jelaskan **alasan** mengapa setiap variabel menghasilkan nilai tersebut
 
 - Nilai dari setiap variabel (`z`, `p`, `q`, `r`, dan `total`).
 - Penjelasan mengenai alasan mengapa setiap ekspresi menghasilkan nilai tersebut.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

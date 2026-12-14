@@ -18,3 +18,7 @@ Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi b
 ```
 { nama: 'Mouse', harga: 150000 }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

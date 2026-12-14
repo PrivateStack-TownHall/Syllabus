@@ -52,3 +52,7 @@ Output: 250000
 ## Tips dan Trik
 
 - Properti internal biasanya diberi awalan underscore (`_harga`) agar tidak bentrok nama dengan getter/setter yang bernama `harga`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

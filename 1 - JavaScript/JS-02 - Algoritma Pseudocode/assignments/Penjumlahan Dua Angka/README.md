@@ -28,3 +28,7 @@ Program harus menerima dua buah angka sebagai masukan, kemudian menghitung dan m
 ```text
 15
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

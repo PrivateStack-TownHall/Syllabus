@@ -10,3 +10,7 @@
 8. **Bagaimana Zod dan React Hook Form biasanya dipakai bersama?**
 9. **Apa itu query key dalam TanStack Query?**
 10. **Kenapa kombinasi shadcn/ui, TanStack Query, Zod, dan React Hook Form sering dipakai bersama dalam project modern?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

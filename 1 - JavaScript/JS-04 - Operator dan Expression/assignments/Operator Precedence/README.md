@@ -34,3 +34,7 @@ console.log((3 + 4 * 2 > 10 && 5 < 6) || false);
 ```text
 true
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

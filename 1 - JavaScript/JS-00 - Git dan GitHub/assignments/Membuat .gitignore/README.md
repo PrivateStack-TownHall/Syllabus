@@ -20,3 +20,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
  1 file changed, 1 insertion(+)
  create mode 100644 .gitignore
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

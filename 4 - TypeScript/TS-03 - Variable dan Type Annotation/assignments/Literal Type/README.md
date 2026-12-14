@@ -19,3 +19,7 @@ Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami 
 medium
 error TS2322: Type '"extra-large"' is not assignable to type '"small" | "medium" | "large"'.
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

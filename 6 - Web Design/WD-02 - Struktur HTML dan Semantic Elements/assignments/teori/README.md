@@ -10,3 +10,7 @@
 8. **Apa fungsi atribut `alt` pada tag `<img>`?**
 9. **Apa itu elemen block-level dan inline dalam HTML? Berikan contohnya.**
 10. **Kenapa struktur HTML yang rapi dan semantic memudahkan proses styling dengan CSS di tahap berikutnya?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

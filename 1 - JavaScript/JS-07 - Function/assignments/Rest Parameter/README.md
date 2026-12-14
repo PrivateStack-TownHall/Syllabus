@@ -28,3 +28,7 @@ sum(1, 2, 3, 4, 5);
 ```text
 15
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

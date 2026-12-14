@@ -10,3 +10,7 @@
 8. **Kenapa penting melakukan testing responsive di berbagai ukuran layar (mobile, tablet, desktop) menjelang akhir studi kasus?**
 9. **Apa yang dimaksud dengan technical debt di sisi frontend? Berikan satu contoh yang biasa terjadi dalam studi kasus.**
 10. **Kenapa penting melakukan retrospective setelah studi kasus frontend selesai dikerjakan?**
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

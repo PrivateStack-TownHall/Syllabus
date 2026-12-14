@@ -62,3 +62,7 @@ Total Pendapatan Parkir: Rp19000
 
 - Polimorfisme di soal ini terlihat dari cara kamu memanggil `hitungTarif()` yang sama persis untuk `Mobil` maupun `Motor`, tapi hasilnya berbeda tergantung object-nya.
 - Akumulasikan `totalPendapatan` di luar loop (sebelum `while` dimulai), lalu tambahkan nilainya setiap kali satu kendaraan selesai diproses.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

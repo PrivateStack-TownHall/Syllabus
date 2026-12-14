@@ -18,3 +18,7 @@ Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk mera
 ```
 { nama: 'Mouse', harga: 150000 } { nama: 'Keyboard', harga: 300000 }
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

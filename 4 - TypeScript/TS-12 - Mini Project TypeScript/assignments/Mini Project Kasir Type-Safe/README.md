@@ -21,3 +21,7 @@ Kopi x2 = 40000
 Roti x3 = 45000
 Total Akhir: 76500
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

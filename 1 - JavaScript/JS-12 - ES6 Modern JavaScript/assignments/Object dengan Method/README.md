@@ -98,3 +98,7 @@ product.applyDiscount(120);
 // Output
 ("Persentase diskon tidak valid.");
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

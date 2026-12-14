@@ -51,3 +51,7 @@ Output: 10000
 ## Tips dan Trik
 
 - `this` selalu merujuk ke object yang sedang memanggil method tersebut, jadi perubahan lewat `this.saldo` akan tersimpan di object itu sendiri.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

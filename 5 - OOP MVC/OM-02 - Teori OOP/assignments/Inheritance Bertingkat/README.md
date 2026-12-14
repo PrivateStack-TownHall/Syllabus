@@ -44,3 +44,7 @@ Meong!
 ## Tips dan Trik
 
 - Rantai inheritance bisa lebih dari satu tingkat; sebuah class bisa mewarisi method dari parent, grandparent, dan seterusnya selama masih terhubung lewat `extends`.
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)

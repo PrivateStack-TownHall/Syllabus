@@ -102,3 +102,7 @@ addEmail(
 // Output
 "Email harus berupa string."
 ```
+
+---
+
+[← Kembali ke Daftar Assignment](../README.md)
