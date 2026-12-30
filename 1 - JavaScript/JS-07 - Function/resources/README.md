@@ -1,6 +1,8 @@
 # Resources - JS-07 - Function
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Function JavaScript](./function-cheatsheet.md)
 
 ---
 

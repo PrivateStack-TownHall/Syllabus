@@ -1,6 +1,8 @@
 # Lessons - JS-07 - Function
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Function, Parameter, Return Value, dan Closure](./Function/README.md)
 
 ---
 
