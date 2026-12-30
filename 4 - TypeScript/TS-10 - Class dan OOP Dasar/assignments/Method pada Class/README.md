@@ -1,23 +1,41 @@
-# Assignment 2 - Method pada Class (Easy)
+# Assignment 2 - Method pada Class
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep class, constructor, dan property
-- Mampu menggunakan access modifier (public, private, protected)
-- Memahami inheritance (extends) dan konsep OOP dasar lainnya
-- Mampu menggunakan abstract class dan implements interface
+Selain menyimpan data pada properti, class membungkus perilaku (*behavior*) melalui method. Method dapat membaca properti instance menggunakan `this` secara type-safe.
 
-## Soal
+## Persiapan & File Kerja
 
-Tambahkan method `sapa()` pada class `Siswa` yang menampilkan salam.
+- Buat file `class-method.ts`.
+- Validasi dengan `npx tsc class-method.ts --strict --noEmit` dan jalankan dengan `npx tsx class-method.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat `class Siswa` dengan properti `nama: string` (dan `umur: number` bila diinginkan) beserta `constructor`.
+- Tambahkan method `sapa(): void` yang mencetak `` `Halo, nama saya ${this.nama}` ``.
+- Buat instance `const siswa1 = new Siswa("Vincent", 25);` lalu panggil `siswa1.sapa()`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `class-method.ts`.
+2. Tulis `class Siswa` dengan properti dan `constructor`.
+3. Tambahkan method `sapa(): void { console.log(`Halo, nama saya ${this.nama}`); }`.
+4. Instansiasi `new Siswa("Vincent", 25)` dan panggil `siswa1.sapa();`.
+5. Validasi tipe dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 Halo, nama saya Vincent
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Method `sapa()` didefinisikan di dalam class `Siswa` dengan return type `: void`.
+- [ ] Method memanfaatkan `this.nama` untuk membentuk kalimat sapaan.
+- [ ] Output mencetak `Halo, nama saya Vincent` dan lolos `tsc --strict --noEmit`.
 
 ---
 

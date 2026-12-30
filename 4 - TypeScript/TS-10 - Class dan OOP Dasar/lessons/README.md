@@ -1,6 +1,8 @@
 # Lessons - TS-10 - Class dan OOP Dasar
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Class dan OOP Dasar di TypeScript](./Class%20dan%20OOP%20Dasar/README.md)
 
 ---
 
