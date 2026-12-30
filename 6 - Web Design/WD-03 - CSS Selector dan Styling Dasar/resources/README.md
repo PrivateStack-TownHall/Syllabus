@@ -1,6 +1,8 @@
 # Resources - WD-03 - CSS Selector dan Styling Dasar
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — CSS Selectors, Specificity & Variables](./css-selector-specificity-cheatsheet.md)
 
 ---
 
