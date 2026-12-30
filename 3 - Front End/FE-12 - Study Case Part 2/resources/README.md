@@ -1,6 +1,8 @@
 # Resources - FE-12 - Study Case Part 2
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Checkout, Host CRUD & Final Demo Medieval AirBnB](./medieval-airbnb-fe-part2-cheatsheet.md)
 
 ---
 

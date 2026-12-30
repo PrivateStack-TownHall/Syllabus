@@ -1,6 +1,8 @@
 # Resources - FE-07 - Advanced Hooks
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Advanced React Hooks & Custom Hooks](./advanced-hooks-cheatsheet.md)
 
 ---
 

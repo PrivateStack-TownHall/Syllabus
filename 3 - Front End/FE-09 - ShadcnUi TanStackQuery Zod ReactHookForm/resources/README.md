@@ -1,6 +1,8 @@
 # Resources - FE-09 - ShadcnUi TanStackQuery Zod ReactHookForm
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Shadcn/ui, TanStack Query, Zod & React Hook Form](./modern-react-stack-cheatsheet.md)
 
 ---
 
