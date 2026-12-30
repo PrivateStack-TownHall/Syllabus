@@ -1,4 +1,4 @@
-# Assignment: Keliling Lingkaran
+# Assignment 3 - Keliling Lingkaran
 
 ## Tujuan Pembelajaran
 
@@ -29,6 +29,19 @@ r = 7
 ```
 Keliling Lingkaran = 43.96
 ```
+
+
+## Panduan Pengerjaan
+
+1. Tuliskan **daftar variabel Input** yang dibutuhkan dan **rumus/proses** yang dijalankan secara jelas.
+2. Susun langkah pseudocode secara berurutan dari `START`, `INPUT`, `PROSES`, `OUTPUT`, hingga `END`.
+3. Lakukan *dry-run* (hitung manual langkah demi langkah) memakai angka pada bagian **Result / Test Case** untuk memastikan hasilnya persis sama.
+
+## Checklist Pengumpulan
+
+- [ ] Alur algoritma dan pseudocode ditulis runtut dari `START` sampai `END`.
+- [ ] Rumus perhitungan dan nilai konstanta sesuai spesifikasi soal.
+
 
 ---
 

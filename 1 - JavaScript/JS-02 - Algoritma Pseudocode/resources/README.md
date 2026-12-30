@@ -1,6 +1,8 @@
 # Resources - JS-02 - Algoritma Pseudocode
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Algoritma & Pseudocode](./algoritma-pseudocode-cheatsheet.md)
 
 ---
 
