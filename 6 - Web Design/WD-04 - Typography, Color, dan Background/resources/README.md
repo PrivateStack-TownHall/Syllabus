@@ -1,6 +1,8 @@
 # Resources - WD-04 - Typography, Color, dan Background
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Typography, Color & CSS Backgrounds](./typography-color-cheatsheet.md)
 
 ---
 

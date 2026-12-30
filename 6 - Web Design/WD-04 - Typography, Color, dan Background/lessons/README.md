@@ -1,6 +1,8 @@
 # Lessons - WD-04 - Typography, Color, dan Background
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Typography, Color System, dan Background Styling](./Typography%20Color%20System%20dan%20Background%20Styling/README.md)
 
 ---
 
