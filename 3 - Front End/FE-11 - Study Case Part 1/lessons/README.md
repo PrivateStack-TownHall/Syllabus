@@ -1,6 +1,8 @@
 # Lessons - FE-11 - Study Case Part 1
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Final Study Case: Medieval AirBnB Frontend (Part 1)](./Medieval%20AirBnB%20Frontend%20Study%20Case%20Part%201/README.md)
 
 ---
 

@@ -1,6 +1,8 @@
 # Resources - FE-11 - Study Case Part 1
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Blueprint Medieval AirBnB Frontend (Part 1)](./medieval-airbnb-fe-part1-cheatsheet.md)
 
 ---
 
