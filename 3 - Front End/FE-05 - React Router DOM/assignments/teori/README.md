@@ -1,5 +1,17 @@
 # Soal Teori - React Router DOM
 
+## Panduan Pengerjaan
+
+- Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep, bukan sekadar menyalin definisi dokumentasi.
+- Sertakan alasan atau contoh kode JSX singkat bila diperlukan agar penjelasan lebih konkret.
+- Simpan seluruh jawabanmu di dalam file bernama `jawaban-teori.md` dengan penomoran yang rapi (`1` sampai `10`).
+- **Contoh format jawaban singkat:**
+  > **1.** *Single Page Application* (SPA) adalah aplikasi web yang hanya memuat satu dokumen HTML utama di awal, lalu memperbarui konten halaman secara dinamis menggunakan JavaScript tanpa memuat ulang seluruh halaman saat pengguna berpindah menu.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa itu SPA (Single Page Application)?**
 2. **Apa perbedaan client-side routing dan server-side routing?**
 3. **Apa fungsi React Router DOM dalam aplikasi React?**

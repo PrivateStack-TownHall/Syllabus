@@ -1,6 +1,8 @@
 # Resources - FE-05 - React Router DOM
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — React Router DOM](./react-router-cheatsheet.md)
 
 ---
 
