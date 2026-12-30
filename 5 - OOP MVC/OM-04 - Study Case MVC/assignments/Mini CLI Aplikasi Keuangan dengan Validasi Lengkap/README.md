@@ -1,4 +1,4 @@
-# Mini CLI Aplikasi Keuangan dengan Validasi Lengkap (Hard)
+# Assignment 2 - Mini CLI Aplikasi Keuangan dengan Validasi Lengkap
 
 ## Tujuan Pembelajaran
 
@@ -60,6 +60,13 @@ Output: Jumlah harus berupa angka positif
 
 - Susun urutan validasi dari yang paling penting: cek `command` dulu, baru cek `jenis`, baru cek `jumlah`.
 - Pisahkan bagian "menghitung" dan "menampilkan" agar kode lebih mudah ditelusuri jika terjadi kesalahan.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

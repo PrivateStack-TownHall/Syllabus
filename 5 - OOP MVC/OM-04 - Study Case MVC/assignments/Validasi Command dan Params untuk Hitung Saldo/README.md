@@ -1,4 +1,4 @@
-# Validasi Command dan Params untuk Hitung Saldo (Medium)
+# Assignment 4 - Validasi Command dan Params untuk Hitung Saldo
 
 ## Tujuan Pembelajaran
 
@@ -48,6 +48,13 @@ Output: Command tidak dikenali
 ## Tips dan Trik
 
 - Validasi command sebaiknya dilakukan paling awal, sebelum program repot-repot membaca `params`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

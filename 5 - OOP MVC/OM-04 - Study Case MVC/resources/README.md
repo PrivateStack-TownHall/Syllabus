@@ -1,6 +1,8 @@
 # Resources - OM-04 - Study Case MVC
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Study Case MVC (Keuangan CLI)](./study-case-mvc-cheatsheet.md)
 
 ---
 
