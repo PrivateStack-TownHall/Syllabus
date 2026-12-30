@@ -1,23 +1,44 @@
-# Assignment 4 - Function sebagai Properti Object (Easy)
+# Assignment 4 - Function sebagai Properti Object
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu mendeklarasikan object type secara inline
-- Memahami optional property dan readonly property
-- Mampu menggunakan nested object type
-- Memahami index signature pada object type
+Sebuah object tidak hanya menyimpan data, tetapi juga bisa memiliki method (function sebagai properti). Di TypeScript, kamu bisa mendefinisikan tipe method langsung di dalam tipe object.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat object dengan properti berupa function di dalamnya.
+- Buat file `object-method.ts`.
+- Validasi dengan `npx tsc object-method.ts --strict --noEmit` dan jalankan dengan `npx tsx object-method.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Deklarasikan variabel `kalkulator` bertipe `{ tambah: (a: number, b: number) => number }` (atau syntax method `{ tambah(a: number, b: number): number }`).
+- Implementasikan properti `tambah` untuk menjumlahkan `a + b`.
+- Panggil `kalkulator.tambah(3, 5)` (atau pasangan angka lain yang menghasilkan `8`) dan cetak hasilnya.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `object-method.ts`.
+2. Deklarasikan `const kalkulator: { tambah: (a: number, b: number) => number } = { tambah: (a, b) => a + b };`.
+3. Panggil `console.log(kalkulator.tambah(3, 5));`.
+4. Validasi tipe dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 8
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba panggil sementara `kalkulator.tambah("3", 5)` — TypeScript akan menolak karena signature method di tipe object mewajibkan kedua argumen bertipe `number`.
+
+## Checklist Pengumpulan
+
+- [ ] Tipe object mendefinisikan properti function lengkap dengan tipe parameter dan return value.
+- [ ] Pemanggilan method pada object mengembalikan `8`.
+- [ ] Lolos `tsc --strict --noEmit`.
 
 ---
 

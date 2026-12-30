@@ -1,6 +1,8 @@
 # Resources - TS-06 - Object Type
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Object Type](./object-type-cheatsheet.md)
 
 ---
 
