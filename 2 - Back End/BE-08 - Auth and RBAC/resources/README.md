@@ -1,6 +1,8 @@
 # Resources - BE-08 - Auth and RBAC
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Authentication (bcrypt + JWT), RBAC & Anti-IDOR](./auth-jwt-rbac-cheatsheet.md)
 
 ---
 
