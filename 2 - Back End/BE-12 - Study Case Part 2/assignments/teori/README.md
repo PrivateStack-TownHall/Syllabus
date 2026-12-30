@@ -1,5 +1,13 @@
 # Soal Teori - Study Case Part 2 (Back End)
 
+## Panduan Pengerjaan
+
+- Jawab seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** (hindari menyalin mentah dari artikel/dokumentasi).
+- Sertakan **contoh kasus atau potongan kode singkat** (2–5 baris) bila membantu memperjelas jawabanmu.
+- Simpan seluruh jawaban dalam satu file Markdown `jawaban-teori.md` yang rapi sebelum dikumpulkan ke mentor.
+
+---
+
 1. **Apa yang perlu direview di seluruh endpoint sebelum studi kasus backend dianggap selesai?**
 2. **Kenapa penting menambahkan error handling middleware global menjelang akhir studi kasus?**
 3. **Apa yang dimaksud dengan refactoring controller yang terlalu panjang, dan kenapa penting dilakukan di tahap ini?**

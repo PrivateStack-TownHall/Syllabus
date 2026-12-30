@@ -1,6 +1,8 @@
 # Resources - BE-03 - PostgresSQL and Sequelize
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — PostgreSQL & Sequelize ORM](./sequelize-cli-cheatsheet.md)
 
 ---
 

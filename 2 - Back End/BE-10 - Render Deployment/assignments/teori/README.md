@@ -1,5 +1,13 @@
 # Soal Teori - Render Deployment
 
+## Panduan Pengerjaan
+
+- Jawab seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** (hindari menyalin mentah dari artikel/dokumentasi).
+- Sertakan **contoh kasus atau potongan kode singkat** (2–5 baris) bila membantu memperjelas jawabanmu.
+- Simpan seluruh jawaban dalam satu file Markdown `jawaban-teori.md` yang rapi sebelum dikumpulkan ke mentor.
+
+---
+
 1. **Apa itu deployment dalam konteks pengembangan software?**
 2. **Apa perbedaan environment development dan production?**
 3. **Kenapa environment variable di production biasanya berbeda dari development?**

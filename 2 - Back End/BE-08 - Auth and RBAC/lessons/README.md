@@ -1,6 +1,8 @@
 # Lessons - BE-08 - Auth and RBAC
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Authentication (JWT + bcrypt) & Role-Based Access Control](./Authentication%20JWT%20dan%20RBAC/README.md)
 
 ---
 

@@ -1,6 +1,8 @@
 # Lessons - BE-04 - Entity Relational Diagram
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Entity Relational Diagram (ERD) & Relasi Sequelize](./Merancang%20ERD%20dan%20Relasi%20Tabel/README.md)
 
 ---
 

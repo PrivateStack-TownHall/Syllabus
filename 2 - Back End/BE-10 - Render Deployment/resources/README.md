@@ -1,6 +1,8 @@
 # Resources - BE-10 - Render Deployment
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Render Deployment & Production Checklist](./render-deployment-cheatsheet.md)
 
 ---
 

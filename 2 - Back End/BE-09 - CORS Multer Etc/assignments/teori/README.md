@@ -1,5 +1,13 @@
 # Soal Teori - CORS, Multer, Etc
 
+## Panduan Pengerjaan
+
+- Jawab seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** (hindari menyalin mentah dari artikel/dokumentasi).
+- Sertakan **contoh kasus atau potongan kode singkat** (2–5 baris) bila membantu memperjelas jawabanmu.
+- Simpan seluruh jawaban dalam satu file Markdown `jawaban-teori.md` yang rapi sebelum dikumpulkan ke mentor.
+
+---
+
 1. **Apa itu CORS (Cross-Origin Resource Sharing)?**
 2. **Kenapa error CORS sering muncul saat frontend dan backend berjalan di domain/port berbeda?**
 3. **Bagaimana cara mengatasi error CORS di Express?**
