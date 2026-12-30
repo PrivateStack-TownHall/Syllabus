@@ -1,4 +1,4 @@
-# Assignment - Perulangan pada Object dengan `for...in` (Easy)
+# Assignment 10 - Perulangan pada Object dengan `for...in`
 
 ## Tujuan Pembelajaran
 

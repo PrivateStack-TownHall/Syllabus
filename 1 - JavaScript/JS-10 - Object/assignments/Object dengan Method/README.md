@@ -1,4 +1,4 @@
-# Assignment - Object dengan Method (Medium)
+# Assignment 8 - Object dengan Method
 
 ## Tujuan Pembelajaran
 

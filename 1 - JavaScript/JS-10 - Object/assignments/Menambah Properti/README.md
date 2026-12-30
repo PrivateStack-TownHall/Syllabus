@@ -1,4 +1,4 @@
-# Assignment - Menambah Properti Object (Easy)
+# Assignment 5 - Menambah Properti Object
 
 ## Tujuan Pembelajaran
 

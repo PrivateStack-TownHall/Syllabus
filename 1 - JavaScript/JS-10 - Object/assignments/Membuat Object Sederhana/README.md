@@ -1,4 +1,4 @@
-# Assignment - Membuat Object Sederhana (Easy)
+# Assignment 4 - Membuat Object Sederhana
 
 ## Tujuan Pembelajaran
 

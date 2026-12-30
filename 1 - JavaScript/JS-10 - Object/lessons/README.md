@@ -1,6 +1,8 @@
 # Lessons - JS-10 - Object
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Object, Method, Iterasi Properti, dan Reference Type](./Object/README.md)
 
 ---
 
