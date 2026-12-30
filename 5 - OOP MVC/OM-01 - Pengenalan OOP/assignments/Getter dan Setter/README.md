@@ -1,4 +1,4 @@
-# Getter dan Setter (Medium)
+# Assignment 3 - Getter dan Setter
 
 ## Tujuan Pembelajaran
 
@@ -52,6 +52,13 @@ Output: 250000
 ## Tips dan Trik
 
 - Properti internal biasanya diberi awalan underscore (`_harga`) agar tidak bentrok nama dengan getter/setter yang bernama `harga`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

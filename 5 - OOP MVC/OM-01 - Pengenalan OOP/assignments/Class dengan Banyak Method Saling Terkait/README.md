@@ -1,4 +1,4 @@
-# Class dengan Banyak Method Saling Terkait (Hard)
+# Assignment 1 - Class dengan Banyak Method Saling Terkait
 
 ## Tujuan Pembelajaran
 
@@ -59,6 +59,13 @@ Output: 50000
 
 - Gunakan `Array.prototype.reduce()` untuk menjumlahkan total dari seluruh item di dalam array secara ringkas.
 - Pisahkan tanggung jawab tiap method: satu method fokus untuk satu tugas saja (menambah, menghitung, atau menampilkan).
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

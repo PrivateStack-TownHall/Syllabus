@@ -1,4 +1,4 @@
-# View Transaksi dari Argument (Easy)
+# Assignment 5 - View Transaksi dari Argument
 
 ## Tujuan Pembelajaran
 
@@ -33,6 +33,13 @@ Output: [Pengeluaran] Makan siang: Rp20000
 ## Tips dan Trik
 
 - Ingat gunakan tanda kutip di terminal untuk elemen `params` yang mengandung spasi.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

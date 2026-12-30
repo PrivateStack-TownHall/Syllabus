@@ -1,4 +1,4 @@
-# Sistem Antrian Rumah Sakit dengan Prioritas (Hard)
+# Assignment 4 - Sistem Antrian Rumah Sakit dengan Prioritas
 
 ## Tujuan Pembelajaran
 
@@ -63,6 +63,13 @@ Output:
 
 - Gunakan `Array.prototype.sort()` dengan fungsi pembanding `(a, b) => a.getPrioritas() - b.getPrioritas()` untuk mengurutkan dari prioritas tertinggi (angka terkecil) ke terendah.
 - Polimorfisme di soal ini terlihat dari cara kamu memanggil `getPrioritas()` yang sama persis untuk semua jenis pasien, tapi hasilnya berbeda tergantung class-nya.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

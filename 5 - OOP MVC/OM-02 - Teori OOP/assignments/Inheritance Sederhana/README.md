@@ -1,4 +1,4 @@
-# Inheritance Sederhana (Easy)
+# Assignment 7 - Inheritance Sederhana
 
 ## Tujuan Pembelajaran
 
@@ -33,6 +33,13 @@ Output: Hewan mengeluarkan suara
 ## Tips dan Trik
 
 - Class turunan (`extends`) otomatis mewarisi seluruh method dari parent class-nya, meskipun tidak dituliskan ulang.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

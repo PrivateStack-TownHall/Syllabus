@@ -1,4 +1,4 @@
-# Booking Tiket Bioskop Interaktif (Hard)
+# Assignment 1 - Booking Tiket Bioskop Interaktif
 
 ## Tujuan Pembelajaran
 
@@ -30,7 +30,9 @@ Buat program CLI pemesanan tiket bioskop. Program menampilkan daftar film besert
 Install dan import `prompt-sync`.
 
 ### Task 2
-Buat `FilmModel` berupa array data film tetap dengan properti `judul`, `harga`, dan `kursiTersedia`.
+Buat `FilmModel` berupa array data film tetap dengan properti `judul`, `harga`, dan `kursiTersedia`. Contoh data awal agar cocok dengan Test Case:
+  - Film 1: `{ judul: "Petualangan Luar Angkasa", harga: 35000, kursiTersedia: 10 }`
+  - Film 2: `{ judul: "Misteri Kota Tua", harga: 40000, kursiTersedia: 2 }`
 
 ### Task 3
 Buat `FilmView` untuk menampilkan daftar film dengan nomor urut beserta sisa kursinya.
@@ -75,6 +77,13 @@ Output: Kursi tidak cukup
 
 - Ingat bahwa nomor yang ditampilkan ke pengguna dimulai dari 1, sedangkan index array dimulai dari 0 — kurangi 1 saat mengubah input menjadi index.
 - Kurangi `kursiTersedia` hanya setelah validasi jumlah tiket berhasil, bukan sebelumnya.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

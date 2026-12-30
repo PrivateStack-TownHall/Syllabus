@@ -1,4 +1,4 @@
-# Model Produk dari Argument CLI (Easy)
+# Assignment 3 - Model Produk dari Argument CLI
 
 ## Tujuan Pembelajaran
 
@@ -40,6 +40,13 @@ Output: ProdukModel { nama: 'Keyboard', harga: '300000' }
 
 - Pola `command` + `params` sering dipakai di CLI tools sungguhan: `command` adalah kata pertama setelah nama file (biasanya sebuah aksi), sedangkan `params` adalah sisa argument setelahnya dalam bentuk array.
 - `process.argv.slice(3)` akan selalu mengembalikan array, meskipun argumentnya cuma satu atau bahkan kosong.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

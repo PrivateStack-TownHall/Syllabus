@@ -1,6 +1,8 @@
 # Resources - OM-02 - Teori OOP
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Empat Pilar OOP](./teori-oop-cheatsheet.md)
 
 ---
 

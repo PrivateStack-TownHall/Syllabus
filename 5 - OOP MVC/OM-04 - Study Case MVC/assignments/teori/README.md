@@ -1,5 +1,12 @@
 # Soal Teori - Study Case MVC
 
+## Cara Mengerjakan
+
+Jawab seluruh pertanyaan konseptual berikut dengan bahasamu sendiri di file `.md` atau `.txt` (sertakan contoh kode singkat bila relevan). Fokus pada pemahaman konsep, bukan menyalin definisi mentah.
+
+## Daftar Pertanyaan
+
+
 1. **Kenapa penting merancang struktur data (Model) terlebih dahulu sebelum membangun fitur dalam sebuah studi kasus?**
 2. **Bagaimana menentukan method apa saja yang perlu ada di sebuah Model berdasarkan kebutuhan studi kasus?**
 3. **Kenapa business logic seperti perhitungan saldo atau diskon sebaiknya diletakkan di Model, bukan di Controller?**

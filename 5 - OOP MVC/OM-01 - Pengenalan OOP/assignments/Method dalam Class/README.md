@@ -1,4 +1,4 @@
-# Method dalam Class (Easy)
+# Assignment 5 - Method dalam Class
 
 ## Tujuan Pembelajaran
 
@@ -39,6 +39,13 @@ Output: Halo, nama saya Ani
 ## Tips dan Trik
 
 - Di dalam method, gunakan `this.nama` untuk mengakses property milik object yang sedang memanggil method tersebut.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

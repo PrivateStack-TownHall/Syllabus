@@ -1,4 +1,4 @@
-# Constructor dengan super() (Easy)
+# Assignment 2 - Constructor dengan super()
 
 ## Tujuan Pembelajaran
 
@@ -33,6 +33,13 @@ Output: Karyawan { nama: 'Vincent', jabatan: 'Developer' }
 ## Tips dan Trik
 
 - `super(...)` wajib dipanggil sebelum menggunakan `this` di dalam constructor class turunan.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

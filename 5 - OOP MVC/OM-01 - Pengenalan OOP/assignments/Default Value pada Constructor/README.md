@@ -1,4 +1,4 @@
-# Default Value pada Constructor (Easy)
+# Assignment 2 - Default Value pada Constructor
 
 ## Tujuan Pembelajaran
 
@@ -36,6 +36,13 @@ Output: 50000
 ## Tips dan Trik
 
 - Default parameter dituliskan langsung di deklarasi constructor, misalnya `constructor(nama, saldo = 0)`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

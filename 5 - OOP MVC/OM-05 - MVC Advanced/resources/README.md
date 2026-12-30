@@ -1,6 +1,8 @@
 # Resources - OM-05 - MVC Advanced
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — MVC Advanced & CLI Interaktif (prompt-sync)](./mvc-advanced-cheatsheet.md)
 
 ---
 

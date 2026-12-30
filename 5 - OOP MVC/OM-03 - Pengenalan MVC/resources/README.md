@@ -1,6 +1,8 @@
 # Resources - OM-03 - Pengenalan MVC
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Pengenalan MVC & CLI (process.argv)](./pengenalan-mvc-cheatsheet.md)
 
 ---
 

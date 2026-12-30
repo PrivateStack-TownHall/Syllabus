@@ -1,6 +1,8 @@
 # Lessons - OM-01 - Pengenalan OOP
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Pengenalan Object-Oriented Programming (OOP) di JavaScript](./Pengenalan%20OOP/README.md)
 
 ---
 

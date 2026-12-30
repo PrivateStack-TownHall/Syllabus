@@ -1,4 +1,4 @@
-# Kuis Interaktif dengan Skor dan Level (Hard)
+# Assignment 2 - Kuis Interaktif dengan Skor dan Level
 
 ## Tujuan Pembelajaran
 
@@ -71,6 +71,13 @@ Level: Pemula
 
 - Bagi 100 poin secara merata ke seluruh soal (misalnya `Math.round(100 / jumlahSoal)`) supaya skor akhir tetap masuk akal berapapun jumlah soalnya.
 - Gunakan `.toUpperCase()` pada jawaban pengguna sebelum dibandingkan, supaya jawaban huruf kecil maupun besar tetap dianggap sama.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 
