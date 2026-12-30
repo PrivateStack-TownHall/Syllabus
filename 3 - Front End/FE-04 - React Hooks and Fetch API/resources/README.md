@@ -1,6 +1,8 @@
 # Resources - FE-04 - React Hooks and Fetch API
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — useEffect, Fetch API & Axios](./react-hooks-fetch-cheatsheet.md)
 
 ---
 
