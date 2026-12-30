@@ -1,6 +1,8 @@
 # Resources - FE-03 - TailwindCSS
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Tailwind CSS Layout & Responsive Utilities](./tailwindcss-cheatsheet.md)
 
 ---
 
