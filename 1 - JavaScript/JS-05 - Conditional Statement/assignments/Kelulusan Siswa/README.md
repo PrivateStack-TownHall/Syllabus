@@ -1,4 +1,4 @@
-# Assignment 5 - Struktur Percabangan (Easy)
+# Assignment 2 - Struktur Percabangan
 
 ## Tujuan Pembelajaran
 

@@ -1,4 +1,4 @@
-# Assignment - Jumlah Hari dalam Bulan (Hard)
+# Assignment 6 - Jumlah Hari dalam Bulan
 
 ## Tujuan Pembelajaran
 

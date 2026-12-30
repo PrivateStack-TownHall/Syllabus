@@ -1,4 +1,4 @@
-# Assignment - Program Promo Harbolnas (Medium)
+# Assignment 12 - Program Promo Harbolnas
 
 ## Tujuan Pembelajaran
 

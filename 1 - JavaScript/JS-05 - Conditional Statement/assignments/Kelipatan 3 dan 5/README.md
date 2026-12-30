@@ -1,4 +1,4 @@
-# Assignment - Kelipatan 3 dan 5 (Easy)
+# Assignment 8 - Kelipatan 3 dan 5
 
 ## Tujuan Pembelajaran
 
