@@ -1,23 +1,44 @@
-# Assignment 8 - Tuple dengan Rest Element (Hard)
+# Assignment 8 - Tuple dengan Rest Element
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu mendeklarasikan array dengan tipe data spesifik
-- Memahami readonly array
-- Mampu menggunakan tuple untuk data terstruktur
-- Memahami tuple dengan optional dan rest element
+Kadang kita ingin elemen pertama memiliki tipe tetap (misalnya nama siswa bertipe `string`), diikuti oleh jumlah elemen angka yang bebas banyaknya (`...number[]`). Fitur *variadic tuple* / rest element pada tuple menyelesaikan pola ini dengan sangat elegan.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat tuple yang memiliki elemen tetap di awal dan rest element bertipe number di akhir untuk menyimpan (nama, ...nilai-nilai ujian).
+- Buat file `tuple-rest.ts`.
+- Validasi dengan `npx tsc tuple-rest.ts --noEmit` dan jalankan dengan `npx tsx tuple-rest.ts`.
 
-Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi beberapa langkah kecil, selesaikan satu per satu, baru kemudian gabungkan menjadi solusi yang utuh.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Deklarasikan tipe tuple `[string, ...number[]]` (elemen pertama wajib `string`, diikuti nol atau lebih elemen bertipe `number`).
+- Buat variabel `nilaiSiswa: [string, ...number[]] = ["Vincent", 90, 85, 88];`.
+- Cetak `nilaiSiswa` dengan `console.log(nilaiSiswa)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `tuple-rest.ts`.
+2. Tulis `const nilaiSiswa: [string, ...number[]] = ["Vincent", 90, 85, 88];`.
+3. Cetak dengan `console.log(nilaiSiswa);`.
+4. Validasi dengan `npx tsc tuple-rest.ts --noEmit` dan jalankan program.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 [ 'Vincent', 90, 85, 88 ]
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba masukkan string `"A"` di indeks ke-3 (`["Vincent", 90, 85, "A"]`) — compiler akan menolak karena setelah elemen pertama, seluruh elemen sisanya wajib bertipe `number`.
+
+## Checklist Pengumpulan
+
+- [ ] Menggunakan rest element pada tuple: `[string, ...number[]]`.
+- [ ] Nilai tersimpan adalah `["Vincent", 90, 85, 88]`.
+- [ ] Lolos `tsc --noEmit` dan mencetak `[ 'Vincent', 90, 85, 88 ]`.
 
 ---
 

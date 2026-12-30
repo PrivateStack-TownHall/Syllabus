@@ -1,6 +1,8 @@
 # Lessons - TS-05 - Array dan Tuple
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Array dan Tuple di TypeScript](./Array%20dan%20Tuple/README.md)
 
 ---
 

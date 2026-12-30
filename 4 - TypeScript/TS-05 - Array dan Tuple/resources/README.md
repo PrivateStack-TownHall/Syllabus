@@ -1,6 +1,8 @@
 # Resources - TS-05 - Array dan Tuple
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Array & Tuple](./array-dan-tuple-cheatsheet.md)
 
 ---
 
