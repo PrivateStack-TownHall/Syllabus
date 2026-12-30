@@ -1,6 +1,8 @@
 # Resources - WD-02 - Struktur HTML dan Semantic Elements
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — HTML5 Semantic Elements & Aksesibilitas](./html5-semantic-cheatsheet.md)
 
 ---
 
