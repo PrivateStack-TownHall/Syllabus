@@ -1,6 +1,8 @@
 # Resources - BE-09 - CORS Multer Etc
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — CORS, Multer, Helmet & Rate Limiting](./cors-multer-security-cheatsheet.md)
 
 ---
 
