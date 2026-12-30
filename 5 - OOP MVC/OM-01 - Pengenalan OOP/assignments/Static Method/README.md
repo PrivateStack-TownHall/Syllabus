@@ -1,4 +1,4 @@
-# Static Method (Medium)
+# Assignment 9 - Static Method
 
 ## Tujuan Pembelajaran
 
@@ -39,6 +39,13 @@ Output: 81
 ## Tips dan Trik
 
 - Static method melekat pada class itu sendiri, bukan pada object hasil `new`, sehingga dipanggil dengan `NamaClass.namaMethod()`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

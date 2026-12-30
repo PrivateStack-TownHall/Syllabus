@@ -1,4 +1,4 @@
-# Membuat Class Sederhana (Easy)
+# Assignment 4 - Membuat Class Sederhana
 
 ## Tujuan Pembelajaran
 
@@ -37,6 +37,13 @@ Output: Honda Hitam
 
 - Gunakan `this.namaProperty = value` di dalam constructor untuk menyimpan data ke object.
 - Property yang disimpan lewat `this` di constructor otomatis bisa diakses lewat `namaObject.namaProperty`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

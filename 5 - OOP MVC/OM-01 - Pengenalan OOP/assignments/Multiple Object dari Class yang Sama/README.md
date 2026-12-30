@@ -1,4 +1,4 @@
-# Multiple Object dari Class yang Sama (Easy)
+# Assignment 7 - Multiple Object dari Class yang Sama
 
 ## Tujuan Pembelajaran
 
@@ -30,6 +30,13 @@ Output: Produk { nama: 'Mouse', harga: 150000 } Produk { nama: 'Keyboard', harga
 ## Tips dan Trik
 
 - Setiap object yang dibuat dari `new` memiliki property masing-masing yang independen satu sama lain, meskipun berasal dari class yang sama.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

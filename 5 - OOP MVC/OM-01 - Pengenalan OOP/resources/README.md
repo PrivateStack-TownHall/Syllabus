@@ -1,6 +1,8 @@
 # Resources - OM-01 - Pengenalan OOP
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Pengenalan OOP JavaScript](./pengenalan-oop-cheatsheet.md)
 
 ---
 
