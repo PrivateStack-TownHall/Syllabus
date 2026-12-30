@@ -1,6 +1,8 @@
 # Lessons - WD-11 - Study Case Landing Page Website
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Study Case: Landing Page KopiNusa Specialty Coffee](./Study%20Case%20Landing%20Page%20KopiNusa/README.md)
 
 ---
 

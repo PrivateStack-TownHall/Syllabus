@@ -1,6 +1,8 @@
 # Resources - WD-05 - Box Model, Margin, Padding, dan Border
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — CSS Box Model, Spacing & Shadow](./css-box-model-cheatsheet.md)
 
 ---
 

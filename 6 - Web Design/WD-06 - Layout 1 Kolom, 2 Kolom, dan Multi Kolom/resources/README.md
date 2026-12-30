@@ -1,6 +1,8 @@
 # Resources - WD-06 - Layout 1 Kolom, 2 Kolom, dan Multi Kolom
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Pola Layout Kolom & CSS Positioning](./css-layout-patterns-cheatsheet.md)
 
 ---
 

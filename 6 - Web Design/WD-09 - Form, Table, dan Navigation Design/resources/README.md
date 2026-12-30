@@ -1,6 +1,8 @@
 # Resources - WD-09 - Form, Table, dan Navigation Design
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Form, Table & Navigation CSS](./form-table-nav-cheatsheet.md)
 
 ---
 

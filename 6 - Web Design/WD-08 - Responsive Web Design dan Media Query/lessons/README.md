@@ -1,6 +1,8 @@
 # Lessons - WD-08 - Responsive Web Design dan Media Query
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Responsive Web Design Mobile-First dan Media Query](./Responsive%20Web%20Design%20Mobile-First%20dan%20Media%20Query/README.md)
 
 ---
 
