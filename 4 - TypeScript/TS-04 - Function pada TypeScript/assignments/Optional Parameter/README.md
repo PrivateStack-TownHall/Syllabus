@@ -1,24 +1,47 @@
-# Assignment 2 - Optional Parameter (Easy)
+# Assignment 2 - Optional Parameter
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu menambahkan type annotation pada parameter dan return value function
-- Memahami optional parameter dan default parameter
-- Mampu menggunakan function overload
-- Memahami tipe function sebagai variabel (function type)
+Tidak semua parameter function selalu wajib diisi saat dipanggil. TypeScript menggunakan tanda `?` setelah nama parameter (misalnya `salam?: string`) untuk menandai parameter opsional yang nilainya bertipe `string | undefined`.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat function `sapa` dengan parameter kedua bersifat optional.
+- Buat file `optional-param.ts`.
+- Validasi dengan `npx tsc optional-param.ts --strict --noEmit` dan jalankan dengan `npx tsx optional-param.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat function `sapa(nama: string, salam?: string): string` (atau `: void` jika langsung `console.log`).
+- Jika `salam` tidak diberikan (`undefined`), gunakan sapaan default `"Halo"` sehingga menghasilkan `"Halo, <nama>!"`.
+- Jika `salam` diberikan, gunakan nilai `salam` tersebut sehingga menghasilkan `"<salam>, <nama>!"`.
+- Panggil `sapa("Vincent")` dan `sapa("Vincent", "Selamat pagi")`, lalu tampilkan kedua hasilnya.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `optional-param.ts`.
+2. Definisikan function `sapa(nama: string, salam?: string): string`.
+3. Di dalam function, gunakan operator nullish coalescing `const teksSalam = salam ?? "Halo";` (atau `if (salam)`) lalu kembalikan `` `${teksSalam}, ${nama}!` ``.
+4. Cetak `console.log(sapa("Vincent"))` dan `console.log(sapa("Vincent", "Selamat pagi"))`.
+5. Validasi tipe dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 Halo, Vincent!
 Selamat pagi, Vincent!
 ```
+
+### Hal yang Perlu Diperhatikan
+
+- Parameter opsional (`?`) **harus** diletakkan setelah parameter wajib; menaruh parameter wajib setelah parameter opsional akan menghasilkan error `TS1016`.
+
+## Checklist Pengumpulan
+
+- [ ] Parameter kedua `salam` ditandai opsional dengan `?`.
+- [ ] Pemanggilan 1 argumen dan 2 argumen keduanya bekerja tanpa error.
+- [ ] Output menampilkan `Halo, Vincent!` dan `Selamat pagi, Vincent!`.
 
 ---
 
