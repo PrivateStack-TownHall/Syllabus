@@ -1,4 +1,4 @@
-# Assignment - Perulangan `while` dan `do...while` (Easy)
+# Assignment 15 - Perulangan `while` dan `do...while`
 
 ## Tujuan Pembelajaran
 
