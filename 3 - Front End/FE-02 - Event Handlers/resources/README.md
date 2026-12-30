@@ -1,6 +1,8 @@
 # Resources - FE-02 - Event Handlers
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Event Handlers, useState & Immutable Updates](./react-events-state-cheatsheet.md)
 
 ---
 

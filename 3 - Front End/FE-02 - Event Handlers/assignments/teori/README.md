@@ -1,5 +1,17 @@
 # Soal Teori - Event Handlers
 
+## Panduan Pengerjaan
+
+- Tuliskan jawabanmu menggunakan **bahasa sendiri** yang lugas dan mudah dipahami, disertai contoh potongan JSX singkat pada soal yang menanyakan cara penulisan handler.
+- Hindari menyalin jawaban mentah tanpa memahami alur kerja event dan proses re-render di React.
+- Simpan seluruh jawaban di dalam file `jawaban-teori.md` dengan urutan nomor `1` hingga `10`.
+- **Contoh format jawaban singkat:**
+  > **6.** `onClick={handleClick}` meneruskan referensi fungsi agar baru dijalankan saat tombol diklik, sedangkan `onClick={handleClick()}` langsung mengeksekusi fungsi tersebut ketika komponen sedang dirender.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Bagaimana cara menangani event click pada elemen di React?**
 2. **Apa itu synthetic event di React?**
 3. **Bagaimana cara mengambil nilai input dari sebuah form di React?**
