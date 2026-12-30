@@ -1,23 +1,40 @@
-# Assignment 3 - Type Alias untuk Function (Easy)
+# Assignment 3 - Type Alias untuk Function
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep type alias dan kegunaannya
-- Mampu membuat type alias untuk object, union, dan function
-- Memahami perbedaan type alias dengan interface
-- Mampu menggabungkan beberapa type alias menggunakan intersection
+Type alias sangat sering digunakan untuk mendefinisikan kontrak callback atau operasi matematika. Dengan satu definisi type alias, berbagai implementasi function (`tambah`, `kali`, `kurang`) bisa berbagi kontrak tipe yang sama.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat type alias untuk tipe function yang menerima dua number dan mengembalikan number.
+- Buat file `type-alias-function.ts`.
+- Validasi dengan `npx tsc type-alias-function.ts --strict --noEmit` dan jalankan dengan `npx tsx type-alias-function.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat type alias `type Operasi = (a: number, b: number) => number;`.
+- Buat variabel function `tambah: Operasi = (a, b) => a + b;` (atau operasi lain seperti `kali`).
+- Panggil function tersebut sehingga menghasilkan `15` (misalnya `tambah(7, 8)` atau `kali(3, 5)`), lalu cetak dengan `console.log`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `type-alias-function.ts`.
+2. Definisikan `type Operasi = (a: number, b: number) => number;`.
+3. Buat `const tambah: Operasi = (a, b) => a + b;`.
+4. Cetak `console.log(tambah(7, 8));` lalu validasi dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 15
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Type alias function menerima dua `number` dan mengembalikan `number`.
+- [ ] Variabel function mengimplementasikan type alias tersebut.
+- [ ] Output mencetak `15` dan lolos `tsc --strict --noEmit`.
 
 ---
 

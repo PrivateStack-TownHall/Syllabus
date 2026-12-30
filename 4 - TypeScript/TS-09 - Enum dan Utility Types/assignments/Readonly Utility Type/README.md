@@ -1,23 +1,41 @@
-# Assignment 4 - Readonly Utility Type (Easy)
+# Assignment 4 - Readonly Utility Type
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep enum dan kegunaannya
-- Mampu membuat numeric enum dan string enum
-- Memahami utility types dasar (Partial, Pick, Omit, Readonly)
-- Mampu mengombinasikan enum dengan utility types
+Alih-alih menulis kata kunci `readonly` satu per satu pada setiap properti interface, kamu bisa membungkus seluruh interface dengan `Readonly<T>` untuk menciptakan versi immutable (tidak bisa diubah) dari tipe tersebut.
 
-## Soal
+## Persiapan & File Kerja
 
-Gunakan `Readonly<T>` untuk membuat semua properti object menjadi readonly.
+- Buat file `utility-readonly.ts`.
+- Validasi dengan `npx tsc utility-readonly.ts --noEmit` dan jalankan dengan `npx tsx utility-readonly.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat `interface User { nama: string; email: string; }`.
+- Buat variabel `user: Readonly<User> = { nama: "Vincent", email: "vincent@email.com" };`.
+- Uji sementara mengubah `user.nama = "Budi";` untuk memverifikasi error `TS2540`, lalu hapus/komentari baris uji tersebut.
+- Cetak `user` dengan `console.log(user)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `utility-readonly.ts`.
+2. Definisikan `interface User { nama: string; email: string; }`.
+3. Buat `const user: Readonly<User> = { nama: "Vincent", email: "vincent@email.com" };`.
+4. Uji bahwa `user.nama = "Budi"` memicu error `TS2540`, lalu komentari baris uji dan cetak `console.log(user);`.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { nama: 'Vincent', email: 'vincent@email.com' }
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Menggunakan utility type `Readonly<User>`.
+- [ ] Sudah memverifikasi bahwa mengubah properti `user` memunculkan error kompilasi `TS2540`.
+- [ ] Output mencetak `{ nama: 'Vincent', email: 'vincent@email.com' }`.
 
 ---
 

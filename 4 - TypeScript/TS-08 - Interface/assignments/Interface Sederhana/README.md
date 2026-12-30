@@ -1,23 +1,40 @@
-# Assignment 1 - Interface Sederhana (Easy)
+# Assignment 1 - Interface Sederhana
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep interface dan kegunaannya
-- Mampu membuat interface untuk object dan function
-- Memahami extends pada interface
-- Mampu menggabungkan interface menggunakan declaration merging
+`interface` adalah cara paling umum di TypeScript untuk mendefinisikan kontrak struktur sebuah object. Sama seperti blueprint bangunan, setiap object yang memakai interface wajib memenuhi properti yang dideklarasikan.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat interface `Siswa` untuk mendeskripsikan object siswa (nama, umur).
+- Buat file `interface-siswa.ts`.
+- Validasi dengan `npx tsc interface-siswa.ts --noEmit` dan jalankan dengan `npx tsx interface-siswa.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat `interface Siswa { nama: string; umur: number; }`.
+- Buat variabel `siswa1: Siswa = { nama: "Vincent", umur: 25 };`.
+- Cetak `siswa1` menggunakan `console.log(siswa1)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `interface-siswa.ts`.
+2. Definisikan `interface Siswa` dengan properti `nama: string` dan `umur: number`.
+3. Deklarasikan variabel `siswa1: Siswa` dan isi nilainya.
+4. Cetak `console.log(siswa1);`, validasi, dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { nama: 'Vincent', umur: 25 }
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Interface `Siswa` memiliki properti `nama: string` dan `umur: number`.
+- [ ] Variabel `siswa1` bertipe `Siswa` dan dicetak ke console.
+- [ ] Lolos `tsc --noEmit` dan output sesuai ekspektasi.
 
 ---
 

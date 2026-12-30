@@ -1,23 +1,46 @@
-# Assignment 7 - Implements Interface (Medium)
+# Assignment 7 - Implements Interface
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep class, constructor, dan property
-- Mampu menggunakan access modifier (public, private, protected)
-- Memahami inheritance (extends) dan konsep OOP dasar lainnya
-- Mampu menggunakan abstract class dan implements interface
+Kata kunci `implements` memaksa sebuah class memenuhi seluruh kontrak properti dan method yang ditetapkan oleh sebuah `interface`. Pola ini menjadi tulang punggung arsitektur aplikasi modern karena memisahkan kontrak (*what*) dari implementasi (*how*).
 
-## Soal
+## Persiapan & File Kerja
 
-Buat class yang mengimplementasikan sebuah interface `Kendaraan`.
+- Buat file `implements-interface.ts`.
+- Validasi dengan `npx tsc implements-interface.ts --strict --noEmit` dan jalankan dengan `npx tsx implements-interface.ts`.
 
-Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk merancang alur logikanya di atas kertas terlebih dahulu sebelum menuliskan solusi akhir.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat `interface Kendaraan { merk: string; nyalakanMesin(): void; }`.
+- Buat `class Motor implements Kendaraan` (atau `class Mobil implements Kendaraan`) yang memiliki properti `merk: string`, `constructor(merk: string)`, dan method `nyalakanMesin(): void`.
+- Method `nyalakanMesin()` mencetak `` `${this.merk}: Mesin menyala!` ``.
+- Buat instance `const motor = new Motor("Honda");` lalu panggil `motor.nyalakanMesin()`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `implements-interface.ts`.
+2. Definisikan `interface Kendaraan`.
+3. Buat `class Motor implements Kendaraan` dengan `merk: string`, `constructor`, dan `nyalakanMesin(): void`.
+4. Instansiasi `new Motor("Honda")` dan panggil `motor.nyalakanMesin();`.
+5. Validasi dengan `--strict --noEmit` dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 Honda: Mesin menyala!
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba hapus sementara method `nyalakanMesin()` dari class `Motor` — compiler langsung menampilkan error `TS2420` bahwa class `Motor` tidak mengimplementasikan interface `Kendaraan` secara benar.
+
+## Checklist Pengumpulan
+
+- [ ] Interface `Kendaraan` dibuat dengan `merk` dan `nyalakanMesin()`.
+- [ ] Class menggunakan `implements Kendaraan` dan mengimplementasikan seluruh kontraknya.
+- [ ] Output mencetak `Honda: Mesin menyala!` dan lolos `tsc --strict --noEmit`.
 
 ---
 

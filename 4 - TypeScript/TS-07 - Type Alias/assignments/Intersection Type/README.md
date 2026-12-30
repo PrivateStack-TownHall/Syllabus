@@ -1,23 +1,47 @@
-# Assignment 6 - Intersection Type (Medium)
+# Assignment 6 - Intersection Type
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep type alias dan kegunaannya
-- Mampu membuat type alias untuk object, union, dan function
-- Memahami perbedaan type alias dengan interface
-- Mampu menggabungkan beberapa type alias menggunakan intersection
+Jika union (`|`) berarti "salah satu dari", maka *intersection* (`&`) berarti "**gabungan keduanya**". Dengan `&`, kamu bisa menyusun tipe baru `Karyawan` dari gabungan properti `Manusia` dan `Pekerjaan` tanpa menyalin ulang properti secara manual.
 
-## Soal
+## Persiapan & File Kerja
 
-Gabungkan dua type alias menggunakan intersection (`&`) untuk membuat tipe `Karyawan` dari `Manusia` dan `Pekerjaan`.
+- Buat file `intersection-type.ts`.
+- Validasi dengan `npx tsc intersection-type.ts --noEmit` dan jalankan dengan `npx tsx intersection-type.ts`.
 
-Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk merancang alur logikanya di atas kertas terlebih dahulu sebelum menuliskan solusi akhir.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat type alias `type Manusia = { nama: string; umur: number };`.
+- Buat type alias `type Pekerjaan = { jabatan: string; gaji: number };`.
+- Gabungkan keduanya dengan intersection: `type Karyawan = Manusia & Pekerjaan;`.
+- Buat variabel `karyawan1: Karyawan` dengan nilai `{ nama: "Vincent", umur: 25, jabatan: "Frontend Developer", gaji: 8000000 }`.
+- Cetak `karyawan1` dengan `console.log(karyawan1)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `intersection-type.ts`.
+2. Definisikan `type Manusia` dan `type Pekerjaan`.
+3. Buat `type Karyawan = Manusia & Pekerjaan;`.
+4. Buat variabel `karyawan1: Karyawan` yang wajib mengisi keempat properti (`nama`, `umur`, `jabatan`, `gaji`).
+5. Cetak `console.log(karyawan1);`, validasi, dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { nama: 'Vincent', umur: 25, jabatan: 'Frontend Developer', gaji: 8000000 }
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba hilangkan salah satu properti (misalnya `gaji`) dari `karyawan1` — compiler langsung menolak karena intersection `Manusia & Pekerjaan` mewajibkan **seluruh** properti dari kedua tipe hadir.
+
+## Checklist Pengumpulan
+
+- [ ] Terdapat `type Manusia`, `type Pekerjaan`, dan `type Karyawan = Manusia & Pekerjaan`.
+- [ ] Objek `karyawan1` memuat keempat properti dengan nilai sesuai spesifikasi.
+- [ ] Lolos `tsc --noEmit` dan mencetak output sesuai ekspektasi.
 
 ---
 

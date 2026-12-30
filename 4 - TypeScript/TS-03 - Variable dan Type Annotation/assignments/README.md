@@ -6,18 +6,20 @@
 - Mampu menggunakan const assertion
 - Memahami literal type
 
+> **Cara Mengerjakan:** Kerjakan setiap assignment di file `.ts` terpisah sesuai nama yang disarankan. Validasi tipe dengan `npx tsc --noEmit`, lalu jalankan dengan `npx tsx <nama-file>.ts` (atau kompilasi `npx tsc` dan jalankan file `.js` hasilnya dengan `node`).
+
 ---
 
 ## Daftar Assignment
 
-- [Assignment 1 - Type Annotation Dasar (Easy)](./Type%20Annotation%20Dasar/README.md)
-- [Assignment 2 - Type Inference (Easy)](./Type%20Inference/README.md)
-- [Assignment 3 - Multiple Variable dengan Tipe Berbeda (Easy)](./Multiple%20Variable%20dengan%20Tipe%20Berbeda/README.md)
-- [Assignment 4 - Literal Type (Easy)](./Literal%20Type/README.md)
-- [Assignment 5 - Deklarasi Tanpa Nilai Awal (Easy)](./Deklarasi%20Tanpa%20Nilai%20Awal/README.md)
-- [Assignment 6 - const Assertion (Medium)](./const%20Assertion/README.md)
-- [Assignment 7 - Type Annotation pada Object (Medium)](./Type%20Annotation%20pada%20Object/README.md)
-- [Assignment 8 - Kombinasi Literal Type dan Union (Hard)](./Kombinasi%20Literal%20Type%20dan%20Union/README.md)
+- [Assignment 1 - Type Annotation Dasar](./Type%20Annotation%20Dasar/README.md)
+- [Assignment 2 - Type Inference](./Type%20Inference/README.md)
+- [Assignment 3 - Multiple Variable dengan Tipe Berbeda](./Multiple%20Variable%20dengan%20Tipe%20Berbeda/README.md)
+- [Assignment 4 - Literal Type](./Literal%20Type/README.md)
+- [Assignment 5 - Deklarasi Tanpa Nilai Awal](./Deklarasi%20Tanpa%20Nilai%20Awal/README.md)
+- [Assignment 6 - const Assertion](./const%20Assertion/README.md)
+- [Assignment 7 - Type Annotation pada Object](./Type%20Annotation%20pada%20Object/README.md)
+- [Assignment 8 - Kombinasi Literal Type dan Union](./Kombinasi%20Literal%20Type%20dan%20Union/README.md)
 
 ---
 

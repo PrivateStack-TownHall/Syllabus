@@ -1,23 +1,44 @@
-# Assignment 1 - Function dengan Tipe Parameter (Easy)
+# Assignment 1 - Function dengan Tipe Parameter
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu menambahkan type annotation pada parameter dan return value function
-- Memahami optional parameter dan default parameter
-- Mampu menggunakan function overload
-- Memahami tipe function sebagai variabel (function type)
+Menambahkan tipe pada parameter dan return value adalah fondasi paling penting saat menulis function di TypeScript. Dengan kontrak yang jelas, siapa pun yang memanggil function langsung tahu tipe argumen yang diminta dan tipe hasil yang dikembalikan.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat function untuk menjumlahkan dua angka dengan tipe parameter dan return value number.
+- Buat file `fn-tambah.ts`.
+- Validasi dengan `npx tsc fn-tambah.ts --strict --noEmit` dan jalankan dengan `npx tsx fn-tambah.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat function `tambah(a: number, b: number): number` yang mengembalikan hasil `a + b`.
+- Panggil function dengan argumen yang berjumlah `12`, misalnya `tambah(5, 7)`.
+- Cetak hasil pemanggilan dengan `console.log`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `fn-tambah.ts`.
+2. Tulis `function tambah(a: number, b: number): number { return a + b; }`.
+3. Panggil `console.log(tambah(5, 7));`.
+4. Jalankan `npx tsc fn-tambah.ts --strict --noEmit` lalu eksekusi file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 12
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba panggil `tambah(5)` (kurang argumen) atau `tambah(5, "7")` (tipe salah) — TypeScript langsung menangkap kedua kesalahan itu pada tahap kompilasi.
+
+## Checklist Pengumpulan
+
+- [ ] Kedua parameter bertipe `number` dan return type eksplisit `: number`.
+- [ ] Lolos `tsc --strict --noEmit`.
+- [ ] Output menampilkan `12`.
 
 ---
 

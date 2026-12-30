@@ -1,23 +1,41 @@
-# Assignment 3 - Enum Status Pesanan (Easy)
+# Assignment 3 - Enum Status Pesanan
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu menggabungkan konsep type, interface, class, dan generic dalam satu program
-- Mampu membangun program CRUD sederhana dengan type-safety
-- Mampu menerapkan enum dan utility types dalam kasus nyata
-- Mampu membangun mini project akhir yang mengintegrasikan seluruh materi TypeScript
+Menggabungkan `enum` dengan `interface` memastikan properti `status` pada entitas `Pesanan` selalu konsisten di seluruh aplikasi.
 
-## Soal
+## Persiapan & File Kerja
 
-Gunakan enum `StatusPesanan` pada sebuah interface `Pesanan`, lalu tampilkan datanya.
+- Buat file `pesanan-enum.ts`.
+- Validasi dengan `npx tsc pesanan-enum.ts --noEmit` dan jalankan dengan `npx tsx pesanan-enum.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat string enum `StatusPesanan` (`Pending = "PENDING"`, `Diproses = "DIPROSES"`, `Selesai = "SELESAI"`).
+- Buat `interface Pesanan { id: number; status: StatusPesanan; }`.
+- Buat variabel `pesanan1: Pesanan = { id: 1, status: StatusPesanan.Pending };`.
+- Cetak `pesanan1` menggunakan `console.log(pesanan1)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `pesanan-enum.ts`.
+2. Definisikan `enum StatusPesanan` dan `interface Pesanan`.
+3. Buat object `pesanan1: Pesanan` dengan `id: 1` dan `status: StatusPesanan.Pending`.
+4. Cetak `console.log(pesanan1);`, validasi tipe, dan jalankan.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { id: 1, status: 'PENDING' }
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Interface `Pesanan` memakai enum `StatusPesanan` pada properti `status`.
+- [ ] Object `pesanan1` valid dan lolos `tsc --noEmit`.
+- [ ] Output mencetak `{ id: 1, status: 'PENDING' }`.
 
 ---
 

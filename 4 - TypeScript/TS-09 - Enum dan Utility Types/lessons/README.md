@@ -1,6 +1,8 @@
 # Lessons - TS-09 - Enum dan Utility Types
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Enum dan Utility Types](./Enum%20dan%20Utility%20Types/README.md)
 
 ---
 

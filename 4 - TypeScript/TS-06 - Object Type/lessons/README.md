@@ -1,6 +1,8 @@
 # Lessons - TS-06 - Object Type
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Object Type di TypeScript](./Object%20Type/README.md)
 
 ---
 

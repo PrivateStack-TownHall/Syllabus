@@ -1,23 +1,42 @@
-# Assignment 5 - Class Produk dengan Method (Easy)
+# Assignment 5 - Class Produk dengan Method
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu menggabungkan konsep type, interface, class, dan generic dalam satu program
-- Mampu membangun program CRUD sederhana dengan type-safety
-- Mampu menerapkan enum dan utility types dalam kasus nyata
-- Mampu membangun mini project akhir yang mengintegrasikan seluruh materi TypeScript
+Membungkus data produk bersama logika bisnisnya (seperti perhitungan harga setelah diskon) di dalam sebuah `class` menjaga kode tetap terstruktur dan mudah dipakai ulang.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat class `Produk` dengan constructor dan method untuk menghitung harga setelah diskon.
+- Buat file `class-produk-diskon.ts`.
+- Validasi dengan `npx tsc class-produk-diskon.ts --strict --noEmit` dan jalankan dengan `npx tsx class-produk-diskon.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat `class Produk` dengan properti `nama: string` dan `harga: number`, beserta `constructor(nama: string, harga: number)`.
+- Tambahkan method `hitungHargaDiskon(persenDiskon: number): number` yang mengembalikan `this.harga - (this.harga * persenDiskon) / 100`.
+- Buat instance `const laptop = new Produk("Laptop", 10000000);`.
+- Panggil `laptop.hitungHargaDiskon(10)` (diskon 10% dari 10.000.000 = `9000000`) dan cetak hasilnya.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `class-produk-diskon.ts`.
+2. Definisikan `class Produk` dengan `nama: string`, `harga: number`, dan `constructor`.
+3. Tambahkan method `hitungHargaDiskon(persenDiskon: number): number`.
+4. Instansiasi `new Produk("Laptop", 10000000)` dan cetak `console.log(laptop.hitungHargaDiskon(10));`.
+5. Validasi dengan `--strict --noEmit` dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 9000000
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Class `Produk` memiliki constructor dan method `hitungHargaDiskon(persenDiskon: number): number`.
+- [ ] Perhitungan diskon 10% dari `10000000` menghasilkan `9000000`.
+- [ ] Lolos `tsc --strict --noEmit`.
 
 ---
 

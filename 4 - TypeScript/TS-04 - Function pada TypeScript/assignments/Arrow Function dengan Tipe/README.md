@@ -1,23 +1,50 @@
-# Assignment 4 - Arrow Function dengan Tipe (Easy)
+# Assignment 4 - Arrow Function dengan Tipe
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu menambahkan type annotation pada parameter dan return value function
-- Memahami optional parameter dan default parameter
-- Mampu menggunakan function overload
-- Memahami tipe function sebagai variabel (function type)
+Arrow function sangat lazim dipakai pada JavaScript modern, React, dan callback array. Di TypeScript, penulisan anotasi tipe pada arrow function mengikuti pola `const nama = (param: Tipe): ReturnTipe => ...`.
 
-## Soal
+## Persiapan & File Kerja
 
-Ubah function biasa menjadi arrow function dengan type annotation.
+- Buat file `arrow-fn.ts`.
+- Validasi dengan `npx tsc arrow-fn.ts --strict --noEmit` dan jalankan dengan `npx tsx arrow-fn.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Konversikan function biasa pada starter code di bawah menjadi arrow function `const kali`.
+- Beri anotasi tipe `: number` pada parameter `a`, `b`, dan return value-nya.
+- Panggil `kali(4, 5)` dan cetak hasilnya (`20`).
 
+**Function Biasa (untuk diubah menjadi Arrow Function):**
+
+```ts
+function kali(a: number, b: number): number {
+  return a * b;
+}
+
+console.log(kali(4, 5));
 ```
+
+## Langkah Pengerjaan
+
+1. Buat file `arrow-fn.ts`.
+2. Ubah deklarasi `function kali(...)` menjadi `const kali = (a: number, b: number): number => a * b;`.
+3. Panggil `console.log(kali(4, 5));`.
+4. Validasi dengan `npx tsc arrow-fn.ts --strict --noEmit` lalu jalankan.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 20
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Function ditulis menggunakan syntax arrow function (`=>`).
+- [ ] Parameter dan return type bertipe `number`.
+- [ ] Output menampilkan `20` tanpa error kompilasi.
 
 ---
 

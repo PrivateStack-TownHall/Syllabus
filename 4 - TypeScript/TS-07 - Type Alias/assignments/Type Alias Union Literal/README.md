@@ -1,23 +1,44 @@
-# Assignment 4 - Type Alias Union Literal (Easy)
+# Assignment 4 - Type Alias Union Literal
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep type alias dan kegunaannya
-- Mampu membuat type alias untuk object, union, dan function
-- Memahami perbedaan type alias dengan interface
-- Mampu menggabungkan beberapa type alias menggunakan intersection
+Menggabungkan `type` alias dengan *union literal* adalah pola paling populer di TypeScript modern (termasuk di React & Next.js) sebagai alternatif ringan dari `enum`.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat type alias `StatusPesanan` menggunakan union literal type.
+- Buat file `type-alias-status.ts`.
+- Validasi dengan `npx tsc type-alias-status.ts --noEmit` dan jalankan dengan `npx tsx type-alias-status.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat type alias `type StatusPesanan = "pending" | "diproses" | "selesai";`.
+- Deklarasikan variabel `statusSaatIni: StatusPesanan = "diproses";`.
+- Cetak `statusSaatIni` menggunakan `console.log(statusSaatIni)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `type-alias-status.ts`.
+2. Definisikan `type StatusPesanan = "pending" | "diproses" | "selesai";`.
+3. Buat `const statusSaatIni: StatusPesanan = "diproses";`.
+4. Cetak `console.log(statusSaatIni);`, validasi, dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 diproses
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba ubah nilai menjadi `"batal"` sementara — compiler langsung menolak karena hanya 3 nilai literal tersebut yang valid untuk `StatusPesanan`.
+
+## Checklist Pengumpulan
+
+- [ ] Type alias `StatusPesanan` menggunakan union literal string.
+- [ ] Variabel bertipe `StatusPesanan` diisi `"diproses"`.
+- [ ] Output mencetak `diproses` dan lolos `tsc --noEmit`.
 
 ---
 

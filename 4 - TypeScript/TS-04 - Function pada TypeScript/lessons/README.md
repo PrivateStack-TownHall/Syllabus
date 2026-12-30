@@ -1,6 +1,8 @@
 # Lessons - TS-04 - Function pada TypeScript
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Function pada TypeScript](./Function%20pada%20TypeScript/README.md)
 
 ---
 

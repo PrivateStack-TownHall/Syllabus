@@ -1,23 +1,40 @@
-# Assignment 1 - Konversi Suhu dengan Tipe (Easy)
+# Assignment 1 - Konversi Suhu dengan Tipe
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu menggabungkan konsep type, interface, class, dan generic dalam satu program
-- Mampu membangun program CRUD sederhana dengan type-safety
-- Mampu menerapkan enum dan utility types dalam kasus nyata
-- Mampu membangun mini project akhir yang mengintegrasikan seluruh materi TypeScript
+Sebagai pemanasan modul akhir, buat function utilitas konversi suhu dari Celsius ke Fahrenheit dengan anotasi tipe lengkap pada parameter, variabel antara, dan return value.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat function konversi suhu Celsius ke Fahrenheit dengan type annotation lengkap.
+- Buat file `konversi-suhu.ts`.
+- Validasi dengan `npx tsc konversi-suhu.ts --strict --noEmit` dan jalankan dengan `npx tsx konversi-suhu.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat function `celsiusKeFahrenheit(celsius: number): number`.
+- Gunakan rumus konversi: `(celsius * 9) / 5 + 32`.
+- Panggil `celsiusKeFahrenheit(30)` (hasil: `86`) dan cetak dengan `console.log`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `konversi-suhu.ts`.
+2. Tulis `function celsiusKeFahrenheit(celsius: number): number { return (celsius * 9) / 5 + 32; }`.
+3. Simpan `const hasil: number = celsiusKeFahrenheit(30);` dan cetak `console.log(hasil);`.
+4. Validasi dengan `--strict --noEmit` dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 86
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Parameter `celsius` dan return value memiliki tipe eksplisit `number`.
+- [ ] Rumus konversi `(celsius * 9) / 5 + 32` benar.
+- [ ] Output mencetak `86` dan lolos `tsc --strict --noEmit`.
 
 ---
 

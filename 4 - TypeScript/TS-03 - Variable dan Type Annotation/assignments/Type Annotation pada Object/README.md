@@ -1,23 +1,44 @@
-# Assignment 7 - Type Annotation pada Object (Medium)
+# Assignment 7 - Type Annotation pada Object
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu mendeklarasikan variabel dengan type annotation
-- Memahami perbedaan type annotation dan type inference
-- Mampu menggunakan const assertion
-- Memahami literal type
+Sebelum mempelajari `type` alias dan `interface`, penting untuk memahami bagaimana TypeScript mendefinisikan struktur object secara langsung (inline object type annotation) pada sebuah variabel.
 
-## Soal
+## Persiapan & File Kerja
 
-Deklarasikan variabel object dengan type annotation manual (tanpa interface/type alias).
+- Buat file `object-annotation.ts`.
+- Validasi dengan `npx tsc object-annotation.ts --noEmit` dan jalankan dengan `npx tsx object-annotation.ts`.
 
-Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk merancang alur logikanya di atas kertas terlebih dahulu sebelum menuliskan solusi akhir.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Deklarasikan variabel `user` (atau `siswa`) dengan tipe inline `{ nama: string; umur: number }` **tanpa** menggunakan `interface` atau `type`.
+- Isi dengan nilai `{ nama: "Vincent", umur: 25 }`.
+- Cetak object tersebut menggunakan `console.log(user)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `object-annotation.ts`.
+2. Tulis deklarasi `const user: { nama: string; umur: number } = { nama: "Vincent", umur: 25 };`.
+3. Cetak dengan `console.log(user);`.
+4. Jalankan validasi tipe dan eksekusi file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { nama: 'Vincent', umur: 25 }
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba hapus sementara properti `umur` atau tambahkan properti ekstra `alamat: "Bekasi"` — compiler akan langsung melaporkan error karena bentuk object harus persis sesuai kontrak `{ nama: string; umur: number }`.
+
+## Checklist Pengumpulan
+
+- [ ] Object diberi tipe inline `{ nama: string; umur: number }` tanpa `type` atau `interface`.
+- [ ] Nilai properti sesuai (`Vincent` dan `25`).
+- [ ] Output menampilkan `{ nama: 'Vincent', umur: 25 }`.
 
 ---
 

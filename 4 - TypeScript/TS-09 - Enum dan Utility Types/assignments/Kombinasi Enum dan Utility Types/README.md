@@ -1,23 +1,47 @@
-# Assignment 8 - Kombinasi Enum dan Utility Types (Hard)
+# Assignment 8 - Kombinasi Enum dan Utility Types
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep enum dan kegunaannya
-- Mampu membuat numeric enum dan string enum
-- Memahami utility types dasar (Partial, Pick, Omit, Readonly)
-- Mampu mengombinasikan enum dengan utility types
+Utility types di TypeScript bisa digabungkan (dikomposisikan) layaknya blok Lego! Pada kasus endpoint update pesanan, admin hanya boleh mengubah `status` atau `catatan` (keduanya opsional), sementara `id` dan `total` tidak boleh disentuh. Kombinasi `Partial<Pick<Pesanan, "status" | "catatan">>` mengekspresikan aturan bisnis tersebut dengan sangat presisi.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat interface `Pesanan` yang memiliki properti bertipe enum `StatusPesanan`, lalu gunakan kombinasi `Partial` dan `Pick` untuk membuat tipe update pesanan yang hanya bisa mengubah status dan catatan.
+- Buat file `enum-utility-combo.ts`.
+- Validasi dengan `npx tsc enum-utility-combo.ts --strict --noEmit` dan jalankan dengan `npx tsx enum-utility-combo.ts`.
 
-Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi beberapa langkah kecil, selesaikan satu per satu, baru kemudian gabungkan menjadi solusi yang utuh.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat string enum `StatusPesanan` (`Pending = "PENDING"`, `Diproses = "DIPROSES"`, `Selesai = "SELESAI"`).
+- Buat `interface Pesanan { id: number; total: number; status: StatusPesanan; catatan: string; }`.
+- Buat tipe update: `type UpdatePesanan = Partial<Pick<Pesanan, "status" | "catatan">>;`.
+- Buat variabel `payloadUpdate: UpdatePesanan = { status: StatusPesanan.Selesai };`.
+- Cetak `payloadUpdate` menggunakan `console.log(payloadUpdate)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `enum-utility-combo.ts`.
+2. Definisikan `enum StatusPesanan` dan `interface Pesanan`.
+3. Buat `type UpdatePesanan = Partial<Pick<Pesanan, "status" | "catatan">>;`.
+4. Buat `const payloadUpdate: UpdatePesanan = { status: StatusPesanan.Selesai };` (mengisi `status` saja diperbolehkan berkat `Partial`, dan `id`/`total` dilarang berkat `Pick`).
+5. Cetak `console.log(payloadUpdate);`, validasi dengan `--strict --noEmit`, dan jalankan.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { status: 'SELESAI' }
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba tambahkan `total: 0` ke dalam `payloadUpdate` sementara — compiler akan langsung menolak karena `total` tidak termasuk properti yang dipilih oleh `Pick<Pesanan, "status" | "catatan">`.
+
+## Checklist Pengumpulan
+
+- [ ] Interface `Pesanan` menggunakan enum `StatusPesanan`.
+- [ ] Mengombinasikan `Partial` dan `Pick` untuk membentuk tipe `UpdatePesanan`.
+- [ ] Lolos `tsc --strict --noEmit` dan mencetak `{ status: 'SELESAI' }`.
 
 ---
 

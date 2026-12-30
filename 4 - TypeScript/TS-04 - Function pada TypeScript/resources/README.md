@@ -1,6 +1,8 @@
 # Resources - TS-04 - Function pada TypeScript
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Function pada TypeScript](./function-typescript-cheatsheet.md)
 
 ---
 

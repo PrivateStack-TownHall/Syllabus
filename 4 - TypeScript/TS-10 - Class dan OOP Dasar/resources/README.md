@@ -1,6 +1,8 @@
 # Resources - TS-10 - Class dan OOP Dasar
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Class & OOP Dasar](./class-dan-oop-cheatsheet.md)
 
 ---
 
