@@ -1,23 +1,47 @@
-# Assignment 7 - Enum dengan Function (Medium)
+# Assignment 7 - Enum dengan Function
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep enum dan kegunaannya
-- Mampu membuat numeric enum dan string enum
-- Memahami utility types dasar (Partial, Pick, Omit, Readonly)
-- Mampu mengombinasikan enum dengan utility types
+Menggunakan `enum` sebagai tipe parameter function membuat alur percabangan (`switch`/`if`) lebih rapi dan bebas typo dibandingkan membandingkan string mentah secara langsung.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat function yang menerima parameter bertipe enum `StatusPesanan` dan menampilkan pesan berbeda untuk tiap status.
+- Buat file `enum-function.ts`.
+- Validasi dengan `npx tsc enum-function.ts --strict --noEmit` dan jalankan dengan `npx tsx enum-function.ts`.
 
-Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk merancang alur logikanya di atas kertas terlebih dahulu sebelum menuliskan solusi akhir.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat string enum `StatusPesanan` dengan nilai `Pending = "PENDING"`, `Diproses = "DIPROSES"`, dan `Selesai = "SELESAI"`.
+- Buat function `tampilkanStatus(status: StatusPesanan): void` dengan `switch (status)`:
+  - `StatusPesanan.Pending` → `"Pesanan menunggu konfirmasi"`
+  - `StatusPesanan.Diproses` → `"Pesanan sedang diproses"`
+  - `StatusPesanan.Selesai` → `"Pesanan telah selesai"`
+- Panggil `tampilkanStatus(StatusPesanan.Diproses)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `enum-function.ts`.
+2. Definisikan `enum StatusPesanan`.
+3. Buat function `tampilkanStatus(status: StatusPesanan): void` yang menangani ketiga kasus enum memakai `switch`.
+4. Panggil `tampilkanStatus(StatusPesanan.Diproses);`, validasi tipe, dan jalankan.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 Pesanan sedang diproses
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba panggil `tampilkanStatus("DIPROSES")` (string mentah, bukan anggota enum) — TypeScript menolak dengan `TS2345` karena parameter bertipe enum `StatusPesanan` mewajibkan pemanggilan lewat `StatusPesanan.<Anggota>`.
+
+## Checklist Pengumpulan
+
+- [ ] Function menerima parameter bertipe enum `StatusPesanan`.
+- [ ] Ketiga status ditangani dengan pesan berbeda.
+- [ ] Pemanggilan `tampilkanStatus(StatusPesanan.Diproses)` mencetak `Pesanan sedang diproses`.
 
 ---
 
