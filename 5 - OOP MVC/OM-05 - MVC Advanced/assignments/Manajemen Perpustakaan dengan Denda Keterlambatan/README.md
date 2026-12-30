@@ -1,4 +1,4 @@
-# Manajemen Perpustakaan dengan Denda Keterlambatan (Hard)
+# Assignment 3 - Manajemen Perpustakaan dengan Denda Keterlambatan
 
 ## Tujuan Pembelajaran
 
@@ -63,6 +63,13 @@ Total Denda: Rp6000
 
 - Gunakan `Math.max(0, jumlahHari - batasHari)` untuk memastikan hari keterlambatan tidak pernah bernilai negatif.
 - Hitung dan simpan denda langsung saat data ditambahkan ke Model, supaya `totalDenda()` tinggal menjumlahkan nilai yang sudah ada.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

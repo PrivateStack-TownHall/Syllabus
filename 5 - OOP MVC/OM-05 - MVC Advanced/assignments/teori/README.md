@@ -1,5 +1,12 @@
 # Soal Teori - MVC Advanced
 
+## Cara Mengerjakan
+
+Jawab seluruh pertanyaan konseptual berikut dengan bahasamu sendiri di file `.md` atau `.txt` (sertakan contoh kode singkat bila relevan). Fokus pada pemahaman konsep, bukan menyalin definisi mentah.
+
+## Daftar Pertanyaan
+
+
 1. **Apa manfaat menggunakan package eksternal seperti prompt-sync dibanding hanya mengandalkan process.argv?**
 2. **Kenapa program interaktif dengan banyak input biasanya memakai perulangan (misalnya while(true)) di Controller?**
 3. **Apa manfaat memvalidasi tiap input pengguna sebelum diproses lebih lanjut dalam aplikasi CLI interaktif?**
