@@ -1,24 +1,44 @@
-# Assignment 2 - Interface Produk (Easy)
+# Assignment 2 - Interface Produk
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu menggabungkan konsep type, interface, class, dan generic dalam satu program
-- Mampu membangun program CRUD sederhana dengan type-safety
-- Mampu menerapkan enum dan utility types dalam kasus nyata
-- Mampu membangun mini project akhir yang mengintegrasikan seluruh materi TypeScript
+Latihan ini menggabungkan `interface`, array of objects (`Produk[]`), dan function bertipe untuk menampilkan katalog produk dalam format daftar harga yang rapi.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat interface `Produk`, lalu buat array of Produk beserta function untuk menampilkan semuanya.
+- Buat file `katalog-produk.ts`.
+- Validasi dengan `npx tsc katalog-produk.ts --strict --noEmit` dan jalankan dengan `npx tsx katalog-produk.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat `interface Produk { nama: string; harga: number; }`.
+- Buat array `daftarProduk: Produk[]` berisi:
+  - `{ nama: "Mouse", harga: 150000 }`
+  - `{ nama: "Keyboard", harga: 300000 }`
+- Buat function `tampilkanProduk(produkList: Produk[]): void` yang me-loop array dan mencetak setiap item dengan format `` `${item.nama}: Rp${item.harga}` ``.
+- Panggil `tampilkanProduk(daftarProduk)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `katalog-produk.ts`.
+2. Definisikan `interface Produk` dan array `daftarProduk: Produk[]`.
+3. Buat function `tampilkanProduk(produkList: Produk[]): void` menggunakan `forEach` atau `for...of`.
+4. Panggil `tampilkanProduk(daftarProduk);`, validasi tipe, dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 Mouse: Rp150000
 Keyboard: Rp300000
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Interface `Produk` digunakan pada array `Produk[]` dan parameter function.
+- [ ] Format cetakan persis `<nama>: Rp<harga>` tanpa spasi setelah `Rp`.
+- [ ] Lolos `tsc --strict --noEmit` dan mencetak kedua baris produk.
 
 ---
 
