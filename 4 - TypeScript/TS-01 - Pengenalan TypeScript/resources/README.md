@@ -1,6 +1,8 @@
 # Resources - TS-01 - Pengenalan TypeScript
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Pengenalan TypeScript](./pengenalan-typescript-cheatsheet.md)
 
 ---
 
