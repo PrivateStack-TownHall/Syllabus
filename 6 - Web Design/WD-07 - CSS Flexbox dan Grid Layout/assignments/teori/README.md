@@ -1,5 +1,21 @@
 # Soal Teori - CSS Flexbox dan Grid Layout
 
+## Panduan Pengerjaan
+
+1. Buat file baru bernama `jawaban-teori.md` di dalam folder tugasmu untuk menuliskan seluruh jawaban.
+2. Jawablah setiap pertanyaan dengan **bahasa sendiri** secara ringkas, jelas, dan disertai contoh properti atau kasus nyata pada komponen web (minimal 2–4 kalimat per nomor).
+3. Hindari menyalin definisi mentah dari internet tanpa menjelaskan cara kerjanya di layout halaman.
+
+**Contoh Format Jawaban Singkat:**
+
+```markdown
+1. Flexbox adalah sistem layout satu dimensi di CSS yang dirancang untuk menyusun elemen dalam satu baris atau satu kolom. Biasanya Flexbox digunakan pada komponen seperti navbar, deretan tombol aksi, atau kartu fitur agar perataan dan jarak antar elemennya rapi.
+```
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa itu Flexbox dan kapan biasanya digunakan?**
 2. **Apa fungsi properti `justify-content` dalam Flexbox?**
 3. **Apa fungsi properti `align-items` dalam Flexbox?**
