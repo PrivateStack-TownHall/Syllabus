@@ -1,5 +1,17 @@
 # Soal Teori - Study Case Part 2 (Front End)
 
+## Panduan Pengerjaan
+
+- Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep dan pengalaman perancangan studi kasus, bukan sekadar menyalin definisi.
+- Sertakan alasan arsitektural atau contoh skenario komponen/API singkat bila diperlukan agar penjelasan lebih konkret.
+- Simpan seluruh jawabanmu di dalam file bernama `jawaban-teori.md` dengan penomoran yang rapi (`1` sampai `10`).
+- **Contoh format jawaban singkat:**
+  > **1.** Pada tahap integrasi penuh, kita perlu memastikan kesesuaian nama field payload/response, format header autentikasi (`Bearer token`), penanganan kode status error spesifik (seperti `401`, `403`, `409`), serta sinkronisasi invalidasi cache agar seluruh fitur bekerja konsisten terhadap data nyata di server.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa yang perlu dipastikan saat melakukan integrasi penuh antara komponen frontend dan endpoint backend di tahap akhir studi kasus?**
 2. **Kenapa penting mengecek ulang seluruh alur (flow) aplikasi, misalnya dari halaman login sampai fitur utama, menjelang akhir studi kasus?**
 3. **Apa yang dimaksud dengan UI polishing? Berikan contoh penerapannya menggunakan Tailwind.**
