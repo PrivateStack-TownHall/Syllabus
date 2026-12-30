@@ -1,6 +1,8 @@
 # Resources - TS-11 - Generic Dasar
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Generic Dasar](./generic-dasar-cheatsheet.md)
 
 ---
 

@@ -1,23 +1,41 @@
-# Assignment 4 - Generic Interface (Easy)
+# Assignment 4 - Generic Interface
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep generic dan alasan penggunaannya
-- Mampu membuat function generic
-- Mampu membuat interface dan class generic
-- Memahami generic constraint
+Interface juga bisa memiliki parameter generic seperti `Kotak<T>` agar satu struktur wadah (*wrapper*) dapat menampung berbagai jenis isi secara type-safe (`Kotak<number>`, `Kotak<string>`, bahkan `Kotak<Produk>`).
 
-## Soal
+## Persiapan & File Kerja
 
-Buat interface generic `Kotak<T>` untuk menyimpan nilai apapun.
+- Buat file `generic-interface.ts`.
+- Validasi dengan `npx tsc generic-interface.ts --noEmit` dan jalankan dengan `npx tsx generic-interface.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat `interface Kotak<T> { isi: T; }`.
+- Buat variabel `kotakAngka: Kotak<number> = { isi: 100 };`.
+- Buat variabel `kotakTeks: Kotak<string> = { isi: "Sekolah Stack" };`.
+- Cetak keduanya dalam satu baris: `console.log(kotakAngka, kotakTeks)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `generic-interface.ts`.
+2. Definisikan `interface Kotak<T> { isi: T; }`.
+3. Buat `kotakAngka` bertipe `Kotak<number>` (`100`) dan `kotakTeks` bertipe `Kotak<string>` (`"Sekolah Stack"`).
+4. Cetak `console.log(kotakAngka, kotakTeks);`, validasi, dan jalankan.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { isi: 100 } { isi: 'Sekolah Stack' }
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Interface generic `Kotak<T>` memiliki properti `isi: T`.
+- [ ] Digunakan untuk `Kotak<number>` dan `Kotak<string>`.
+- [ ] Output mencetak `{ isi: 100 } { isi: 'Sekolah Stack' }` dan lolos `tsc --noEmit`.
 
 ---
 
