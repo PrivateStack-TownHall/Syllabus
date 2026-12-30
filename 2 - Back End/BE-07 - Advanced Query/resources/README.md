@@ -1,6 +1,8 @@
 # Resources - BE-07 - Advanced Query
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Sequelize Advanced Query & Pagination](./advanced-query-cheatsheet.md)
 
 ---
 

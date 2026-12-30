@@ -1,5 +1,18 @@
 # Soal Teori - Advanced Query
 
+## Panduan Pengerjaan
+
+1. Jawab seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep (bukan sekadar menyalin definisi mentah).
+2. Sertakan contoh kasus singkat atau potongan query/kode sederhana bila membantu memperjelas penjelasanmu.
+3. Tulis jawabanmu secara rapi di dalam file bernama `jawaban-teori.md` pada repositori tugasmu.
+
+> **Contoh Jawaban Singkat yang Baik:**
+> *"Pagination adalah teknik membagi hasil query besar menjadi potongan halaman kecil menggunakan `LIMIT` dan `OFFSET`. Tanpa pagination, endpoint `GET /api/books` yang memiliki 100.000 baris akan membebani memori server Express dan membuat response lambat di sisi client."*
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa itu join dalam SQL/Sequelize?**
 2. **Apa fungsi `include` dalam Sequelize?**
 3. **Sebutkan beberapa aggregate function dalam SQL dan fungsinya.**
