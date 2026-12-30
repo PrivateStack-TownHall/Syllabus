@@ -1,4 +1,4 @@
-# Assignment - CRUD Data Buku (Medium)
+# Assignment 2 - CRUD Data Buku
 
 ## Tujuan Pembelajaran
 

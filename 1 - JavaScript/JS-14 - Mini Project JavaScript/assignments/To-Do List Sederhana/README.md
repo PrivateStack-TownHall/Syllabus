@@ -1,4 +1,4 @@
-# Assignment - To-Do List Sederhana (Easy)
+# Assignment 7 - To-Do List Sederhana
 
 ## Tujuan Pembelajaran
 

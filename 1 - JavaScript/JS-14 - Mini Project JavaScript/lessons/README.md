@@ -1,6 +1,8 @@
 # Lessons - JS-14 - Mini Project JavaScript
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Membangun Mini Project JavaScript End-to-End](./Mini%20Project%20JavaScript/README.md)
 
 ---
 
