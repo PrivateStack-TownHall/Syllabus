@@ -1,23 +1,45 @@
-# Assignment 1 - Type Alias Sederhana (Easy)
+# Assignment 1 - Type Alias Sederhana
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep type alias dan kegunaannya
-- Mampu membuat type alias untuk object, union, dan function
-- Memahami perbedaan type alias dengan interface
-- Mampu menggabungkan beberapa type alias menggunakan intersection
+Menulis ulang union seperti `string | number` di banyak tempat membuat kode berulang dan rawan inkonsistensi. Dengan `type`, kamu memberi nama yang bermakna (seperti `ID`) sehingga kode lebih mudah dibaca dan cukup diubah di satu tempat.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat type alias `ID` yang merupakan union dari `string` dan `number`.
+- Buat file `type-alias-id.ts`.
+- Validasi dengan `npx tsc type-alias-id.ts --noEmit` dan jalankan dengan `npx tsx type-alias-id.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat type alias `type ID = string | number;`.
+- Deklarasikan variabel `userId: ID = 101;`.
+- Deklarasikan variabel `orderId: ID = "ORD-101";`.
+- Cetak keduanya dalam satu baris: `console.log(userId, orderId)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `type-alias-id.ts`.
+2. Definisikan `type ID = string | number;`.
+3. Buat dua variabel bertipe `ID`: satu bernilai `101`, satu bernilai `"ORD-101"`.
+4. Cetak `console.log(userId, orderId);`, validasi, dan jalankan.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 101 ORD-101
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Konvensi penamaan TypeScript: nama `type` alias dan `interface` menggunakan `PascalCase` (misalnya `ID`, `Siswa`, `StatusPesanan`).
+
+## Checklist Pengumpulan
+
+- [ ] Type alias `ID` didefinisikan sebagai `string | number`.
+- [ ] Digunakan pada dua variabel dengan tipe angka dan string.
+- [ ] Output mencetak `101 ORD-101` dan lolos `tsc --noEmit`.
 
 ---
 

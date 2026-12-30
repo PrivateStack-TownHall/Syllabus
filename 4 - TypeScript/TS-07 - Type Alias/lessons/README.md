@@ -1,6 +1,8 @@
 # Lessons - TS-07 - Type Alias
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Type Alias, Union, dan Intersection](./Type%20Alias/README.md)
 
 ---
 
