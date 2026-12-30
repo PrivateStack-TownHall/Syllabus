@@ -1,6 +1,8 @@
 # Lessons - JS-09 - Array
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Array, Manipulasi Dasar, dan Algoritma Array](./Array/README.md)
 
 ---
 
