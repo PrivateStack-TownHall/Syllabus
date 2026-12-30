@@ -1,6 +1,8 @@
 # Lessons - JS-11 - Array of Object
 
-_Isi materi pembelajaran di sini._
+## Daftar Lesson
+
+- [Mengelola Data Array of Objects](./Array%20of%20Object/README.md)
 
 ---
 

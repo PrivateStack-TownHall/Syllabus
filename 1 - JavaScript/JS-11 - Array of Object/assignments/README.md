@@ -8,15 +8,17 @@
 - Mampu menerapkan operasi CRUD pada array of object
 - Mampu mengelompokkan data dengan reduce()
 
+> **Cara Mengerjakan:** Kerjakan setiap assignment pada file `.js` terpisah, jalankan dengan `node <nama-file>.js`, dan uji semua skenario input/validasi sebelum melanjutkan ke soal berikutnya.
+
 ---
 
 ## Daftar Assignment
 
-- [Assignment 1 - Filter Array of Object (Easy)](./Filter%20Array%20of%20Object/README.md)
-- [Assignment 2 - Sort Array of Object (Easy)](./Sort%20Array%20of%20Object/README.md)
-- [Assignment 3 - Map ke Property Tertentu (Medium)](./Map%20ke%20Property%20Tertentu/README.md)
-- [Assignment 4 - CRUD Array of Object (Medium)](./CRUD%20Array%20of%20Object/README.md)
-- [Assignment 5 - Grouping Array of Object (Hard)](./Grouping%20Array%20of%20Object/README.md)
+- [Assignment 1 - Filter Array of Object](./Filter%20Array%20of%20Object/README.md)
+- [Assignment 2 - Sort Array of Object](./Sort%20Array%20of%20Object/README.md)
+- [Assignment 3 - Map ke Property Tertentu](./Map%20ke%20Property%20Tertentu/README.md)
+- [Assignment 4 - CRUD Array of Object](./CRUD%20Array%20of%20Object/README.md)
+- [Assignment 5 - Grouping Array of Object](./Grouping%20Array%20of%20Object/README.md)
 
 ---
 
