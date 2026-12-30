@@ -1,6 +1,8 @@
 # Resources - BE-02 - Database Introduction
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — PostgreSQL & SQL Dasar](./sql-database-cheatsheet.md)
 
 ---
 
