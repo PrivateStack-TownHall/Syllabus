@@ -1,4 +1,4 @@
-# Assignment - Object Destructuring (Medium)
+# Assignment 8 - Object Destructuring
 
 ## Tujuan Pembelajaran
 

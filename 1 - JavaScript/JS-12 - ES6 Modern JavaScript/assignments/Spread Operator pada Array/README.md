@@ -1,4 +1,4 @@
-# Assignment - Spread Operator pada Array (Easy)
+# Assignment 9 - Spread Operator pada Array
 
 ## Tujuan Pembelajaran
 

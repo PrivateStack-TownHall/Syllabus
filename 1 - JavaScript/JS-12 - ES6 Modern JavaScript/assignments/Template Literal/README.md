@@ -1,4 +1,4 @@
-# Assignment - Template Literal (Easy)
+# Assignment 10 - Template Literal
 
 ## Tujuan Pembelajaran
 

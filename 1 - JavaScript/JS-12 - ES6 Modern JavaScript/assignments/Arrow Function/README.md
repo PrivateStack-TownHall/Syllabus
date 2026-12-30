@@ -1,4 +1,4 @@
-# Assignment - Arrow Function (Easy)
+# Assignment 1 - Arrow Function
 
 ## Tujuan Pembelajaran
 

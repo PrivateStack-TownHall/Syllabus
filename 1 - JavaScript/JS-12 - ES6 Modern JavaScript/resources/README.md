@@ -1,6 +1,8 @@
 # Resources - JS-12 - ES6 Modern JavaScript
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — ES6+ Modern JavaScript](./es6-modern-javascript-cheatsheet.md)
 
 ---
 

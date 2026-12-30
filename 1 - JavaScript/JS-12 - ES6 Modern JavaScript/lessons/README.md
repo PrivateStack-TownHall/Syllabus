@@ -1,6 +1,8 @@
 # Lessons - JS-12 - ES6 Modern JavaScript
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [ES6+ Modern JavaScript](./ES6%20Modern%20JavaScript/README.md)
 
 ---
 
