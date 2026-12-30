@@ -1,6 +1,8 @@
 # Resources - BE-12 - Study Case Part 2
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Transaksi Checkout, Agregasi & Final Checklist KarcisKu](./karcisku-api-part2-cheatsheet.md)
 
 ---
 
