@@ -1,5 +1,13 @@
 # Soal Teori - CRUD Study Case Part 2
 
+## Panduan Pengerjaan
+
+- Jawab seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** (hindari menyalin mentah dari artikel/dokumentasi).
+- Sertakan **contoh kasus atau potongan kode singkat** (2–5 baris) bila membantu memperjelas jawabanmu.
+- Simpan seluruh jawaban dalam satu file Markdown `jawaban-teori.md` yang rapi sebelum dikumpulkan ke mentor.
+
+---
+
 1. **Apa itu arsitektur MVC dalam konteks REST API backend?**
 2. **Kenapa struktur folder backend biasanya dipisah menjadi routes, controllers, models?**
 3. **Apa itu request body dan bagaimana cara membacanya di Express?**
