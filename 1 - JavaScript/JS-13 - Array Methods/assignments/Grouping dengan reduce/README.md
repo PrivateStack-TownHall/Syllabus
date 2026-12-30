@@ -1,4 +1,4 @@
-# Assignment - Mengelompokkan Data dengan `reduce()` (Hard)
+# Assignment 5 - Mengelompokkan Data dengan `reduce()`
 
 ## Tujuan Pembelajaran
 

@@ -1,6 +1,8 @@
 # Resources - JS-13 - Array Methods
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Array Methods (Higher-Order Functions)](./array-methods-cheatsheet.md)
 
 ---
 

@@ -1,4 +1,4 @@
-# Assignment - Menggabungkan Array dengan `concat()` (Easy)
+# Assignment 1 - Menggabungkan Array dengan `concat()`
 
 ## Tujuan Pembelajaran
 

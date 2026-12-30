@@ -1,4 +1,4 @@
-# Assignment - Kombinasi `map()` dan `filter()` (Medium)
+# Assignment 6 - Kombinasi `map()` dan `filter()`
 
 ## Tujuan Pembelajaran
 

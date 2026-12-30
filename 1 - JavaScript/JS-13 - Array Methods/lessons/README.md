@@ -1,6 +1,8 @@
 # Lessons - JS-13 - Array Methods
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Higher-Order Array Methods (map, filter, reduce, find, forEach)](./Array%20Methods/README.md)
 
 ---
 
