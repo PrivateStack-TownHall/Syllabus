@@ -6,15 +6,17 @@
 - Memahami operator precedence
 - Mampu membuat expression kompleks
 
+> **Cara Mengerjakan:** Kerjakan setiap assignment pada file `.js` terpisah, jalankan dengan `node <nama-file>.js`, dan uji semua skenario input/validasi sebelum melanjutkan ke soal berikutnya.
+
 ---
 
 ## Daftar Assignment
 
-- [Assignment - Increment Prefix vs Postfix (Easy)](./Increment%20Prefix%20vs%20Postfix/README.md)
-- [Assignment - Operator Modulus (Easy)](./Modulus/README.md)
-- [Assignment - Operator Aritmatika (Easy)](./Operator%20Aritmatika/README.md)
-- [Assignment - Operator Logika (Easy)](./Operator%20Logika/README.md)
-- [Assignment - Operator Precedence (Hard)](./Operator%20Precedence/README.md)
+- [Assignment 1 - Increment Prefix vs Postfix](./Increment%20Prefix%20vs%20Postfix/README.md)
+- [Assignment 2 - Operator Modulus](./Modulus/README.md)
+- [Assignment 3 - Operator Aritmatika](./Operator%20Aritmatika/README.md)
+- [Assignment 4 - Operator Logika](./Operator%20Logika/README.md)
+- [Assignment 5 - Operator Precedence](./Operator%20Precedence/README.md)
 
 ---
 

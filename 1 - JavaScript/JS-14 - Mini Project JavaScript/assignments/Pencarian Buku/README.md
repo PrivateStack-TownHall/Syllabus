@@ -1,4 +1,4 @@
-# Assignment - Pencarian Buku (Medium)
+# Assignment 6 - Pencarian Buku
 
 ## Tujuan Pembelajaran
 

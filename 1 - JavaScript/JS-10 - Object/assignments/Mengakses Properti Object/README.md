@@ -1,4 +1,4 @@
-# Assignment - Mengakses Properti Object (Easy)
+# Assignment 6 - Mengakses Properti Object
 
 ## Tujuan Pembelajaran
 

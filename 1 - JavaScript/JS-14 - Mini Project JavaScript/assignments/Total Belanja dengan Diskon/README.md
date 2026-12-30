@@ -1,4 +1,4 @@
-# Assignment - Total Belanja dengan Diskon (Easy)
+# Assignment 8 - Total Belanja dengan Diskon
 
 ## Tujuan Pembelajaran
 

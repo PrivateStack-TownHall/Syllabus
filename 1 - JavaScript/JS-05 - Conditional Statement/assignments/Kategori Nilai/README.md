@@ -1,4 +1,4 @@
-# Assignment - Kategori Nilai (Medium)
+# Assignment 7 - Kategori Nilai
 
 ## Tujuan Pembelajaran
 

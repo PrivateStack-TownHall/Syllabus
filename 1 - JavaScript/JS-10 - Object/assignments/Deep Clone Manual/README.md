@@ -1,4 +1,4 @@
-# Assignment - Deep Clone Object (Hard)
+# Assignment 1 - Deep Clone Object
 
 ## Tujuan Pembelajaran
 

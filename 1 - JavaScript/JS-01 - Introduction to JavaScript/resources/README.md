@@ -1,6 +1,8 @@
 # Resources - JS-01 - Introduction to JavaScript
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Introduction to JavaScript](./introduction-to-javascript-cheatsheet.md)
 
 ---
 

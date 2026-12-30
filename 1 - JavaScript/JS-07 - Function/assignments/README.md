@@ -6,22 +6,24 @@
 - Mampu menggunakan default parameter dan rest parameter
 - Memahami konsep closure
 
+> **Cara Mengerjakan:** Kerjakan setiap assignment pada file `.js` terpisah, jalankan dengan `node <nama-file>.js`, dan uji semua skenario input/validasi sebelum melanjutkan ke soal berikutnya.
+
 ---
 
 ## Daftar Assignment
 
-- [Assignment - Arrow Function (Easy)](./Arrow%20Function/README.md)
-- [Assignment - Mengecek Bilangan Genap (Easy)](./Cek%20Bilangan%20Genap/README.md)
-- [Assignment - Closure Counter (Hard)](./Closure%20Counter/README.md)
-- [Assignment - Default Parameter (Easy)](./Default%20Parameter/README.md)
-- [Assignment - Function Declaration (Easy)](./Function%20Declaration/README.md)
-- [Assignment - Function Declaration vs Function Expression (Medium)](./Function%20Declaration%20vs%20Expression/README.md)
-- [Assignment - Function Return Value (Medium)](./Function%20Return%20Value/README.md)
-- [Assignment - Fungsi Menjumlahkan Dua Angka (Easy)](./Jumlah%20Dua%20Angka/README.md)
-- [Assignment - Parameter dan Argument (Easy)](./Parameter%20dan%20Argument/README.md)
-- [Assignment - Rest Parameter (Medium)](./Rest%20Parameter/README.md)
-- [Assignment - Mengubah Teks Menjadi Huruf Kapital (Easy)](./Teks%20Huruf%20Capital/README.md)
-- [Assignment - Membalik Urutan Kata dalam Kalimat (Hard)](./Urutan%20Kata%20Dalam%20Kalimat/README.md)
+- [Assignment 1 - Arrow Function](./Arrow%20Function/README.md)
+- [Assignment 2 - Mengecek Bilangan Genap](./Cek%20Bilangan%20Genap/README.md)
+- [Assignment 3 - Closure Counter](./Closure%20Counter/README.md)
+- [Assignment 4 - Default Parameter](./Default%20Parameter/README.md)
+- [Assignment 5 - Function Declaration](./Function%20Declaration/README.md)
+- [Assignment 6 - Function Declaration vs Function Expression](./Function%20Declaration%20vs%20Expression/README.md)
+- [Assignment 7 - Function Return Value](./Function%20Return%20Value/README.md)
+- [Assignment 8 - Fungsi Menjumlahkan Dua Angka](./Jumlah%20Dua%20Angka/README.md)
+- [Assignment 9 - Parameter dan Argument](./Parameter%20dan%20Argument/README.md)
+- [Assignment 10 - Rest Parameter](./Rest%20Parameter/README.md)
+- [Assignment 11 - Mengubah Teks Menjadi Huruf Kapital](./Teks%20Huruf%20Capital/README.md)
+- [Assignment 12 - Membalik Urutan Kata dalam Kalimat](./Urutan%20Kata%20Dalam%20Kalimat/README.md)
 
 ---
 

@@ -1,4 +1,4 @@
-# Assignment - Menjumlahkan Nilai dengan `reduce()` (Medium)
+# Assignment 8 - Menjumlahkan Nilai dengan `reduce()`
 
 ## Tujuan Pembelajaran
 

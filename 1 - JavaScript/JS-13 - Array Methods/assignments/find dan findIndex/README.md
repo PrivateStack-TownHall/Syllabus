@@ -1,4 +1,4 @@
-# Assignment - Mencari Data dengan `find()` dan `findIndex()` (Easy)
+# Assignment 3 - Mencari Data dengan `find()` dan `findIndex()`
 
 ## Tujuan Pembelajaran
 

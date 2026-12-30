@@ -1,6 +1,8 @@
 # Resources - JS-14 - Mini Project JavaScript
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Mini Project JavaScript](./mini-project-javascript-cheatsheet.md)
 
 ---
 

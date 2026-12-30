@@ -1,4 +1,4 @@
-# Assignment - Menampilkan Data dengan `forEach()` (Easy)
+# Assignment 4 - Menampilkan Data dengan `forEach()`
 
 ## Tujuan Pembelajaran
 

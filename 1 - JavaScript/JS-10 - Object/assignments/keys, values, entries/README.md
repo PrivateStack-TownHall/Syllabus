@@ -1,4 +1,4 @@
-# Assignment - Object.keys(), Object.values(), dan Object.entries() (Medium)
+# Assignment 3 - Object.keys(), Object.values(), dan Object.entries()
 
 ## Tujuan Pembelajaran
 

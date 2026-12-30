@@ -1,6 +1,8 @@
 # Resources - JS-08 - Modular Function
 
-_Isi link/referensi tambahan di sini._
+## Daftar Resource
+
+- [Cheatsheet — Modular Function & ES6 Modules](./modular-function-cheatsheet.md)
 
 ---
 

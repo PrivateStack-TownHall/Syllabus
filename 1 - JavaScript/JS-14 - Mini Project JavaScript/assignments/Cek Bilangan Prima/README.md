@@ -1,4 +1,4 @@
-# Assignment - Cek Bilangan Prima (Easy)
+# Assignment 1 - Cek Bilangan Prima
 
 ## Tujuan Pembelajaran
 

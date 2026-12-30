@@ -1,4 +1,4 @@
-# Assignment - Mini Project Kasir Sederhana (Hard)
+# Assignment 3 - Mini Project Kasir Sederhana
 
 ## Tujuan Pembelajaran
 

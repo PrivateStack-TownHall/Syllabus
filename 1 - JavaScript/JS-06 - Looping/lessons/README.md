@@ -1,6 +1,8 @@
 # Lessons - JS-06 - Looping
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Looping (Perulangan & Pola Nested Loop)](./Looping/README.md)
 
 ---
 

@@ -1,4 +1,4 @@
-# Assignment - Default Parameter (Easy)
+# Assignment 3 - Default Parameter
 
 ## Tujuan Pembelajaran
 

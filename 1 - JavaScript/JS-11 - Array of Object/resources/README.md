@@ -1,6 +1,8 @@
 # Resources - JS-11 - Array of Object
 
-_Isi link/referensi tambahan di sini._
+## Daftar Resource
+
+- [Cheatsheet — Array of Objects](./array-of-object-cheatsheet.md)
 
 ---
 

@@ -1,6 +1,8 @@
 # Lessons - JS-04 - Operator dan Expression
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Operator dan Expression di JavaScript](./Operator%20dan%20Expression/README.md)
 
 ---
 

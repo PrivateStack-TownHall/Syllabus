@@ -1,6 +1,8 @@
 # Resources - JS-04 - Operator dan Expression
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Operator & Expression](./operator-dan-expression-cheatsheet.md)
 
 ---
 

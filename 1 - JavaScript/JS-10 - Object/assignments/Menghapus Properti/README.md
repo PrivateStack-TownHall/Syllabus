@@ -1,4 +1,4 @@
-# Assignment - Menghapus Properti Object (Easy)
+# Assignment 7 - Menghapus Properti Object
 
 ## Tujuan Pembelajaran
 

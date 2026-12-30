@@ -1,6 +1,8 @@
 # Resources - JS-09 - Array
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Array JavaScript](./array-cheatsheet.md)
 
 ---
 

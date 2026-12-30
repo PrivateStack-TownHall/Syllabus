@@ -1,6 +1,8 @@
 # Resources - JS-05 - Conditional Statement
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Conditional Statement](./conditional-statement-cheatsheet.md)
 
 ---
 

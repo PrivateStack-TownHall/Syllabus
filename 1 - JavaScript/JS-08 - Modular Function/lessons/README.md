@@ -1,6 +1,8 @@
 # Lessons - JS-08 - Modular Function
 
-_Isi materi pembelajaran di sini._
+## Daftar Lesson
+
+- [Modular JavaScript (ES6 Modules, IIFE, & Arsitektur File)](./Modular%20Function/README.md)
 
 ---
 

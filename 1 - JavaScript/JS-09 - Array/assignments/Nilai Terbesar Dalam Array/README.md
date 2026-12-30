@@ -1,4 +1,4 @@
-# Assignment - Mencari Nilai Terbesar dalam Array (Easy)
+# Assignment 8 - Mencari Nilai Terbesar dalam Array
 
 ## Tujuan Pembelajaran
 
@@ -36,6 +36,19 @@ const values = [12, 5, 20, 7, 3];
 ```text
 20
 ```
+
+
+## Panduan Pengerjaan
+
+1. Buat file `.js` baru untuk soal ini dan tulis kode dengan rapi menggunakan `const` / `let` (hindari `var` kecuali diminta secara khusus oleh soal).
+2. Jalankan program lewat terminal dengan `node <nama-file>.js` dan cocokkan output-nya dengan bagian **Result / Test Case**.
+3. Uji juga dengan 1–2 variasi nilai input lain untuk memastikan logika kodemu tidak di-*hardcode*.
+
+## Checklist Pengumpulan
+
+- [ ] Program berjalan tanpa error saat dieksekusi dengan Node.js.
+- [ ] Output cocok dengan seluruh contoh pada bagian **Result / Test Case**.
+
 
 ---
 

@@ -1,4 +1,4 @@
-# Assignment - Transformasi Data dengan `map()` (Easy)
+# Assignment 7 - Transformasi Data dengan `map()`
 
 ## Tujuan Pembelajaran
 

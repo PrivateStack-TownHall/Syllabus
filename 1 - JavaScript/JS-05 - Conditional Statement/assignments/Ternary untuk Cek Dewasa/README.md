@@ -1,4 +1,4 @@
-# Assignment - Ternary untuk Cek Dewasa (Medium)
+# Assignment 15 - Ternary untuk Cek Dewasa
 
 ## Tujuan Pembelajaran
 
