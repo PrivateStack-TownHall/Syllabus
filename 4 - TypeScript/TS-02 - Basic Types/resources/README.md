@@ -1,6 +1,8 @@
 # Resources - TS-02 - Basic Types
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Basic Types](./basic-types-cheatsheet.md)
 
 ---
 

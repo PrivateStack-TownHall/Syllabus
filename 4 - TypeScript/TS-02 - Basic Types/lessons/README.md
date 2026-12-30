@@ -1,6 +1,8 @@
 # Lessons - TS-02 - Basic Types
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Basic Types di TypeScript](./Basic%20Types/README.md)
 
 ---
 
