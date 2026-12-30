@@ -1,4 +1,4 @@
-# Validasi Command dan Params di Controller (Medium)
+# Assignment 4 - Validasi Command dan Params di Controller
 
 ## Tujuan Pembelajaran
 
@@ -58,6 +58,13 @@ Output: Nama: Mouse, Harga: Rp150000
 
 - Gunakan destructuring array `const [nama, hargaRaw] = params;` untuk mengambil elemen params dengan nama variabel yang jelas.
 - Gunakan `isNaN()` untuk memeriksa apakah hasil konversi angka valid atau tidak.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 
