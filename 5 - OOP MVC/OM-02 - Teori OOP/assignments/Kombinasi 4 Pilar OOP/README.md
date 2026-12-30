@@ -1,4 +1,4 @@
-# Kombinasi 4 Pilar OOP (Hard)
+# Assignment 8 - Kombinasi 4 Pilar OOP
 
 ## Tujuan Pembelajaran
 
@@ -14,13 +14,13 @@ Buat sistem kepegawaian sederhana: class `Karyawan` (enkapsulasi dengan private 
 ## Tasks
 
 ### Task 1
-Buat class `Karyawan` dengan private field `#gaji`, method `getGaji()` untuk membacanya, dan method `hitungBonus()` dengan persentase bonus tertentu.
+Buat class `Karyawan` dengan private field `#gaji`, method `getGaji()` untuk membacanya, dan method `hitungBonus()` dengan bonus **5%** (`this.#gaji * 0.05`).
 
 ### Task 2
 Buat class `Manager` yang extends `Karyawan`.
 
 ### Task 3
-Override method `hitungBonus()` di `Manager` dengan persentase bonus yang berbeda (lebih besar), menggunakan `getGaji()` untuk mengakses gaji dari parent.
+Override method `hitungBonus()` di `Manager` dengan bonus **15%** (`this.getGaji() * 0.15`), menggunakan `getGaji()` untuk mengakses gaji dari parent.
 
 ### Task 4
 Buat satu object `Karyawan` biasa dan satu object `Manager`, lalu bandingkan hasil `hitungBonus()` keduanya.
@@ -43,6 +43,13 @@ Output: 1500000
 
 - Karena `#gaji` bersifat private, class turunan tidak bisa mengaksesnya langsung — gunakan method publik seperti `getGaji()` sebagai jembatan.
 - Soal ini menggabungkan seluruh pilar OOP sekaligus: coba selesaikan satu pilar dulu (misalnya enkapsulasi), baru lanjut ke pilar berikutnya.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

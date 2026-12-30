@@ -1,4 +1,4 @@
-# Inheritance Bertingkat (Medium)
+# Assignment 6 - Inheritance Bertingkat
 
 ## Tujuan Pembelajaran
 
@@ -44,6 +44,13 @@ Meong!
 ## Tips dan Trik
 
 - Rantai inheritance bisa lebih dari satu tingkat; sebuah class bisa mewarisi method dari parent, grandparent, dan seterusnya selama masih terhubung lewat `extends`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

@@ -1,4 +1,4 @@
-# Abstraksi Sederhana dengan Method Umum (Easy)
+# Assignment 1 - Abstraksi Sederhana dengan Method Umum
 
 ## Tujuan Pembelajaran
 
@@ -33,6 +33,13 @@ Output: Kendaraan menyala
 ## Tips dan Trik
 
 - Awalan underscore (`_namaMethod`) adalah konvensi umum untuk menandai method yang sifatnya "internal" dan tidak dimaksudkan dipanggil langsung dari luar.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

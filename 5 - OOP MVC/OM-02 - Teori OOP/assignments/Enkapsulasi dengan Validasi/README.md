@@ -1,4 +1,4 @@
-# Enkapsulasi dengan Validasi (Medium)
+# Assignment 4 - Enkapsulasi dengan Validasi
 
 ## Tujuan Pembelajaran
 
@@ -14,7 +14,7 @@ Buat class `Akun` dengan private field saldo, dan method `tarikSaldo(jumlah)` ya
 ## Tasks
 
 ### Task 1
-Buat class `Akun` dengan private field `#saldo` yang diinisialisasi dengan nilai awal tertentu.
+Buat class `Akun` dengan private field `#saldo` yang diinisialisasi dengan nilai awal `100000` (agar cocok dengan Test Case penarikan `50000` menyisakan `50000` dan penarikan `150000` ditolak).
 
 ### Task 2
 Buat method `tarikSaldo(jumlah)` yang memeriksa apakah `jumlah` lebih besar dari `#saldo`.
@@ -45,6 +45,13 @@ Output: Penarikan berhasil, sisa saldo: 50000
 ## Tips dan Trik
 
 - Validasi sebaiknya dilakukan di awal method (early return / early check) sebelum mengubah nilai property, agar logikanya lebih mudah dibaca.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 
