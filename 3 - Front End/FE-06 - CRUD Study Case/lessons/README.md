@@ -1,6 +1,8 @@
 # Lessons - FE-06 - CRUD Study Case
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [ByteBurger CRUD Study Case](./ByteBurger%20CRUD%20Study%20Case/README.md)
 
 ---
 
