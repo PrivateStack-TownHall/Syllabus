@@ -1,5 +1,15 @@
 # Soal Teori - Bootstrap dan Tailwind CSS
 
+## Panduan Pengerjaan
+
+1. Buat sebuah file Markdown bernama `jawaban-teori.md` di dalam folder tugasmu.
+2. Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep (hindari menyalin definisi mentah dari internet).
+3. Sertakan potongan kode singkat HTML atau CSS (2–5 baris) pada pertanyaan yang meminta contoh agar penjelasanmu lebih konkret dan mudah diverifikasi.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa itu CSS framework, dan apa manfaat menggunakannya?**
 2. **Apa perbedaan mendasar antara pendekatan Bootstrap dan Tailwind CSS?**
 3. **Apa itu utility-first CSS seperti pada Tailwind?**
