@@ -1,6 +1,8 @@
 # Lessons - TS-03 - Variable dan Type Annotation
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Variable, Type Annotation, dan Literal Type](./Variable%20dan%20Type%20Annotation/README.md)
 
 ---
 

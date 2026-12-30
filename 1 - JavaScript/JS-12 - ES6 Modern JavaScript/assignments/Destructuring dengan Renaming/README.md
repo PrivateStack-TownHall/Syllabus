@@ -1,4 +1,4 @@
-# Assignment - Object Destructuring dengan Renaming (Medium)
+# Assignment 4 - Object Destructuring dengan Renaming
 
 ## Tujuan Pembelajaran
 

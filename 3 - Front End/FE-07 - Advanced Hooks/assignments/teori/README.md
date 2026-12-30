@@ -1,5 +1,22 @@
 # Soal Teori - Advanced Hooks
 
+## Panduan Pengerjaan
+
+1. Buat file bernama `jawaban-teori.md` di dalam folder proyek atau repositori tugasmu.
+2. Jawablah kesepuluh pertanyaan di bawah ini menggunakan **bahasamu sendiri** secara ringkas, jelas, dan disertai contoh kasus nyata pada komponen React (2–5 kalimat per nomor).
+3. Hindari menyalin definisi mentah dari dokumentasi tanpa menjelaskan *mengapa* dan *kapan* konsep tersebut dipakai.
+
+**Contoh Format Jawaban Singkat:**
+
+```md
+### 1. Fungsi useContext dalam React
+`useContext` digunakan untuk membaca nilai dari sebuah React Context secara langsung dari komponen mana pun di dalam pohon Provider tanpa harus mengoper props satu per satu melalui komponen perantara. Contohnya adalah membagikan data `theme` (light/dark) atau informasi user yang sedang login ke `Navbar`, `Sidebar`, dan `ProfileCard`.
+```
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa fungsi `useContext` dalam React?**
 2. **Apa itu props drilling dan kenapa `useContext` bisa membantu mengatasinya?**
 3. **Apa fungsi `useReducer` dan kapan lebih cocok dipakai dibanding `useState`?**

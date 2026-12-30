@@ -1,4 +1,4 @@
-# Assignment - Object Literal (Easy)
+# Assignment 9 - Object Literal
 
 ## Tujuan Pembelajaran
 

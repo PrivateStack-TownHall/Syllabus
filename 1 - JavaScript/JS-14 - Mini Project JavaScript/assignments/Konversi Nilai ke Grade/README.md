@@ -1,4 +1,4 @@
-# Assignment - Konversi Nilai ke Grade (Easy)
+# Assignment 4 - Konversi Nilai ke Grade
 
 ## Tujuan Pembelajaran
 

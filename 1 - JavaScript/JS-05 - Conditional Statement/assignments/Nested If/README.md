@@ -1,4 +1,4 @@
-# Assignment - Nested `if` (Easy)
+# Assignment 9 - Nested `if`
 
 ## Tujuan Pembelajaran
 

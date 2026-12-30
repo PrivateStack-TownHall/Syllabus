@@ -1,6 +1,8 @@
 # Resources - WD-12 - Study Case Company Profile Website dan Presentasi Project
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Checklist Company Profile & Presentasi 5 Menit](./company-profile-presentasi-cheatsheet.md)
 
 ---
 

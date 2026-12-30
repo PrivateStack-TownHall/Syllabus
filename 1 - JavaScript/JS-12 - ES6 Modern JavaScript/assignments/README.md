@@ -6,20 +6,22 @@
 - Mampu menggunakan default dan rest parameter secara bersamaan
 - Memahami penggabungan object menggunakan spread operator
 
+> **Cara Mengerjakan:** Kerjakan setiap assignment pada file `.js` terpisah, jalankan dengan `node <nama-file>.js`, dan uji semua skenario input/validasi sebelum melanjutkan ke soal berikutnya.
+
 ---
 
 ## Daftar Assignment
 
-- [Assignment - Arrow Function (Easy)](./Arrow%20Function/README.md)
-- [Assignment - Default Parameter dan Rest Parameter (Medium)](./Default%20%26%20Rest%20Parameter/README.md)
-- [Assignment - Default Parameter (Easy)](./Default%20Parameter/README.md)
-- [Assignment - Object Destructuring dengan Renaming (Medium)](./Destructuring%20dengan%20Renaming/README.md)
-- [Assignment - Enhanced Object Literal (Easy)](./Enhanced%20Object%20Literal/README.md)
-- [Assignment - Menggabungkan Object dengan Spread Operator (Hard)](./Merge%20Object%20dengan%20Spread/README.md)
-- [Assignment - Object dengan Method (Hard)](./Object%20dengan%20Method/README.md)
-- [Assignment - Object Destructuring (Medium)](./Object%20Destructuring/README.md)
-- [Assignment - Spread Operator pada Array (Easy)](./Spread%20Operator%20pada%20Array/README.md)
-- [Assignment - Template Literal (Easy)](./Template%20Literal/README.md)
+- [Assignment 1 - Arrow Function](./Arrow%20Function/README.md)
+- [Assignment 2 - Default Parameter dan Rest Parameter](./Default%20%26%20Rest%20Parameter/README.md)
+- [Assignment 3 - Default Parameter](./Default%20Parameter/README.md)
+- [Assignment 4 - Object Destructuring dengan Renaming](./Destructuring%20dengan%20Renaming/README.md)
+- [Assignment 5 - Enhanced Object Literal](./Enhanced%20Object%20Literal/README.md)
+- [Assignment 6 - Menggabungkan Object dengan Spread Operator](./Merge%20Object%20dengan%20Spread/README.md)
+- [Assignment 7 - Object dengan Method](./Object%20dengan%20Method/README.md)
+- [Assignment 8 - Object Destructuring](./Object%20Destructuring/README.md)
+- [Assignment 9 - Spread Operator pada Array](./Spread%20Operator%20pada%20Array/README.md)
+- [Assignment 10 - Template Literal](./Template%20Literal/README.md)
 
 ---
 

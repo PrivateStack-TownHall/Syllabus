@@ -1,4 +1,4 @@
-# Assignment - Sistem Penilaian Mobil Bekas (Hard)
+# Assignment 13 - Sistem Penilaian Mobil Bekas
 
 ## Tujuan Pembelajaran
 

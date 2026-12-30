@@ -1,6 +1,8 @@
 # Resources - BE-06 - CRUD Study Case Part 2
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Update, Soft Delete, AppError & Transaction](./crud-api-part2-cheatsheet.md)
 
 ---
 

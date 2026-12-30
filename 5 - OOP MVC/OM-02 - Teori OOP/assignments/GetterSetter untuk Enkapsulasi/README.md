@@ -1,4 +1,4 @@
-# Getter/Setter untuk Enkapsulasi (Easy)
+# Assignment 5 - Getter/Setter untuk Enkapsulasi
 
 ## Tujuan Pembelajaran
 
@@ -36,6 +36,13 @@ Output: 32
 ## Tips dan Trik
 
 - Rumus konversi Celsius ke Fahrenheit: `F = C * 9/5 + 32`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

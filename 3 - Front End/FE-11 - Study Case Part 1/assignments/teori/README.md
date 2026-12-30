@@ -1,5 +1,17 @@
 # Soal Teori - Study Case Part 1 (Front End)
 
+## Panduan Pengerjaan
+
+- Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep dan pengalaman perancangan studi kasus, bukan sekadar menyalin definisi.
+- Sertakan alasan arsitektural atau contoh skenario komponen/API singkat bila diperlukan agar penjelasan lebih konkret.
+- Simpan seluruh jawabanmu di dalam file bernama `jawaban-teori.md` dengan penomoran yang rapi (`1` sampai `10`).
+- **Contoh format jawaban singkat:**
+  > **1.** Memetakan seluruh endpoint API sejak awal membantu kita mengetahui struktur payload request/response, parameter filter yang didukung, serta status error yang mungkin dikembalikan sehingga desain state, schema Zod, dan props komponen tidak perlu dibongkar ulang di tengah pengerjaan.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Kenapa penting memetakan endpoint API yang tersedia sebelum mulai membangun komponen React untuk studi kasus?**
 2. **Bagaimana menentukan komponen apa saja yang dibutuhkan berdasarkan wireframe/rancangan tampilan studi kasus?**
 3. **Kenapa penting menentukan routing (halaman apa saja) memakai React Router sejak awal, sebelum membangun komponen detail?**

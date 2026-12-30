@@ -1,4 +1,4 @@
-# Controller Penghubung dengan Argument CLI (Medium)
+# Assignment 1 - Controller Penghubung dengan Argument CLI
 
 ## Tujuan Pembelajaran
 
@@ -39,6 +39,13 @@ Output: Nama: Webcam, Harga: Rp600000
 ## Tips dan Trik
 
 - Controller sebaiknya menjadi satu-satunya bagian program yang berurusan langsung dengan `process.argv`; Model dan View tidak perlu tahu argument datang dari mana.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

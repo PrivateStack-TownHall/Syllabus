@@ -1,4 +1,4 @@
-# Sistem Parkir dengan Tarif Bertingkat (Hard)
+# Assignment 5 - Sistem Parkir dengan Tarif Bertingkat
 
 ## Tujuan Pembelajaran
 
@@ -33,7 +33,7 @@ Install dan import `prompt-sync`.
 Buat class `Kendaraan` dengan method `hitungTarif()` yang mengembalikan `0` sebagai default.
 
 ### Task 3
-Buat class `Mobil` dan `Motor` yang masing-masing extends `Kendaraan`, dan override `hitungTarif()` dengan tarif per jam yang berbeda (mobil lebih mahal dari motor).
+Buat class `Mobil` dan `Motor` yang masing-masing extends `Kendaraan`, dan override `hitungTarif()` dengan tarif **Mobil = Rp5.000/jam** dan **Motor = Rp2.000/jam** (agar cocok dengan Test Case: mobil 3 jam = `Rp15000`, motor 2 jam = `Rp4000`).
 
 ### Task 4
 Buat Controller dengan loop yang meminta jenis kendaraan secara berulang sampai pengguna mengetik "selesai".
@@ -62,6 +62,13 @@ Total Pendapatan Parkir: Rp19000
 
 - Polimorfisme di soal ini terlihat dari cara kamu memanggil `hitungTarif()` yang sama persis untuk `Mobil` maupun `Motor`, tapi hasilnya berbeda tergantung object-nya.
 - Akumulasikan `totalPendapatan` di luar loop (sebelum `while` dimulai), lalu tambahkan nilainya setiap kali satu kendaraan selesai diproses.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

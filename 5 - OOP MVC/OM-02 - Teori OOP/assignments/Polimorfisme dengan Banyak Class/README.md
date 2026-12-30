@@ -1,4 +1,4 @@
-# Polimorfisme dengan Banyak Class (Medium)
+# Assignment 10 - Polimorfisme dengan Banyak Class
 
 ## Tujuan Pembelajaran
 
@@ -38,6 +38,13 @@ Output:
 ## Tips dan Trik
 
 - Inti polimorfisme adalah memanggil method yang sama (`luas()`) pada object berbeda, dan tiap object menjalankan versinya masing-masing secara otomatis.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

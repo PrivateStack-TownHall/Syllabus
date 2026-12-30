@@ -1,6 +1,8 @@
 # Lessons - TS-08 - Interface
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Interface di TypeScript](./Interface/README.md)
 
 ---
 

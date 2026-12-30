@@ -1,6 +1,8 @@
 # Resources - BE-04 - Entity Relational Diagram
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — ERD & Sequelize Associations](./erd-relasi-cheatsheet.md)
 
 ---
 

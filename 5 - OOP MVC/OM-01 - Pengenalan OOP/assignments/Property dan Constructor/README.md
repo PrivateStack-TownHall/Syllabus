@@ -1,4 +1,4 @@
-# Property dan Constructor (Easy)
+# Assignment 8 - Property dan Constructor
 
 ## Tujuan Pembelajaran
 
@@ -36,6 +36,13 @@ Output: Siswa { nama: 'Budi', umur: 22 }
 ## Tips dan Trik
 
 - Saat sebuah object di-`console.log`, JavaScript otomatis menampilkan nama class beserta seluruh property-nya.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

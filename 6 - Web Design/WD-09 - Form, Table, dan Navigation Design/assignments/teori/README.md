@@ -1,5 +1,15 @@
 # Soal Teori - Form, Table, dan Navigation Design
 
+## Panduan Pengerjaan
+
+1. Buat sebuah file Markdown bernama `jawaban-teori.md` di dalam folder tugasmu.
+2. Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep (hindari menyalin definisi mentah dari internet).
+3. Sertakan potongan kode singkat HTML atau CSS (2–5 baris) pada pertanyaan yang meminta contoh agar penjelasanmu lebih konkret dan mudah diverifikasi.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa fungsi tag `<form>` dalam HTML?**
 2. **Sebutkan beberapa jenis input yang umum dipakai dalam form HTML.**
 3. **Apa fungsi tag `<label>` dan kenapa penting dihubungkan dengan input menggunakan atribut `for`?**

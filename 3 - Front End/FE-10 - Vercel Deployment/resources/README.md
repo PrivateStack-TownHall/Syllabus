@@ -1,6 +1,8 @@
 # Resources - FE-10 - Vercel Deployment
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Vercel Deployment untuk React Vite](./vercel-deployment-cheatsheet.md)
 
 ---
 

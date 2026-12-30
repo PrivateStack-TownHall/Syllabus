@@ -1,23 +1,41 @@
-# Assignment 5 - Statement vs Expression (Easy)
+# Assignment 5 - Statement vs Expression
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami apa itu JavaScript dan perannya dalam web development
-- Mampu menuliskan dan menjalankan kode JavaScript dasar
-- Memahami perbedaan var, let, dan const
-- Memahami konsep dasar asynchronous JavaScript
+Dalam JavaScript, **expression** adalah potongan kode yang **menghasilkan sebuah nilai** (contoh: `5 + 3`, `"halo"`, `umur >= 18`), sedangkan **statement** adalah **instruksi/aksi lengkap** yang dijalankan program (contoh: `if (...) { ... }`, `let x = ...;`, `console.log(...)`).
 
-## Soal
+## Persiapan & File Kerja
 
-Buatlah satu contoh statement dan satu contoh expression, lalu jelaskan perbedaannya lewat komentar.
+- Buat file `statement-expression.js`.
+- Jalankan dengan perintah `node statement-expression.js`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat minimal satu contoh **expression** (misalnya `const hasil = 10 + 5;` di mana `10 + 5` adalah expression) dan beri komentar penjelasannya.
+- Buat minimal satu contoh **statement** (misalnya blok `if (hasil > 10) { console.log("ini statement"); }`) dan beri komentar penjelasannya.
+- Pastikan program mencetak `"ini statement"` ke console.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `statement-expression.js`.
+2. Tulis komentar yang menjelaskan perbedaan expression (menghasilkan nilai) vs statement (menjalankan perintah/alur kontrol).
+3. Tulis contoh expression seperti `const hasil = 10 + 5;` (bagian `10 + 5` menghasilkan nilai `15`).
+4. Tulis statement `if (hasil > 10) { console.log("ini statement"); }`.
+5. Jalankan `node statement-expression.js` dan pastikan output sesuai.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 ini statement
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Terdapat contoh expression dan contoh statement yang benar.
+- [ ] Perbedaan keduanya dijelaskan melalui komentar di dalam kode.
+- [ ] Program mencetak `ini statement`.
 
 ---
 

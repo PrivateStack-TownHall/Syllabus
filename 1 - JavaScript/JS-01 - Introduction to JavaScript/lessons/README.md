@@ -1,6 +1,8 @@
 # Lessons - JS-01 - Introduction to JavaScript
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Pengenalan JavaScript & Cara Kerjanya](./Introduction%20to%20JavaScript/README.md)
 
 ---
 

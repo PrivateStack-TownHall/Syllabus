@@ -1,23 +1,40 @@
-# Assignment 5 - Generic Type Alias (Easy)
+# Assignment 5 - Generic Type Alias
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep generic dan alasan penggunaannya
-- Mampu membuat function generic
-- Mampu membuat interface dan class generic
-- Memahami generic constraint
+Dalam aplikasi Frontend dan Backend, format response API biasanya seragam (`{ success: boolean; data: T }`) sementara bentuk `data`-nya berbeda di setiap endpoint. Type alias generic `Respons<T>` membuat pembungkus API tersebut konsisten dan aman.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat type alias generic `Respons<T>` untuk merepresentasikan response API sederhana.
+- Buat file `generic-type-alias.ts`.
+- Validasi dengan `npx tsc generic-type-alias.ts --noEmit` dan jalankan dengan `npx tsx generic-type-alias.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat type alias generic `type Respons<T> = { success: boolean; data: T };`.
+- Buat variabel `responsPesan: Respons<string> = { success: true, data: "Berhasil disimpan" };`.
+- Cetak `responsPesan` menggunakan `console.log(responsPesan)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `generic-type-alias.ts`.
+2. Definisikan `type Respons<T> = { success: boolean; data: T };`.
+3. Buat `const responsPesan: Respons<string> = { success: true, data: "Berhasil disimpan" };`.
+4. Cetak `console.log(responsPesan);`, validasi, dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { success: true, data: 'Berhasil disimpan' }
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Type alias generic `Respons<T>` dibuat dengan `success: boolean` dan `data: T`.
+- [ ] Variabel bertipe `Respons<string>` sesuai spesifikasi.
+- [ ] Lolos `tsc --noEmit` dan mencetak output yang diharapkan.
 
 ---
 

@@ -1,6 +1,8 @@
 # Resources - TS-07 - Type Alias
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Type Alias](./type-alias-cheatsheet.md)
 
 ---
 

@@ -1,6 +1,8 @@
 # Lessons - BE-05 - CRUD Study Case Part 1
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Study Case: BookVault Library API (Part 1)](./BookVault%20CRUD%20API%20Part%201/README.md)
 
 ---
 

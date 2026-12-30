@@ -1,23 +1,41 @@
-# Assignment 3 - Multiple Variable dengan Tipe Berbeda (Easy)
+# Assignment 3 - Multiple Variable dengan Tipe Berbeda
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu mendeklarasikan variabel dengan type annotation
-- Memahami perbedaan type annotation dan type inference
-- Mampu menggunakan const assertion
-- Memahami literal type
+Dalam satu blok kode, kamu sering perlu mendeklarasikan beberapa variabel dengan tipe berbeda sekaligus — misalnya angka kuantitas, teks keterangan, dan status boolean. Setiap variabel harus memiliki tipe yang sesuai maknanya.
 
-## Soal
+## Persiapan & File Kerja
 
-Deklarasikan beberapa variabel dengan tipe berbeda dalam satu blok kode.
+- Buat file `multiple-vars.ts`.
+- Validasi dengan `npx tsc multiple-vars.ts --noEmit` dan jalankan dengan `npx tsx multiple-vars.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Deklarasikan variabel `angka: number = 10`.
+- Deklarasikan variabel `teks: string = "sepuluh"`.
+- Deklarasikan variabel `status: boolean = false`.
+- Cetak ketiganya dalam satu baris dengan `console.log(angka, teks, status)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `multiple-vars.ts`.
+2. Tulis ketiga deklarasi variabel beserta anotasi tipenya secara terpisah agar kode rapi dan mudah dibaca.
+3. Tambahkan `console.log(angka, teks, status);`.
+4. Validasi tipe dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 10 sepuluh false
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Terdapat 3 variabel dengan 3 tipe berbeda (`number`, `string`, `boolean`).
+- [ ] Tidak ada error dari `npx tsc --noEmit`.
+- [ ] Output sesuai: `10 sepuluh false`.
 
 ---
 

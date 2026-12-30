@@ -1,4 +1,4 @@
-# Controller Menambah Transaksi via Argument (Medium)
+# Assignment 1 - Controller Menambah Transaksi via Argument
 
 ## Tujuan Pembelajaran
 
@@ -33,6 +33,13 @@ Output: [Pemasukan] Gaji: Rp500000
 ## Tips dan Trik
 
 - Sama seperti soal MVC sebelumnya, Controller adalah satu-satunya bagian yang perlu tahu tentang `process.argv`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

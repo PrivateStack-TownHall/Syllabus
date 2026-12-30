@@ -1,5 +1,15 @@
 # Soal Teori - CSS Selector dan Styling Dasar
 
+## Panduan Pengerjaan
+
+1. Buat sebuah file Markdown bernama `jawaban-teori.md` di dalam folder tugasmu.
+2. Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep (hindari menyalin definisi mentah dari internet).
+3. Sertakan potongan kode singkat HTML atau CSS (2–5 baris) pada pertanyaan yang meminta contoh agar penjelasanmu lebih konkret dan mudah diverifikasi.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa itu selector class dan selector id dalam CSS? Apa perbedaannya?**
 2. **Bagaimana cara menargetkan elemen berdasarkan tag HTML-nya di CSS?**
 3. **Apa itu selector turunan (descendant selector), dan berikan contohnya.**

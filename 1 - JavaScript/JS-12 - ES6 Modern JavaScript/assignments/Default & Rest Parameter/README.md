@@ -1,4 +1,4 @@
-# Assignment - Default Parameter dan Rest Parameter (Medium)
+# Assignment 2 - Default Parameter dan Rest Parameter
 
 ## Tujuan Pembelajaran
 

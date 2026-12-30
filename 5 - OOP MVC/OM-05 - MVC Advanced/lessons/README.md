@@ -1,6 +1,8 @@
 # Lessons - OM-05 - MVC Advanced
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [MVC Advanced: Aplikasi CLI Interaktif dengan prompt-sync & Polimorfisme](./MVC%20Advanced%20dan%20CLI%20Interaktif/README.md)
 
 ---
 

@@ -1,4 +1,4 @@
-# Assignment - Enhanced Object Literal (Easy)
+# Assignment 5 - Enhanced Object Literal
 
 ## Tujuan Pembelajaran
 

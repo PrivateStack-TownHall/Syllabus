@@ -1,23 +1,43 @@
-# Assignment 2 - Array bertipe String (Easy)
+# Assignment 2 - Array bertipe String
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu mendeklarasikan array dengan tipe data spesifik
-- Memahami readonly array
-- Mampu menggunakan tuple untuk data terstruktur
-- Memahami tuple dengan optional dan rest element
+Daftar teks seperti nama produk, kategori, atau nama buah direpresentasikan dengan `string[]`. Dengan tipe ini, setiap elemen otomatis memiliki akses penuh ke method string saat di-loop.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat array bertipe string berisi nama-nama buah.
+- Buat file `array-string.ts`.
+- Validasi dengan `npx tsc array-string.ts --noEmit` dan jalankan dengan `npx tsx array-string.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Deklarasikan variabel `buah: string[]` berisi `["Apel", "Jeruk", "Mangga"]`.
+- Cetak array tersebut menggunakan `console.log(buah)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `array-string.ts`.
+2. Tulis `const buah: string[] = ["Apel", "Jeruk", "Mangga"];`.
+3. Tambahkan `console.log(buah);`.
+4. Validasi tipe dan jalankan program.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 [ 'Apel', 'Jeruk', 'Mangga' ]
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba masukkan angka `100` ke dalam array `buah` sementara — compiler akan langsung menolak karena setiap elemen harus bertipe `string`.
+
+## Checklist Pengumpulan
+
+- [ ] Array dideklarasikan dengan tipe `string[]`.
+- [ ] Isi array sesuai: `["Apel", "Jeruk", "Mangga"]`.
+- [ ] Lolos `tsc --noEmit` dan mencetak output yang diharapkan.
 
 ---
 

@@ -1,5 +1,17 @@
 # Soal Teori - React Components
 
+## Panduan Pengerjaan
+
+- Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep, bukan sekadar menyalin definisi dokumentasi.
+- Sertakan alasan atau contoh kode JSX singkat bila diperlukan agar penjelasan lebih konkret.
+- Simpan seluruh jawabanmu di dalam file bernama `jawaban-teori.md` dengan penomoran yang rapi (`1` sampai `10`).
+- **Contoh format jawaban singkat:**
+  > **1.** React disebut *library* karena berfokus khusus pada pembangunan lapisan antarmuka pengguna (*View*), sehingga urusan routing atau HTTP client dipilih sendiri oleh developer sesuai kebutuhan proyek.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa itu React dan kenapa disebut library, bukan framework?**
 2. **Apa itu Virtual DOM dan kenapa React menggunakannya?**
 3. **Apa itu component-based architecture?**

@@ -1,6 +1,8 @@
 # Resources - BE-05 - CRUD Study Case Part 1
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Arsitektur CRUD REST API (Part 1)](./crud-api-part1-cheatsheet.md)
 
 ---
 

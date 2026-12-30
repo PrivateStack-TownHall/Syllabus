@@ -1,23 +1,38 @@
-# Assignment 1 - Hello World (Easy)
+# Assignment 1 - Hello World
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami apa itu JavaScript dan perannya dalam web development
-- Mampu menuliskan dan menjalankan kode JavaScript dasar
-- Memahami perbedaan var, let, dan const
-- Memahami konsep dasar asynchronous JavaScript
+Langkah pertama belajar JavaScript adalah memastikan kamu mampu menulis file `.js` dan menjalankannya lewat runtime Node.js untuk menampilkan output ke terminal.
 
-## Soal
+## Persiapan & File Kerja
 
-Tampilkan teks "Hello, Sekolah Stack!" ke console.
+- Pastikan Node.js sudah terpasang (cek dengan `node -v`).
+- Buat file `hello.js` dan jalankan dengan perintah `node hello.js`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Tulis kode yang mencetak teks persis `"Hello, Sekolah Stack!"` menggunakan `console.log(...)`.
+- Perhatikan huruf kapital, tanda koma, spasi, dan tanda seru agar output identik.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file baru bernama `hello.js`.
+2. Tulis `console.log("Hello, Sekolah Stack!");`.
+3. Buka terminal di folder tersebut dan jalankan `node hello.js`.
+4. Pastikan output yang tampil di terminal sesuai ekspektasi.
+
+## Hasil yang Diharapkan
+
+Output di terminal saat menjalankan `node hello.js`:
+
+```text
 Hello, Sekolah Stack!
 ```
+
+## Checklist Pengumpulan
+
+- [ ] File `hello.js` berhasil dijalankan dengan `node hello.js`.
+- [ ] Output mencetak `Hello, Sekolah Stack!` persis sesuai spesifikasi.
 
 ---
 

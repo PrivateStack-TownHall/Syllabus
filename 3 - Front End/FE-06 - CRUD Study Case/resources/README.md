@@ -1,6 +1,9 @@
 # Resources - FE-06 - CRUD Study Case
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — ByteBurger CRUD & json-server Setup](./byte-burger-cheatsheet.md)
+- [Starter Mock API Data — ByteBurger (data.json)](./byte-burger-data.json)
 
 ---
 

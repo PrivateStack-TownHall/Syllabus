@@ -1,6 +1,8 @@
 # Resources - WD-08 - Responsive Web Design dan Media Query
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Responsive Web Design & Media Queries](./responsive-media-query-cheatsheet.md)
 
 ---
 

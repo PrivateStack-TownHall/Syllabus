@@ -1,5 +1,22 @@
 # Soal Teori - Auth and RBAC (Front End)
 
+## Panduan Pengerjaan
+
+1. Buat file bernama `jawaban-teori.md` di dalam folder tugasmu.
+2. Jawablah kesepuluh pertanyaan di bawah ini menggunakan **bahasamu sendiri** dengan jelas, terstruktur, dan relevan dengan alur komunikasi React ↔ REST API (2–5 kalimat per nomor).
+3. Sertakan contoh konkret (misalnya header HTTP, nama hook/komponen, atau skenario serangan/keamanan sederhana) agar jawabanmu menunjukkan pemahaman mendalam.
+
+**Contoh Format Jawaban Singkat:**
+
+```md
+### 1. Penyimpanan Token di Frontend
+Setelah login berhasil, aplikasi SPA umumnya menyimpan JWT access token di `localStorage` (mudah diakses JavaScript untuk dikirim lewat header `Authorization: Bearer ...`) atau menerima `HttpOnly Cookie` yang diatur langsung oleh server backend. Pilihan penyimpanan ini menentukan bagaimana sesi dipulihkan ketika user me-refresh halaman.
+```
+
+---
+
+## Daftar Pertanyaan
+
 1. **Bagaimana frontend biasanya menyimpan token setelah user berhasil login?**
 2. **Apa risiko menyimpan token di localStorage?**
 3. **Apa itu protected route di frontend?**

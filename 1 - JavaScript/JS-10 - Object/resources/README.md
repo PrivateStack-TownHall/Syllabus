@@ -1,6 +1,8 @@
 # Resources - JS-10 - Object
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Object JavaScript](./object-cheatsheet.md)
 
 ---
 

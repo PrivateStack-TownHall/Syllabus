@@ -1,6 +1,8 @@
 # Resources - JS-03 - Variables Data Type
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Variables & Data Types](./variables-data-type-cheatsheet.md)
 
 ---
 

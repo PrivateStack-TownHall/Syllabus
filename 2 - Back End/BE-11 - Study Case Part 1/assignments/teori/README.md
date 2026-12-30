@@ -1,5 +1,13 @@
 # Soal Teori - Study Case Part 1 (Back End)
 
+## Panduan Pengerjaan
+
+- Jawab seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** (hindari menyalin mentah dari artikel/dokumentasi).
+- Sertakan **contoh kasus atau potongan kode singkat** (2–5 baris) bila membantu memperjelas jawabanmu.
+- Simpan seluruh jawaban dalam satu file Markdown `jawaban-teori.md` yang rapi sebelum dikumpulkan ke mentor.
+
+---
+
 1. **Kenapa merancang ERD sebelum membuat model Sequelize sangat membantu di tahap awal studi kasus backend?**
 2. **Bagaimana cara menentukan endpoint REST API apa saja yang dibutuhkan berdasarkan requirement studi kasus?**
 3. **Kenapa migration lebih disarankan dibanding `sync({ force: true })` saat membangun studi kasus yang akan di-deploy?**

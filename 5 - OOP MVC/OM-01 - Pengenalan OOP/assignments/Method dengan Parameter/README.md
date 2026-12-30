@@ -1,4 +1,4 @@
-# Method dengan Parameter (Easy)
+# Assignment 6 - Method dengan Parameter
 
 ## Tujuan Pembelajaran
 
@@ -36,6 +36,13 @@ Output: 5
 ## Tips dan Trik
 
 - Method tidak selalu harus menggunakan `this` jika tidak butuh mengakses property object.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

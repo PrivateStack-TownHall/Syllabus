@@ -1,4 +1,4 @@
-# Mini CLI Manajemen Produk dengan Multiple Command (Hard)
+# Assignment 2 - Mini CLI Manajemen Produk dengan Multiple Command
 
 ## Tujuan Pembelajaran
 
@@ -55,6 +55,13 @@ Output: Command tidak dikenali
 
 - Pola "command pertama sebagai aksi" ini sering dipakai di CLI tools sungguhan (mirip perintah git yang punya sub-command seperti `git commit`, `git push`).
 - Gunakan destructuring array yang berbeda untuk tiap command, karena jumlah dan urutan `params` bisa berbeda-beda tergantung command yang dipakai.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

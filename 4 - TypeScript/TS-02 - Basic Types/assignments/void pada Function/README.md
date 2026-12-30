@@ -1,23 +1,45 @@
-# Assignment 3 - void pada Function (Easy)
+# Assignment 3 - void pada Function
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami tipe data dasar di TypeScript (string, number, boolean, null, undefined)
-- Mampu menggunakan tipe array dan tuple sederhana
-- Memahami tipe any, unknown, dan void
-- Mampu menggunakan union type dasar
+Ketika sebuah function hanya menjalankan aksi sampingan (*side effect*) seperti mencetak ke console atau memperbarui DOM tanpa mengembalikan nilai, gunakan return type `: void`. Ini memberi sinyal jelas kepada pembaca kode dan compiler.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat function yang tidak mengembalikan nilai apapun menggunakan tipe `void`.
+- Buat file `void-function.ts`.
+- Validasi dengan `npx tsc void-function.ts --noEmit` dan jalankan dengan `npx tsx void-function.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat function `tampilkanPesan()` dengan return type eksplisit `: void`.
+- Di dalam function, cetak teks `"Selamat belajar TypeScript!"` menggunakan `console.log`.
+- Jangan mengembalikan nilai apa pun dari function tersebut.
+- Panggil `tampilkanPesan()` di bagian bawah file.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `void-function.ts`.
+2. Tulis `function tampilkanPesan(): void { console.log("Selamat belajar TypeScript!"); }`.
+3. Panggil `tampilkanPesan();`.
+4. Jalankan pemeriksaan tipe dan eksekusi file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 Selamat belajar TypeScript!
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba tambahkan sementara `return "halo";` di dalam `tampilkanPesan()` lalu jalankan `tsc --noEmit` — compiler akan menolak dengan `TS2322` karena function bertipe `void` tidak boleh mengembalikan nilai.
+
+## Checklist Pengumpulan
+
+- [ ] Function memiliki return type eksplisit `: void`.
+- [ ] Tidak ada `return` dengan nilai di dalam function.
+- [ ] Output menampilkan `Selamat belajar TypeScript!`.
 
 ---
 

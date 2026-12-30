@@ -1,5 +1,15 @@
 # Soal Teori - Study Case Company Profile Website dan Presentasi Project
 
+## Panduan Pengerjaan
+
+1. Buat sebuah file Markdown bernama `jawaban-teori.md` di dalam folder tugasmu.
+2. Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep (hindari menyalin definisi mentah dari internet).
+3. Sertakan potongan kode singkat HTML atau CSS (2–5 baris) pada pertanyaan yang meminta contoh agar penjelasanmu lebih konkret dan mudah diverifikasi.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa perbedaan utama antara landing page dan company profile website?**
 2. **Sebutkan beberapa halaman umum yang biasa ada dalam sebuah company profile website.**
 3. **Kenapa penting merancang navigasi yang konsisten di seluruh halaman company profile website?**

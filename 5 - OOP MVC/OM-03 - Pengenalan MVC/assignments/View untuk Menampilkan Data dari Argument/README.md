@@ -1,4 +1,4 @@
-# View untuk Menampilkan Data dari Argument (Easy)
+# Assignment 5 - View untuk Menampilkan Data dari Argument
 
 ## Tujuan Pembelajaran
 
@@ -39,6 +39,13 @@ Output: Nama: Monitor, Harga: Rp2500000
 ## Tips dan Trik
 
 - Selalu konversi elemen `params` yang seharusnya berupa angka menggunakan `Number()`, karena semua elemen `params` masih berupa string.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

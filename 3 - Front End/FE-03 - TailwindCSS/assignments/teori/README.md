@@ -1,5 +1,17 @@
 # Soal Teori - TailwindCSS
 
+## Panduan Pengerjaan
+
+- Jawablah seluruh pertanyaan di bawah ini menggunakan **bahasa sendiri** berdasarkan pemahaman konsep, bukan sekadar menyalin definisi dokumentasi.
+- Sertakan alasan atau contoh kode JSX/CSS/JS singkat bila diperlukan agar penjelasan lebih konkret.
+- Simpan seluruh jawabanmu di dalam file bernama `jawaban-teori.md` dengan penomoran yang rapi (`1` sampai `10`).
+- **Contoh format jawaban singkat:**
+  > **1.** *Utility-first CSS* adalah pendekatan penulisan gaya menggunakan class-class kecil berfungsi tunggal (seperti `flex`, `p-4`, `rounded-lg`) langsung pada markup komponen, sehingga tidak perlu terus-menerus menamai class CSS baru.
+
+---
+
+## Daftar Pertanyaan
+
 1. **Apa itu utility-first CSS?**
 2. **Apa perbedaan utama Tailwind CSS dengan CSS konvensional?**
 3. **Apa keuntungan menggunakan Tailwind dibanding menulis CSS dari nol?**

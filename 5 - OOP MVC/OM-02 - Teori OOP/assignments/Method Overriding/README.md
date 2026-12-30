@@ -1,4 +1,4 @@
-# Method Overriding (Easy)
+# Assignment 9 - Method Overriding
 
 ## Tujuan Pembelajaran
 
@@ -36,6 +36,13 @@ Output: Hewan mengeluarkan suara
 ## Tips dan Trik
 
 - Method dengan nama yang sama di class turunan akan menggantikan (override) method milik parent saat dipanggil dari object turunan.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

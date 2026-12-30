@@ -1,6 +1,8 @@
 # Resources - JS-00 - Git dan GitHub
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Git & GitHub](./git-dan-github-cheatsheet.md)
 
 ---
 

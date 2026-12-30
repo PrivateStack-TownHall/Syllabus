@@ -1,6 +1,8 @@
 # Lessons - TS-12 - Mini Project TypeScript
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Arsitektur & Mini Project TypeScript](./Mini%20Project%20TypeScript/README.md)
 
 ---
 

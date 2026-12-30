@@ -1,23 +1,43 @@
-# Assignment 1 - Object Type Inline (Easy)
+# Assignment 1 - Object Type Inline
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu mendeklarasikan object type secara inline
-- Memahami optional property dan readonly property
-- Mampu menggunakan nested object type
-- Memahami index signature pada object type
+Object adalah struktur data paling umum di JavaScript/TypeScript. Dengan mendefinisikan *inline object type*, kamu memaksa object memiliki properti dan tipe nilai yang tepat sejak deklarasi.
 
-## Soal
+## Persiapan & File Kerja
 
-Deklarasikan object dengan tipe inline untuk properti nama dan umur.
+- Buat file `object-inline.ts`.
+- Validasi dengan `npx tsc object-inline.ts --noEmit` dan jalankan dengan `npx tsx object-inline.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Deklarasikan variabel `siswa` dengan inline object type `{ nama: string; umur: number }`.
+- Isi dengan `{ nama: "Vincent", umur: 25 }`.
+- Cetak object tersebut menggunakan `console.log(siswa)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `object-inline.ts`.
+2. Tulis `const siswa: { nama: string; umur: number } = { nama: "Vincent", umur: 25 };`.
+3. Cetak `console.log(siswa);`, lalu validasi dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { nama: 'Vincent', umur: 25 }
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Di TypeScript, pemisah antar properti dalam tipe object bisa berupa titik koma `;` atau koma `,` (konvensi standar biasanya memakai `;`).
+
+## Checklist Pengumpulan
+
+- [ ] Object diberi tipe inline `{ nama: string; umur: number }`.
+- [ ] Nilai properti sesuai spesifikasi.
+- [ ] Lolos `tsc --noEmit` dan mencetak `{ nama: 'Vincent', umur: 25 }`.
 
 ---
 

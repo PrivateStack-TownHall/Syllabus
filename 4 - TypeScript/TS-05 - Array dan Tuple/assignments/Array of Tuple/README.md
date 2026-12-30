@@ -1,23 +1,44 @@
-# Assignment 7 - Array of Tuple (Medium)
+# Assignment 7 - Array of Tuple
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Mampu mendeklarasikan array dengan tipe data spesifik
-- Memahami readonly array
-- Mampu menggunakan tuple untuk data terstruktur
-- Memahami tuple dengan optional dan rest element
+Ketika kamu memiliki banyak baris data berpasangan — seperti daftar pasangan `(nama, nilai)` untuk beberapa siswa — kamu dapat menggabungkan array dan tuple menjadi `[string, number][]`.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat array yang berisi beberapa tuple (nama, nilai) untuk beberapa siswa.
+- Buat file `array-of-tuple.ts`.
+- Validasi dengan `npx tsc array-of-tuple.ts --noEmit` dan jalankan dengan `npx tsx array-of-tuple.ts`.
 
-Soal ini menggabungkan beberapa konsep sekaligus, jadi luangkan waktu untuk merancang alur logikanya di atas kertas terlebih dahulu sebelum menuliskan solusi akhir.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Deklarasikan variabel `daftarNilai` bertipe `[string, number][]` (atau `Array<[string, number]>`).
+- Isi dengan dua tuple siswa: `[["Vincent", 90], ["Budi", 85]]`.
+- Cetak `daftarNilai` dengan `console.log(daftarNilai)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `array-of-tuple.ts`.
+2. Tulis `const daftarNilai: [string, number][] = [["Vincent", 90], ["Budi", 85]];`.
+3. Cetak dengan `console.log(daftarNilai);`.
+4. Validasi tipe dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 [ [ 'Vincent', 90 ], [ 'Budi', 85 ] ]
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Coba tambahkan elemen yang salah bentuk seperti `["Citra"]` (kurang nilai) atau `[95, "Citra"]` (terbalik) — compiler akan langsung mendeteksi kesalahan struktur di dalam array tersebut.
+
+## Checklist Pengumpulan
+
+- [ ] Variabel menggunakan tipe `[string, number][]` atau `Array<[string, number]>`.
+- [ ] Memuat dua tuple siswa: `["Vincent", 90]` dan `["Budi", 85]`.
+- [ ] Output sesuai ekspektasi dan lolos `tsc --noEmit`.
 
 ---
 

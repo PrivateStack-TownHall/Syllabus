@@ -1,6 +1,8 @@
 # Resources - FE-08 - Auth and RBAC
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Frontend Auth, Axios Interceptor & RBAC](./frontend-auth-rbac-cheatsheet.md)
 
 ---
 

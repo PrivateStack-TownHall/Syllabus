@@ -1,6 +1,8 @@
 # Resources - FE-01 - React Components
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — React Components, JSX & Props](./react-components-cheatsheet.md)
 
 ---
 

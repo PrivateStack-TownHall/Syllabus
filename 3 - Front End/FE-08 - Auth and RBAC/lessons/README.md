@@ -1,6 +1,8 @@
 # Lessons - FE-08 - Auth and RBAC
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Frontend Authentication, Axios Interceptor & RBAC](./Frontend%20Authentication%20JWT%20dan%20Route%20Guards/README.md)
 
 ---
 

@@ -1,4 +1,4 @@
-# Model Transaksi dari Argument CLI (Easy)
+# Assignment 3 - Model Transaksi dari Argument CLI
 
 ## Tujuan Pembelajaran
 
@@ -33,6 +33,13 @@ Output: TransaksiModel { jenis: 'Pemasukan', jumlah: '500000', keterangan: 'Gaji
 ## Tips dan Trik
 
 - Jika keterangan terdiri dari beberapa kata (misalnya "Gaji Bulanan"), gunakan tanda kutip saat menjalankan perintah, contoh: `node index.js tambah Pemasukan 500000 "Gaji Bulanan"`.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program CLI sudah diuji di terminal terhadap semua skenario pada **Results / Test Cases** (termasuk kasus error/validasi).
+
 
 ---
 

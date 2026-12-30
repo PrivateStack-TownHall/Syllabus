@@ -1,5 +1,12 @@
 # Soal Teori - Pengenalan OOP
 
+## Cara Mengerjakan
+
+Jawab seluruh pertanyaan konseptual berikut dengan bahasamu sendiri di file `.md` atau `.txt` (sertakan contoh kode singkat bila relevan). Fokus pada pemahaman konsep, bukan menyalin definisi mentah.
+
+## Daftar Pertanyaan
+
+
 1. **Apa itu Object-Oriented Programming (OOP)?**
 2. **Apa perbedaan class dan object?**
 3. **Apa fungsi constructor dalam sebuah class?**

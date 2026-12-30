@@ -6,18 +6,20 @@
 - Memahami branching, merging, dan kolaborasi via GitHub
 - Mampu menyelesaikan merge conflict sederhana
 
+> **Cara Mengerjakan:** Kerjakan seluruh latihan secara berurutan di terminal menggunakan perintah `git` di dalam folder latihan lokalmu. Pastikan `git status` dan `git log --oneline` selalu diperiksa setelah setiap langkah.
+
 ---
 
 ## Daftar Assignment
 
-- [Assignment 1 - Inisialisasi Repository (Easy)](./Inisialisasi%20Repository/README.md)
-- [Assignment 2 - Staging dan Commit Pertama (Easy)](./Staging%20dan%20Commit%20Pertama/README.md)
-- [Assignment 3 - Cek Status dan Riwayat (Easy)](./Cek%20Status%20dan%20Riwayat/README.md)
-- [Assignment 4 - Clone Repository (Easy)](./Clone%20Repository/README.md)
-- [Assignment 5 - Membuat .gitignore (Easy)](./Membuat%20.gitignore/README.md)
-- [Assignment 6 - Branching (Medium)](./Branching/README.md)
-- [Assignment 7 - Merge Branch (Medium)](./Merge%20Branch/README.md)
-- [Assignment 8 - Menyelesaikan Merge Conflict (Hard)](./Menyelesaikan%20Merge%20Conflict/README.md)
+- [Assignment 1 - Inisialisasi Repository](./Inisialisasi%20Repository/README.md)
+- [Assignment 2 - Staging dan Commit Pertama](./Staging%20dan%20Commit%20Pertama/README.md)
+- [Assignment 3 - Cek Status dan Riwayat](./Cek%20Status%20dan%20Riwayat/README.md)
+- [Assignment 4 - Clone Repository](./Clone%20Repository/README.md)
+- [Assignment 5 - Membuat .gitignore](./Membuat%20.gitignore/README.md)
+- [Assignment 6 - Branching](./Branching/README.md)
+- [Assignment 7 - Merge Branch](./Merge%20Branch/README.md)
+- [Assignment 8 - Menyelesaikan Merge Conflict](./Menyelesaikan%20Merge%20Conflict/README.md)
 
 ---
 

@@ -1,6 +1,8 @@
 # Resources - BE-01 - Nodejs and Expressjs
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Node.js & Express.js](./nodejs-expressjs-cheatsheet.md)
 
 ---
 

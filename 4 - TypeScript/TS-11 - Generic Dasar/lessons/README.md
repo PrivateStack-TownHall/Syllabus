@@ -1,6 +1,8 @@
 # Lessons - TS-11 - Generic Dasar
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Generic Dasar di TypeScript](./Generic%20Dasar/README.md)
 
 ---
 

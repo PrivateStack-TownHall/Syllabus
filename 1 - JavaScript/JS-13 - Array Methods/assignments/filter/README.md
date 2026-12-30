@@ -1,4 +1,4 @@
-# Assignment - Filter Angka Genap (Easy)
+# Assignment 2 - Filter Angka Genap
 
 ## Tujuan Pembelajaran
 

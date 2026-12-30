@@ -1,6 +1,8 @@
 # Lessons - JS-02 - Algoritma Pseudocode
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Algoritma, Flowchart, dan Pseudocode](./Algoritma%20dan%20Pseudocode/README.md)
 
 ---
 

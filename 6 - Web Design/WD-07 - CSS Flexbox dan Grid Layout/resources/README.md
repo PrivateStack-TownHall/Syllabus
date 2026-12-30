@@ -1,6 +1,8 @@
 # Resources - WD-07 - CSS Flexbox dan Grid Layout
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — CSS Flexbox & CSS Grid](./flexbox-grid-cheatsheet.md)
 
 ---
 

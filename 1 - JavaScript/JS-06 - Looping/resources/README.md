@@ -1,6 +1,8 @@
 # Resources - JS-06 - Looping
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Looping (Perulangan)](./looping-cheatsheet.md)
 
 ---
 

@@ -1,5 +1,12 @@
 # Soal Teori - Pengenalan MVC
 
+## Cara Mengerjakan
+
+Jawab seluruh pertanyaan konseptual berikut dengan bahasamu sendiri di file `.md` atau `.txt` (sertakan contoh kode singkat bila relevan). Fokus pada pemahaman konsep, bukan menyalin definisi mentah.
+
+## Daftar Pertanyaan
+
+
 1. **Apa kepanjangan dari MVC dan apa fungsinya secara umum?**
 2. **Apa tanggung jawab utama dari Model dalam pola MVC?**
 3. **Apa tanggung jawab utama dari View dalam pola MVC?**

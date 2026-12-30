@@ -1,6 +1,8 @@
 # Resources - TS-08 - Interface
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Interface](./interface-cheatsheet.md)
 
 ---
 

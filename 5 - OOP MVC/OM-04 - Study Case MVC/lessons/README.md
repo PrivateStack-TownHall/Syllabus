@@ -1,6 +1,8 @@
 # Lessons - OM-04 - Study Case MVC
 
-_Materi belum tersedia._
+## Daftar Lesson
+
+- [Study Case MVC: Aplikasi Keuangan CLI](./Study%20Case%20MVC%20Aplikasi%20Keuangan/README.md)
 
 ---
 

@@ -1,4 +1,4 @@
-# Assignment - Menggabungkan Object dengan Spread Operator (Hard)
+# Assignment 6 - Menggabungkan Object dengan Spread Operator
 
 ## Tujuan Pembelajaran
 

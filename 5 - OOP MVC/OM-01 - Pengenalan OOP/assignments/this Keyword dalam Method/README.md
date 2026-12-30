@@ -1,4 +1,4 @@
-# this Keyword dalam Method (Medium)
+# Assignment 10 - this Keyword dalam Method
 
 ## Tujuan Pembelajaran
 
@@ -51,6 +51,13 @@ Output: 10000
 ## Tips dan Trik
 
 - `this` selalu merujuk ke object yang sedang memanggil method tersebut, jadi perubahan lewat `this.saldo` akan tersimpan di object itu sendiri.
+
+
+## Checklist Pengumpulan
+
+- [ ] Seluruh langkah pada bagian **Tasks** sudah diimplementasikan dengan rapi.
+- [ ] Program sudah dijalankan dengan `node <nama-file>.js` dan seluruh **Results / Test Cases** menghasilkan output sesuai spesifikasi.
+
 
 ---
 

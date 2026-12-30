@@ -1,23 +1,46 @@
-# Assignment 8 - any vs unknown (Hard)
+# Assignment 8 - any vs unknown
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami apa itu TypeScript dan kelebihannya dibanding JavaScript
-- Mampu menginstall dan menjalankan TypeScript compiler (tsc)
-- Memahami konsep static typing
-- Mampu mengonversi kode JavaScript sederhana menjadi TypeScript
+Saat menerima data yang belum pasti bentuknya (misalnya dari input pengguna atau API eksternal), TypeScript menyediakan `any` dan `unknown`. Keduanya bisa menerima nilai tipe apa pun, tetapi `any` mematikan seluruh pengecekan tipe, sedangkan `unknown` memaksa kita memvalidasi tipenya terlebih dahulu sebelum dipakai.
 
-## Soal
+## Persiapan & File Kerja
 
-Jelaskan perbedaan antara tipe `any` dan `unknown` dengan membuat contoh kode yang menunjukkan `unknown` lebih aman digunakan.
+- Buat file `any-vs-unknown.ts`.
+- Validasi dengan `npx tsc any-vs-unknown.ts --noEmit` dan jalankan dengan `npx tsx any-vs-unknown.ts`.
 
-Soal ini membutuhkan pemahaman yang lebih mendalam. Coba pecah masalah menjadi beberapa langkah kecil, selesaikan satu per satu, baru kemudian gabungkan menjadi solusi yang utuh.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Deklarasikan satu variabel `dataAny: any` dan satu variabel `dataUnknown: unknown`, keduanya bisa menerima nilai `"teks"` (atau data lain).
+- Tunjukkan dalam komentar (atau uji sementara) bahwa `dataAny.toUpperCase()` tidak memicu error di compiler walau isinya angka, sedangkan `dataUnknown.toUpperCase()` langsung ditolak compiler jika belum dicek tipenya.
+- Gunakan pengecekan tipe (*type guard*) `if (typeof dataUnknown === "string")` untuk memanggil `.toUpperCase()` dengan aman pada `dataUnknown` yang bernilai `"teks"`, lalu tampilkan hasilnya ke console.
+- Tambahkan komentar singkat di file yang merangkum perbedaan `any` vs `unknown`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `any-vs-unknown.ts` dan tulis komentar penjelasan perbedaan `any` (mematikan type checking) dan `unknown` (wajib narrowing sebelum digunakan).
+2. Deklarasikan `let dataAny: any = "teks";` dan `let dataUnknown: unknown = "teks";`.
+3. Coba panggil `dataUnknown.toUpperCase()` tanpa `if` terlebih dahulu, lalu jalankan `npx tsc any-vs-unknown.ts --noEmit` untuk melihat error `TS18046` (*is of type unknown*).
+4. Bungkus pemanggilan tersebut di dalam pengecekan `if (typeof dataUnknown === "string") { console.log(dataUnknown.toUpperCase()); }`.
+5. Jalankan kembali pemeriksaan tipe (pastikan 0 error) dan jalankan file untuk melihat output `TEKS`.
+
+## Hasil yang Diharapkan
+
+Output di terminal setelah `dataUnknown` divalidasi dengan `typeof`:
+
+```text
 TEKS
 ```
+
+### Eksperimen Type-Checking (Uji Keamanan Tipe)
+
+Jika `dataAny` diisi angka `123` lalu dipanggil `dataAny.toUpperCase()`, TypeScript tidak memperingatkan apa pun dan aplikasi crash saat runtime (`TypeError`). Dengan `unknown`, compiler memaksa kamu menulis `typeof` guard sehingga crash seperti itu tidak terjadi.
+
+## Checklist Pengumpulan
+
+- [ ] Terdapat contoh variabel `any` dan `unknown` beserta komentar perbedaan keduanya.
+- [ ] Pemanggilan `.toUpperCase()` pada `dataUnknown` dilindungi pengecekan `typeof dataUnknown === "string"`.
+- [ ] Lolos `npx tsc --noEmit` dengan 0 error dan mencetak `TEKS`.
 
 ---
 

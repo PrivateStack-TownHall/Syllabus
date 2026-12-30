@@ -1,23 +1,40 @@
-# Assignment 2 - Type Alias untuk Object (Easy)
+# Assignment 2 - Type Alias untuk Object
 
-## Tujuan Pembelajaran
+## Gambaran Tugas
 
-- Memahami konsep type alias dan kegunaannya
-- Mampu membuat type alias untuk object, union, dan function
-- Memahami perbedaan type alias dengan interface
-- Mampu menggabungkan beberapa type alias menggunakan intersection
+Menulis inline object type berulang-ulang pada setiap variabel dan parameter function sangat merepotkan. Type alias membuat blueprint struktur object yang bersih dan bisa dipakai ulang di mana saja.
 
-## Soal
+## Persiapan & File Kerja
 
-Buat type alias `Siswa` untuk mendeskripsikan object siswa (nama, umur).
+- Buat file `type-alias-object.ts`.
+- Validasi dengan `npx tsc type-alias-object.ts --noEmit` dan jalankan dengan `npx tsx type-alias-object.ts`.
 
-Soal ini melatih penerapan konsep dasar secara langsung. Pastikan kamu memahami alur logikanya terlebih dahulu sebelum menuliskan solusi, karena soal serupa bisa muncul dalam variasi yang sedikit berbeda.
+## Spesifikasi & Aturan
 
-**Hasil yang diharapkan:**
+- Buat type alias `type Siswa = { nama: string; umur: number };`.
+- Buat variabel `siswa1: Siswa = { nama: "Vincent", umur: 25 };`.
+- Cetak `siswa1` dengan `console.log(siswa1)`.
 
-```
+## Langkah Pengerjaan
+
+1. Buat file `type-alias-object.ts`.
+2. Deklarasikan `type Siswa = { nama: string; umur: number };`.
+3. Buat object `siswa1` bertipe `Siswa` dengan data `Vincent` dan `25`.
+4. Cetak `console.log(siswa1);`, lalu validasi dan jalankan file.
+
+## Hasil yang Diharapkan
+
+Output di terminal:
+
+```text
 { nama: 'Vincent', umur: 25 }
 ```
+
+## Checklist Pengumpulan
+
+- [ ] Type alias `Siswa` memiliki properti `nama: string` dan `umur: number`.
+- [ ] Variabel `siswa1` menggunakan tipe `Siswa`.
+- [ ] Lolos `tsc --noEmit` dan mencetak `{ nama: 'Vincent', umur: 25 }`.
 
 ---
 

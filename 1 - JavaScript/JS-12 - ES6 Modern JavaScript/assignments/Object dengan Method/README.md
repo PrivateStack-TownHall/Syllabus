@@ -1,4 +1,4 @@
-# Assignment - Object dengan Method (Hard)
+# Assignment 7 - Object dengan Method
 
 ## Tujuan Pembelajaran
 

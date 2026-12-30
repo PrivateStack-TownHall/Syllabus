@@ -1,4 +1,4 @@
-# Assignment - Dot Notation vs Bracket Notation (Easy)
+# Assignment 2 - Dot Notation vs Bracket Notation
 
 ## Tujuan Pembelajaran
 

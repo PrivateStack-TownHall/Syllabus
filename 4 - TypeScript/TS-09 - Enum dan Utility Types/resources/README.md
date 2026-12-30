@@ -1,6 +1,8 @@
 # Resources - TS-09 - Enum dan Utility Types
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Enum & Utility Types](./enum-dan-utility-types-cheatsheet.md)
 
 ---
 
