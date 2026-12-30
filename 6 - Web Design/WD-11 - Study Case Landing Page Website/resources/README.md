@@ -1,6 +1,8 @@
 # Resources - WD-11 - Study Case Landing Page Website
 
-_Resource belum tersedia._
+## Daftar Resource
+
+- [Cheatsheet — Checklist Desain & Optimisasi Landing Page](./landing-page-study-case-cheatsheet.md)
 
 ---
 
